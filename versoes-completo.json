@@ -1,24 +1,47 @@
 {
   "atual": {
-    "versao": "1.10.7",
-    "titulo": "Contas conectadas da empresa, lead sem código atendido e filtro do catálogo nas automações",
+    "versao": "1.10.8",
+    "titulo": "O Als Copilot não perde o que você manda, entende melhor o catálogo e publica a arte que criou",
     "itens": [
-      "As contas conectadas passam a ser da empresa: a administração vê e configura todas, e a única escolha em cada conta é quais agentes a usam. A opção «Só eu» saiu, e a conta nova nasce liberada ao Als Copilot.",
-      "A conta que está sem acesso aparece na tela Conexões, e o Als Copilot consulta na conversa o que está conectado.",
-      "O lead que chega sem código é chamado pelo agente de atendimento, que lê a publicação de onde ele veio, e só depois é passado.",
-      "Quando o Als Copilot recomeça uma conversa longa, leva só as últimas 30 mensagens, e não a conversa inteira.",
-      "O modelo de arte pode ser renomeado pela tela, com lápis e lixeira no cartão.",
-      "O aviso antes de remover um modelo de arte passa a contar as automações que o usam junto com outros modelos.",
-      "O cartão de configuração das automações permite marcar várias opções, como os dias da semana.",
-      "O cartão de configuração das automações ganha o filtro do catálogo, o mesmo da tela Passar atendimento: campo, comparação e valor, com sugestões do próprio catálogo.",
-      "As automações de postagem podem sortear entre vários modelos de arte, usando só os que servem para o item.",
-      "As marcas do WhatsApp e do Telegram aparecem sempre coloridas, conectado ou não."
+      "A busca do catálogo feita pelo agente passa a entender palavra por palavra: alugar, aluguel e locação valem o mesmo.",
+      "A imagem que o Als Copilot cria na conversa pode ser publicada ou enviada em seguida, sem anexar de novo.",
+      "O que chega pelo WhatsApp ou pelo Telegram enquanto o Als Copilot está pensando é atendido logo depois, sem se perder.",
+      "A ação marcada leva o texto inteiro, com os parágrafos. Texto grande demais é recusado com aviso, em vez de sair cortado.",
+      "O Als Copilot cadastra e atualiza itens do catálogo já com as fotos enviadas por link.",
+      "Arquivos de até 30 MB recebidos pelo WhatsApp ou pelo Telegram chegam ao Als Copilot para leitura.",
+      "A prévia de um modelo de arte usa um item do mesmo tipo que o modelo anuncia.",
+      "Ao cadastrar um item, o Als Copilot orienta que quem atende se define na tela Passar atendimento.",
+      "Ao mandar o link para conectar uma conta, o Als Copilot avisa que cada link conecta uma conta só.",
+      "O aviso de automação que continua em conversa chega primeiro pelo Telegram do próprio agente, e a resposta fica no mesmo lugar.",
+      "Uma automação pode avisar uma pessoa só da administração, quando o assunto é dela.",
+      "A tela Usuários mostra só as pessoas da empresa, sem o filtro de papel e sem o nível de acesso.",
+      "O Als Copilot enxerga todos os usuários, com ou sem equipe, e altera o cadastro deles quando pedido.",
+      "A conversa mostra um alerta quando as ferramentas do sistema não ligam."
     ],
-    "novidades": "Contas conectadas da empresa, lead sem código atendido e filtro do catálogo nas automações As contas conectadas passam a ser da empresa: a administração vê e configura todas, e a única escolha em cada conta é quais agentes a usam. A opção «Só eu» saiu, e a conta nova nasce liberada ao Als Copilot. A conta que está sem acesso aparece na tela Conexões, e o Als Copilot consulta na conversa o que está conectado. O lead que chega sem código é chamado pelo agente de atendimento, que lê a publicação de onde ele veio, e só depois é passado. Quando o Als Copilot recomeça uma conversa longa, leva só as últimas 30 mensagens, e não a conversa inteira. O modelo de arte pode ser renomeado pela tela, com lápis e lixeira no cartão. O aviso antes de remover um modelo de arte passa a contar as automações que o usam junto com outros modelos. O cartão de configuração das automações permite marcar várias opções, como os dias da semana. O cartão de configuração das automações ganha o filtro do catálogo, o mesmo da tela Passar atendimento: campo, comparação e valor, com sugestões do próprio catálogo. As automações de postagem podem sortear entre vários modelos de arte, usando só os que servem para o item. As marcas do WhatsApp e do Telegram aparecem sempre coloridas, conectado ou não.",
+    "novidades": "O Als Copilot não perde o que você manda, entende melhor o catálogo e publica a arte que criou A busca do catálogo feita pelo agente passa a entender palavra por palavra: alugar, aluguel e locação valem o mesmo. A imagem que o Als Copilot cria na conversa pode ser publicada ou enviada em seguida, sem anexar de novo. O que chega pelo WhatsApp ou pelo Telegram enquanto o Als Copilot está pensando é atendido logo depois, sem se perder. A ação marcada leva o texto inteiro, com os parágrafos. Texto grande demais é recusado com aviso, em vez de sair cortado. O Als Copilot cadastra e atualiza itens do catálogo já com as fotos enviadas por link. Arquivos de até 30 MB recebidos pelo WhatsApp ou pelo Telegram chegam ao Als Copilot para leitura. A prévia de um modelo de arte usa um item do mesmo tipo que o modelo anuncia. Ao cadastrar um item, o Als Copilot orienta que quem atende se define na tela Passar atendimento. Ao mandar o link para conectar uma conta, o Als Copilot avisa que cada link conecta uma conta só. O aviso de automação que continua em conversa chega primeiro pelo Telegram do próprio agente, e a resposta fica no mesmo lugar. Uma automação pode avisar uma pessoa só da administração, quando o assunto é dela. A tela Usuários mostra só as pessoas da empresa, sem o filtro de papel e sem o nível de acesso. O Als Copilot enxerga todos os usuários, com ou sem equipe, e altera o cadastro deles quando pedido. A conversa mostra um alerta quando as ferramentas do sistema não ligam.",
     "obrigatoria": false,
-    "publicada_em": "2026-11-27"
+    "publicada_em": "2026-11-30"
   },
   "anteriores": [
+    {
+      "versao": "1.10.7",
+      "titulo": "Contas conectadas da empresa, lead sem código atendido e filtro do catálogo nas automações",
+      "itens": [
+        "As contas conectadas passam a ser da empresa: a administração vê e configura todas, e a única escolha em cada conta é quais agentes a usam. A opção «Só eu» saiu, e a conta nova nasce liberada ao Als Copilot.",
+        "A conta que está sem acesso aparece na tela Conexões, e o Als Copilot consulta na conversa o que está conectado.",
+        "O lead que chega sem código é chamado pelo agente de atendimento, que lê a publicação de onde ele veio, e só depois é passado.",
+        "Quando o Als Copilot recomeça uma conversa longa, leva só as últimas 30 mensagens, e não a conversa inteira.",
+        "O modelo de arte pode ser renomeado pela tela, com lápis e lixeira no cartão.",
+        "O aviso antes de remover um modelo de arte passa a contar as automações que o usam junto com outros modelos.",
+        "O cartão de configuração das automações permite marcar várias opções, como os dias da semana.",
+        "O cartão de configuração das automações ganha o filtro do catálogo, o mesmo da tela Passar atendimento: campo, comparação e valor, com sugestões do próprio catálogo.",
+        "As automações de postagem podem sortear entre vários modelos de arte, usando só os que servem para o item.",
+        "As marcas do WhatsApp e do Telegram aparecem sempre coloridas, conectado ou não."
+      ],
+      "novidades": "Contas conectadas da empresa, lead sem código atendido e filtro do catálogo nas automações As contas conectadas passam a ser da empresa: a administração vê e configura todas, e a única escolha em cada conta é quais agentes a usam. A opção «Só eu» saiu, e a conta nova nasce liberada ao Als Copilot. A conta que está sem acesso aparece na tela Conexões, e o Als Copilot consulta na conversa o que está conectado. O lead que chega sem código é chamado pelo agente de atendimento, que lê a publicação de onde ele veio, e só depois é passado. Quando o Als Copilot recomeça uma conversa longa, leva só as últimas 30 mensagens, e não a conversa inteira. O modelo de arte pode ser renomeado pela tela, com lápis e lixeira no cartão. O aviso antes de remover um modelo de arte passa a contar as automações que o usam junto com outros modelos. O cartão de configuração das automações permite marcar várias opções, como os dias da semana. O cartão de configuração das automações ganha o filtro do catálogo, o mesmo da tela Passar atendimento: campo, comparação e valor, com sugestões do próprio catálogo. As automações de postagem podem sortear entre vários modelos de arte, usando só os que servem para o item. As marcas do WhatsApp e do Telegram aparecem sempre coloridas, conectado ou não.",
+      "obrigatoria": false,
+      "publicada_em": "2026-11-27"
+    },
     {
       "versao": "1.10.6",
       "titulo": "Biblioteca de skills da ALS, skills compartilhadas com a empresa e conexões numa lista só",
