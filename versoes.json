@@ -1,28 +1,50 @@
 {
   "atual": {
-    "versao": "1.10.8",
-    "titulo": "O Als Copilot não perde o que você manda, entende melhor o catálogo e publica a arte que criou",
+    "versao": "1.10.9",
+    "titulo": "Criar agente com IA entrega um agente completo, e o Als Copilot da conversa volta a saber como trabalhar na casa",
     "itens": [
-      "A busca do catálogo feita pelo agente passa a entender palavra por palavra: alugar, aluguel e locação valem o mesmo.",
-      "A imagem que o Als Copilot cria na conversa pode ser publicada ou enviada em seguida, sem anexar de novo.",
-      "O que chega pelo WhatsApp ou pelo Telegram enquanto o Als Copilot está pensando é atendido logo depois, sem se perder.",
-      "A ação marcada leva o texto inteiro, com os parágrafos. Texto grande demais é recusado com aviso, em vez de sair cortado.",
-      "O Als Copilot cadastra e atualiza itens do catálogo já com as fotos enviadas por link.",
-      "Arquivos de até 30 MB recebidos pelo WhatsApp ou pelo Telegram chegam ao Als Copilot para leitura.",
-      "A prévia de um modelo de arte usa um item do mesmo tipo que o modelo anuncia.",
-      "Ao cadastrar um item, o Als Copilot orienta que quem atende se define na tela Passar atendimento.",
-      "Ao mandar o link para conectar uma conta, o Als Copilot avisa que cada link conecta uma conta só.",
-      "O aviso de automação que continua em conversa chega primeiro pelo Telegram do próprio agente, e a resposta fica no mesmo lugar.",
-      "Uma automação pode avisar uma pessoa só da administração, quando o assunto é dela.",
-      "A tela Usuários mostra só as pessoas da empresa, sem o filtro de papel e sem o nível de acesso.",
-      "O Als Copilot enxerga todos os usuários, com ou sem equipe, e altera o cadastro deles quando pedido.",
-      "A conversa mostra um alerta quando as ferramentas do sistema não ligam."
+      "Em Agentes, o Criar agente com IA faz perguntas, pesquisa e entrega o agente completo, com personalidade, skills e ferramentas. O cadastro em branco saiu.",
+      "Pedindo um agente na conversa, o Als Copilot pergunta o que falta e cria o agente completo, com skills.",
+      "Uma skill nova com o mesmo nome de outra é guardada separada, com o nome do agente, sem trocar a antiga.",
+      "Na tela de conversa, o Als Copilot sabe a empresa em que trabalha, o papel de quem fala e guarda um caderno de cada pessoa.",
+      "O catálogo é cadastrado e atualizado na hora, e a resposta mostra o que foi gravado e o que era antes.",
+      "Novo agente pronto de atendimento comercial, que vende o catálogo da empresa.",
+      "A tela Empresa ganhou o horário de funcionamento.",
+      "A conexão do WhatsApp saiu da tela de Conexões.",
+      "Pela tela de conversa, o agente de atendimento passa o atendimento de verdade, com um cliente de teste em cada conversa.",
+      "A mensagem direta à administração leva do que se trata, quem pediu e quando, e tenta primeiro os canais da pessoa.",
+      "Um assistente de fora se conecta pelo login da própria pessoa, e a tela Agentes de fora mostra quem está conectado.",
+      "Ao conectar uma assinatura, a janela é avisada assim que o login termina.",
+      "O motor de inteligência artificial foi atualizado."
     ],
-    "novidades": "O Als Copilot não perde o que você manda, entende melhor o catálogo e publica a arte que criou A busca do catálogo feita pelo agente passa a entender palavra por palavra: alugar, aluguel e locação valem o mesmo. A imagem que o Als Copilot cria na conversa pode ser publicada ou enviada em seguida, sem anexar de novo. O que chega pelo WhatsApp ou pelo Telegram enquanto o Als Copilot está pensando é atendido logo depois, sem se perder. A ação marcada leva o texto inteiro, com os parágrafos. Texto grande demais é recusado com aviso, em vez de sair cortado. O Als Copilot cadastra e atualiza itens do catálogo já com as fotos enviadas por link. Arquivos de até 30 MB recebidos pelo WhatsApp ou pelo Telegram chegam ao Als Copilot para leitura. A prévia de um modelo de arte usa um item do mesmo tipo que o modelo anuncia. Ao cadastrar um item, o Als Copilot orienta que quem atende se define na tela Passar atendimento. Ao mandar o link para conectar uma conta, o Als Copilot avisa que cada link conecta uma conta só. O aviso de automação que continua em conversa chega primeiro pelo Telegram do próprio agente, e a resposta fica no mesmo lugar. Uma automação pode avisar uma pessoa só da administração, quando o assunto é dela. A tela Usuários mostra só as pessoas da empresa, sem o filtro de papel e sem o nível de acesso. O Als Copilot enxerga todos os usuários, com ou sem equipe, e altera o cadastro deles quando pedido. A conversa mostra um alerta quando as ferramentas do sistema não ligam.",
+    "novidades": "Criar agente com IA entrega um agente completo, e o Als Copilot da conversa volta a saber como trabalhar na casa Em Agentes, o Criar agente com IA faz perguntas, pesquisa e entrega o agente completo, com personalidade, skills e ferramentas. O cadastro em branco saiu. Pedindo um agente na conversa, o Als Copilot pergunta o que falta e cria o agente completo, com skills. Uma skill nova com o mesmo nome de outra é guardada separada, com o nome do agente, sem trocar a antiga. Na tela de conversa, o Als Copilot sabe a empresa em que trabalha, o papel de quem fala e guarda um caderno de cada pessoa. O catálogo é cadastrado e atualizado na hora, e a resposta mostra o que foi gravado e o que era antes. Novo agente pronto de atendimento comercial, que vende o catálogo da empresa. A tela Empresa ganhou o horário de funcionamento. A conexão do WhatsApp saiu da tela de Conexões. Pela tela de conversa, o agente de atendimento passa o atendimento de verdade, com um cliente de teste em cada conversa. A mensagem direta à administração leva do que se trata, quem pediu e quando, e tenta primeiro os canais da pessoa. Um assistente de fora se conecta pelo login da própria pessoa, e a tela Agentes de fora mostra quem está conectado. Ao conectar uma assinatura, a janela é avisada assim que o login termina. O motor de inteligência artificial foi atualizado.",
     "obrigatoria": false,
     "publicada_em": "2026-11-30"
   },
   "anteriores": [
+    {
+      "versao": "1.10.8",
+      "titulo": "O Als Copilot não perde o que você manda, entende melhor o catálogo e publica a arte que criou",
+      "itens": [
+        "A busca do catálogo feita pelo agente passa a entender palavra por palavra: alugar, aluguel e locação valem o mesmo.",
+        "A imagem que o Als Copilot cria na conversa pode ser publicada ou enviada em seguida, sem anexar de novo.",
+        "O que chega pelo WhatsApp ou pelo Telegram enquanto o Als Copilot está pensando é atendido logo depois, sem se perder.",
+        "A ação marcada leva o texto inteiro, com os parágrafos. Texto grande demais é recusado com aviso, em vez de sair cortado.",
+        "O Als Copilot cadastra e atualiza itens do catálogo já com as fotos enviadas por link.",
+        "Arquivos de até 30 MB recebidos pelo WhatsApp ou pelo Telegram chegam ao Als Copilot para leitura.",
+        "A prévia de um modelo de arte usa um item do mesmo tipo que o modelo anuncia.",
+        "Ao cadastrar um item, o Als Copilot orienta que quem atende se define na tela Passar atendimento.",
+        "Ao mandar o link para conectar uma conta, o Als Copilot avisa que cada link conecta uma conta só.",
+        "O aviso de automação que continua em conversa chega primeiro pelo Telegram do próprio agente, e a resposta fica no mesmo lugar.",
+        "Uma automação pode avisar uma pessoa só da administração, quando o assunto é dela.",
+        "A tela Usuários mostra só as pessoas da empresa, sem o filtro de papel e sem o nível de acesso.",
+        "O Als Copilot enxerga todos os usuários, com ou sem equipe, e altera o cadastro deles quando pedido.",
+        "A conversa mostra um alerta quando as ferramentas do sistema não ligam."
+      ],
+      "novidades": "O Als Copilot não perde o que você manda, entende melhor o catálogo e publica a arte que criou A busca do catálogo feita pelo agente passa a entender palavra por palavra: alugar, aluguel e locação valem o mesmo. A imagem que o Als Copilot cria na conversa pode ser publicada ou enviada em seguida, sem anexar de novo. O que chega pelo WhatsApp ou pelo Telegram enquanto o Als Copilot está pensando é atendido logo depois, sem se perder. A ação marcada leva o texto inteiro, com os parágrafos. Texto grande demais é recusado com aviso, em vez de sair cortado. O Als Copilot cadastra e atualiza itens do catálogo já com as fotos enviadas por link. Arquivos de até 30 MB recebidos pelo WhatsApp ou pelo Telegram chegam ao Als Copilot para leitura. A prévia de um modelo de arte usa um item do mesmo tipo que o modelo anuncia. Ao cadastrar um item, o Als Copilot orienta que quem atende se define na tela Passar atendimento. Ao mandar o link para conectar uma conta, o Als Copilot avisa que cada link conecta uma conta só. O aviso de automação que continua em conversa chega primeiro pelo Telegram do próprio agente, e a resposta fica no mesmo lugar. Uma automação pode avisar uma pessoa só da administração, quando o assunto é dela. A tela Usuários mostra só as pessoas da empresa, sem o filtro de papel e sem o nível de acesso. O Als Copilot enxerga todos os usuários, com ou sem equipe, e altera o cadastro deles quando pedido. A conversa mostra um alerta quando as ferramentas do sistema não ligam.",
+      "obrigatoria": false,
+      "publicada_em": "2026-11-30"
+    },
     {
       "versao": "1.10.7",
       "titulo": "Contas conectadas da empresa, lead sem código atendido e filtro do catálogo nas automações",
@@ -339,27 +361,6 @@
         "O lead com pedido de Lead Frio esperando decisão deixa de aparecer como parado no nome de quem pediu."
       ],
       "novidades": "O Resumo só aponta como parado o lead que ninguém tocou No Resumo, o lead de quem já tocou no cartão do atendimento deixa de aparecer como parado. O lead com pedido de Lead Frio esperando decisão deixa de aparecer como parado no nome de quem pediu.",
-      "obrigatoria": false,
-      "publicada_em": "2026-11-11"
-    },
-    {
-      "versao": "1.9.1",
-      "titulo": "O lead fica com uma pessoa só, e todas as telas mostram o mesmo nome",
-      "itens": [
-        "Com quem está cada lead passou a ter uma definição única: o card do funil, quem enxerga o lead, a cobrança, o Resumo, a conversa e os relatórios mostram sempre a mesma pessoa, a última que recebeu o lead.",
-        "Quando o lead é passado adiante, o card do funil troca de nome sozinho e quem passou deixa de vê-lo na lista dele.",
-        "O Resumo mostra uma linha por lead, com o nome de quem está com ele, e troca na tela na hora em que o lead muda de mãos.",
-        "No Resumo, o 'sem atender' conta só para quem está com o lead, e o lead que alguém atende não aparece como parado.",
-        "A conversa do lead mostra com quem ele está enquanto o agente segue respondendo.",
-        "Em Pegar atendimento, 'Com você agora' mostra só o que ainda está com a pessoa.",
-        "Quem assume pela tela Atendimentos passa a ser a pessoa do card, e o toque de um colega no cartão antigo não muda o atendimento.",
-        "A cobrança, o lembrete de compromisso e o recado de que o cliente voltou a falar vão só a quem está com o lead.",
-        "Quem devolve o lead ao agente deixa de aparecer como quem o atende.",
-        "Os relatórios contam como atendendo só quem está com o lead.",
-        "O agente deixa de citar ao cliente o nome de quem já passou o atendimento adiante.",
-        "A tela Conexões e a regra das contas liberadas a cada agente passam a valer sempre."
-      ],
-      "novidades": "O lead fica com uma pessoa só, e todas as telas mostram o mesmo nome Com quem está cada lead passou a ter uma definição única: o card do funil, quem enxerga o lead, a cobrança, o Resumo, a conversa e os relatórios mostram sempre a mesma pessoa, a última que recebeu o lead. Quando o lead é passado adiante, o card do funil troca de nome sozinho e quem passou deixa de vê-lo na lista dele. O Resumo mostra uma linha por lead, com o nome de quem está com ele, e troca na tela na hora em que o lead muda de mãos. No Resumo, o 'sem atender' conta só para quem está com o lead, e o lead que alguém atende não aparece como parado. A conversa do lead mostra com quem ele está enquanto o agente segue respondendo. Em Pegar atendimento, 'Com você agora' mostra só o que ainda está com a pessoa. Quem assume pela tela Atendimentos passa a ser a pessoa do card, e o toque de um colega no cartão antigo não muda o atendimento. A cobrança, o lembrete de compromisso e o recado de que o cliente voltou a falar vão só a quem está com o lead. Quem devolve o lead ao agente deixa de aparecer como quem o atende. Os relatórios contam como atendendo só quem está com o lead. O agente deixa de citar ao cliente o nome de quem já passou o atendimento adiante. A tela Conexões e a regra das contas liberadas a cada agente passam a valer sempre.",
       "obrigatoria": false,
       "publicada_em": "2026-11-11"
     }
