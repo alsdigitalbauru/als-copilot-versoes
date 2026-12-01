@@ -1,27 +1,43 @@
 {
   "atual": {
-    "versao": "1.10.9",
-    "titulo": "Criar agente com IA entrega um agente completo, e o Als Copilot da conversa volta a saber como trabalhar na casa",
+    "versao": "1.10.10",
+    "titulo": "Todo pedido fica guardado no sistema, a voz ao vivo fica mais limpa e o aviso à equipe tem mais um caminho",
     "itens": [
-      "Em Agentes, o Criar agente com IA faz perguntas, pesquisa e entrega o agente completo, com personalidade, skills e ferramentas. O cadastro em branco saiu.",
-      "Pedindo um agente na conversa, o Als Copilot pergunta o que falta e cria o agente completo, com skills.",
-      "Uma skill nova com o mesmo nome de outra é guardada separada, com o nome do agente, sem trocar a antiga.",
-      "Na tela de conversa, o Als Copilot sabe a empresa em que trabalha, o papel de quem fala e guarda um caderno de cada pessoa.",
-      "O catálogo é cadastrado e atualizado na hora, e a resposta mostra o que foi gravado e o que era antes.",
-      "Novo agente pronto de atendimento comercial, que vende o catálogo da empresa.",
-      "A tela Empresa ganhou o horário de funcionamento.",
-      "A conexão do WhatsApp saiu da tela de Conexões.",
-      "Pela tela de conversa, o agente de atendimento passa o atendimento de verdade, com um cliente de teste em cada conversa.",
-      "A mensagem direta à administração leva do que se trata, quem pediu e quando, e tenta primeiro os canais da pessoa.",
-      "Um assistente de fora se conecta pelo login da própria pessoa, e a tela Agentes de fora mostra quem está conectado.",
-      "Ao conectar uma assinatura, a janela é avisada assim que o login termina.",
-      "O motor de inteligência artificial foi atualizado."
+      "Todo pedido feito ao Als Copilot (automação, site, sistema ou o que ele ainda não faz) fica guardado e aparece em Pedidos, na tela Automações, com a marca Site ou Outro.",
+      "A ligação por voz cumprimenta pelo nome, mostra o tempo da chamada e escreve na tela só o que for pedido.",
+      "A administração e o titular passam a trocar o e-mail e as telas de cada usuário, pela tela de Usuários ou pedindo ao Als Copilot.",
+      "Sem nenhum WhatsApp comum conectado, o aviso à equipe passa a sair pelo WhatsApp oficial, e a tela da Secretária mostra o que falta para ele enviar.",
+      "O WhatsApp passa a conectar com a versão atual informada por ele, e volta quando a anterior deixa de ser aceita.",
+      "O WhatsApp oficial que não está entregando as mensagens aparece na tela, com o que fazer.",
+      "O agente pronto passa a ver a foto que o cliente manda, e dá para escrever como ele se apresenta."
     ],
-    "novidades": "Criar agente com IA entrega um agente completo, e o Als Copilot da conversa volta a saber como trabalhar na casa Em Agentes, o Criar agente com IA faz perguntas, pesquisa e entrega o agente completo, com personalidade, skills e ferramentas. O cadastro em branco saiu. Pedindo um agente na conversa, o Als Copilot pergunta o que falta e cria o agente completo, com skills. Uma skill nova com o mesmo nome de outra é guardada separada, com o nome do agente, sem trocar a antiga. Na tela de conversa, o Als Copilot sabe a empresa em que trabalha, o papel de quem fala e guarda um caderno de cada pessoa. O catálogo é cadastrado e atualizado na hora, e a resposta mostra o que foi gravado e o que era antes. Novo agente pronto de atendimento comercial, que vende o catálogo da empresa. A tela Empresa ganhou o horário de funcionamento. A conexão do WhatsApp saiu da tela de Conexões. Pela tela de conversa, o agente de atendimento passa o atendimento de verdade, com um cliente de teste em cada conversa. A mensagem direta à administração leva do que se trata, quem pediu e quando, e tenta primeiro os canais da pessoa. Um assistente de fora se conecta pelo login da própria pessoa, e a tela Agentes de fora mostra quem está conectado. Ao conectar uma assinatura, a janela é avisada assim que o login termina. O motor de inteligência artificial foi atualizado.",
+    "novidades": "Todo pedido fica guardado no sistema, a voz ao vivo fica mais limpa e o aviso à equipe tem mais um caminho Todo pedido feito ao Als Copilot (automação, site, sistema ou o que ele ainda não faz) fica guardado e aparece em Pedidos, na tela Automações, com a marca Site ou Outro. A ligação por voz cumprimenta pelo nome, mostra o tempo da chamada e escreve na tela só o que for pedido. A administração e o titular passam a trocar o e-mail e as telas de cada usuário, pela tela de Usuários ou pedindo ao Als Copilot. Sem nenhum WhatsApp comum conectado, o aviso à equipe passa a sair pelo WhatsApp oficial, e a tela da Secretária mostra o que falta para ele enviar. O WhatsApp passa a conectar com a versão atual informada por ele, e volta quando a anterior deixa de ser aceita. O WhatsApp oficial que não está entregando as mensagens aparece na tela, com o que fazer. O agente pronto passa a ver a foto que o cliente manda, e dá para escrever como ele se apresenta.",
     "obrigatoria": false,
-    "publicada_em": "2026-11-30"
+    "publicada_em": "2026-12-01"
   },
   "anteriores": [
+    {
+      "versao": "1.10.9",
+      "titulo": "Criar agente com IA entrega um agente completo, e o Als Copilot da conversa volta a saber como trabalhar na casa",
+      "itens": [
+        "Em Agentes, o Criar agente com IA faz perguntas, pesquisa e entrega o agente completo, com personalidade, skills e ferramentas. O cadastro em branco saiu.",
+        "Pedindo um agente na conversa, o Als Copilot pergunta o que falta e cria o agente completo, com skills.",
+        "Uma skill nova com o mesmo nome de outra é guardada separada, com o nome do agente, sem trocar a antiga.",
+        "Na tela de conversa, o Als Copilot sabe a empresa em que trabalha, o papel de quem fala e guarda um caderno de cada pessoa.",
+        "O catálogo é cadastrado e atualizado na hora, e a resposta mostra o que foi gravado e o que era antes.",
+        "Novo agente pronto de atendimento comercial, que vende o catálogo da empresa.",
+        "A tela Empresa ganhou o horário de funcionamento.",
+        "A conexão do WhatsApp saiu da tela de Conexões.",
+        "Pela tela de conversa, o agente de atendimento passa o atendimento de verdade, com um cliente de teste em cada conversa.",
+        "A mensagem direta à administração leva do que se trata, quem pediu e quando, e tenta primeiro os canais da pessoa.",
+        "Um assistente de fora se conecta pelo login da própria pessoa, e a tela Agentes de fora mostra quem está conectado.",
+        "Ao conectar uma assinatura, a janela é avisada assim que o login termina.",
+        "O motor de inteligência artificial foi atualizado."
+      ],
+      "novidades": "Criar agente com IA entrega um agente completo, e o Als Copilot da conversa volta a saber como trabalhar na casa Em Agentes, o Criar agente com IA faz perguntas, pesquisa e entrega o agente completo, com personalidade, skills e ferramentas. O cadastro em branco saiu. Pedindo um agente na conversa, o Als Copilot pergunta o que falta e cria o agente completo, com skills. Uma skill nova com o mesmo nome de outra é guardada separada, com o nome do agente, sem trocar a antiga. Na tela de conversa, o Als Copilot sabe a empresa em que trabalha, o papel de quem fala e guarda um caderno de cada pessoa. O catálogo é cadastrado e atualizado na hora, e a resposta mostra o que foi gravado e o que era antes. Novo agente pronto de atendimento comercial, que vende o catálogo da empresa. A tela Empresa ganhou o horário de funcionamento. A conexão do WhatsApp saiu da tela de Conexões. Pela tela de conversa, o agente de atendimento passa o atendimento de verdade, com um cliente de teste em cada conversa. A mensagem direta à administração leva do que se trata, quem pediu e quando, e tenta primeiro os canais da pessoa. Um assistente de fora se conecta pelo login da própria pessoa, e a tela Agentes de fora mostra quem está conectado. Ao conectar uma assinatura, a janela é avisada assim que o login termina. O motor de inteligência artificial foi atualizado.",
+      "obrigatoria": false,
+      "publicada_em": "2026-11-30"
+    },
     {
       "versao": "1.10.8",
       "titulo": "O Als Copilot não perde o que você manda, entende melhor o catálogo e publica a arte que criou",
