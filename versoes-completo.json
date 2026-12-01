@@ -1,21 +1,37 @@
 {
   "atual": {
-    "versao": "1.10.10",
-    "titulo": "Todo pedido fica guardado no sistema, a voz ao vivo fica mais limpa e o aviso à equipe tem mais um caminho",
+    "versao": "2.0.0",
+    "titulo": "O Als Copilot é a mesma conversa em todo canal, e o cliente conversa pelo link",
     "itens": [
-      "Todo pedido feito ao Als Copilot (automação, site, sistema ou o que ele ainda não faz) fica guardado e aparece em Pedidos, na tela Automações, com a marca Site ou Outro.",
-      "A ligação por voz cumprimenta pelo nome, mostra o tempo da chamada e escreve na tela só o que for pedido.",
-      "A administração e o titular passam a trocar o e-mail e as telas de cada usuário, pela tela de Usuários ou pedindo ao Als Copilot.",
-      "Sem nenhum WhatsApp comum conectado, o aviso à equipe passa a sair pelo WhatsApp oficial, e a tela da Secretária mostra o que falta para ele enviar.",
-      "O WhatsApp passa a conectar com a versão atual informada por ele, e volta quando a anterior deixa de ser aceita.",
-      "O WhatsApp oficial que não está entregando as mensagens aparece na tela, com o que fazer.",
-      "O agente pronto passa a ver a foto que o cliente manda, e dá para escrever como ele se apresenta."
+      "O Telegram e o WhatsApp do Als Copilot passam a ser a mesma conversa da tela: o que se fala em um aparece nos outros.",
+      "O cliente e quem atende conversam dentro do Als Copilot, por um link que a empresa manda.",
+      "Depois do link enviado, o WhatsApp do cliente só recebe o link e os avisos, e o agente fica calado ali.",
+      "Quem entra pelo link pessoal não é mais parado pela troca de senha.",
+      "O app instalado a partir do link entra igual ao navegador.",
+      "O dono cola a chave de uma automação por um link seguro, direto do celular.",
+      "O Als Copilot não conversa com o lead: quem está com ele é avisado e quem envia a mensagem é o agente de atendimento."
     ],
-    "novidades": "Todo pedido fica guardado no sistema, a voz ao vivo fica mais limpa e o aviso à equipe tem mais um caminho Todo pedido feito ao Als Copilot (automação, site, sistema ou o que ele ainda não faz) fica guardado e aparece em Pedidos, na tela Automações, com a marca Site ou Outro. A ligação por voz cumprimenta pelo nome, mostra o tempo da chamada e escreve na tela só o que for pedido. A administração e o titular passam a trocar o e-mail e as telas de cada usuário, pela tela de Usuários ou pedindo ao Als Copilot. Sem nenhum WhatsApp comum conectado, o aviso à equipe passa a sair pelo WhatsApp oficial, e a tela da Secretária mostra o que falta para ele enviar. O WhatsApp passa a conectar com a versão atual informada por ele, e volta quando a anterior deixa de ser aceita. O WhatsApp oficial que não está entregando as mensagens aparece na tela, com o que fazer. O agente pronto passa a ver a foto que o cliente manda, e dá para escrever como ele se apresenta.",
+    "novidades": "O Als Copilot é a mesma conversa em todo canal, e o cliente conversa pelo link O Telegram e o WhatsApp do Als Copilot passam a ser a mesma conversa da tela: o que se fala em um aparece nos outros. O cliente e quem atende conversam dentro do Als Copilot, por um link que a empresa manda. Depois do link enviado, o WhatsApp do cliente só recebe o link e os avisos, e o agente fica calado ali. Quem entra pelo link pessoal não é mais parado pela troca de senha. O app instalado a partir do link entra igual ao navegador. O dono cola a chave de uma automação por um link seguro, direto do celular. O Als Copilot não conversa com o lead: quem está com ele é avisado e quem envia a mensagem é o agente de atendimento.",
     "obrigatoria": false,
     "publicada_em": "2026-12-01"
   },
   "anteriores": [
+    {
+      "versao": "1.10.10",
+      "titulo": "Todo pedido fica guardado no sistema, a voz ao vivo fica mais limpa e o aviso à equipe tem mais um caminho",
+      "itens": [
+        "Todo pedido feito ao Als Copilot (automação, site, sistema ou o que ele ainda não faz) fica guardado e aparece em Pedidos, na tela Automações, com a marca Site ou Outro.",
+        "A ligação por voz cumprimenta pelo nome, mostra o tempo da chamada e escreve na tela só o que for pedido.",
+        "A administração e o titular passam a trocar o e-mail e as telas de cada usuário, pela tela de Usuários ou pedindo ao Als Copilot.",
+        "Sem nenhum WhatsApp comum conectado, o aviso à equipe passa a sair pelo WhatsApp oficial, e a tela da Secretária mostra o que falta para ele enviar.",
+        "O WhatsApp passa a conectar com a versão atual informada por ele, e volta quando a anterior deixa de ser aceita.",
+        "O WhatsApp oficial que não está entregando as mensagens aparece na tela, com o que fazer.",
+        "O agente pronto passa a ver a foto que o cliente manda, e dá para escrever como ele se apresenta."
+      ],
+      "novidades": "Todo pedido fica guardado no sistema, a voz ao vivo fica mais limpa e o aviso à equipe tem mais um caminho Todo pedido feito ao Als Copilot (automação, site, sistema ou o que ele ainda não faz) fica guardado e aparece em Pedidos, na tela Automações, com a marca Site ou Outro. A ligação por voz cumprimenta pelo nome, mostra o tempo da chamada e escreve na tela só o que for pedido. A administração e o titular passam a trocar o e-mail e as telas de cada usuário, pela tela de Usuários ou pedindo ao Als Copilot. Sem nenhum WhatsApp comum conectado, o aviso à equipe passa a sair pelo WhatsApp oficial, e a tela da Secretária mostra o que falta para ele enviar. O WhatsApp passa a conectar com a versão atual informada por ele, e volta quando a anterior deixa de ser aceita. O WhatsApp oficial que não está entregando as mensagens aparece na tela, com o que fazer. O agente pronto passa a ver a foto que o cliente manda, e dá para escrever como ele se apresenta.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-01"
+    },
     {
       "versao": "1.10.9",
       "titulo": "Criar agente com IA entrega um agente completo, e o Als Copilot da conversa volta a saber como trabalhar na casa",
