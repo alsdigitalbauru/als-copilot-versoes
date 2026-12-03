@@ -1,17 +1,44 @@
 {
   "atual": {
-    "versao": "2.0.2",
-    "titulo": "O Als Copilot avisa o andamento com mais clareza",
+    "versao": "2.0.3",
+    "titulo": "O Als Copilot resolve mais coisas sozinho, e o atendimento pode ser por disponibilidade",
     "itens": [
-      "Antes da resposta final, o agente avisa que está reunindo o resultado, e a espera não fica em silêncio.",
-      "A tela passa a mostrar o resumo do raciocínio do agente enquanto ele trabalha.",
-      "As pesquisas terminam com prazo, custo e as fontes que divergem, para a decisão ficar mais fácil."
+      "O Als Copilot segue um texto de trabalho novo: faz até o fim o que pedem e só leva à ALS o envio que usa inteligência artificial a cada vez, a criação de site e a criação de aplicativo.",
+      "Nas conversas de cumprimento e bate-papo, ele deixa de fechar com sugestões.",
+      "Quando uma ferramenta já faz o pedido, ele a usa direto, e o envio que se repete sem inteligência artificial ele mesmo monta.",
+      "As sugestões do fim da resposta viraram botões: tocar envia a frase.",
+      "A pedido da administração, o Als Copilot cria usuário e troca senha, informa a senha provisória, e quem a recebe escolhe outra ao entrar.",
+      "Antes de mexer na conta de um usuário, ele confere de quem é, a partir do que a pessoa disse na conversa; conversa por canal sem cadastro não altera usuário nem senha.",
+      "A atualização do sistema pode ser instalada pela conversa, com a confirmação de quem administra.",
+      "A mesma falha repetida sobre o mesmo assunto deixa de gerar um novo aviso.",
+      "Atendimento por disponibilidade, ligado pela empresa que quiser: o menu Quem está disponível mostra quem está atendendo, a fila segue a ordem de chegada e o atendimento espera até alguém ser ligado.",
+      "Quem quiser pode ligar a opção de responder o lead digitando no Als Copilot: a mensagem sai pelo número do agente de atendimento, sem o telefone aparecer para quem atende.",
+      "Ao conectar uma assinatura de inteligência artificial, a pessoa escolhe a empresa, há uma segunda opção além da principal, e cada assinatura mostra o logo.",
+      "O Als Copilot pode ser passado para essa segunda assinatura e responder por ela, usando as ferramentas do sistema.",
+      "A tela de Arquivos aceita qualquer tipo de arquivo, menos programas, inclusive vídeos grandes.",
+      "O arquivo enviado pelo WhatsApp ou pelo Telegram chega ao agente mesmo quando é grande.",
+      "O sistema confere o conteúdo de cada arquivo recebido, na tela e nos canais; programas não entram como anexo.",
+      "A chave de receber os avisos da administração aparece também para Dono/sócio e, desligada, a pessoa deixa de receber esses avisos, inclusive os resumos do dia, da semana e do mês.",
+      "O aviso de pedido concluído ou descartado vai só para quem pediu.",
+      "A lista de aplicativos das Conexões deixou de oferecer um aplicativo de inteligência artificial."
     ],
-    "novidades": "O Als Copilot avisa o andamento com mais clareza Antes da resposta final, o agente avisa que está reunindo o resultado, e a espera não fica em silêncio. A tela passa a mostrar o resumo do raciocínio do agente enquanto ele trabalha. As pesquisas terminam com prazo, custo e as fontes que divergem, para a decisão ficar mais fácil.",
+    "novidades": "O Als Copilot resolve mais coisas sozinho, e o atendimento pode ser por disponibilidade O Als Copilot segue um texto de trabalho novo: faz até o fim o que pedem e só leva à ALS o envio que usa inteligência artificial a cada vez, a criação de site e a criação de aplicativo. Nas conversas de cumprimento e bate-papo, ele deixa de fechar com sugestões. Quando uma ferramenta já faz o pedido, ele a usa direto, e o envio que se repete sem inteligência artificial ele mesmo monta. As sugestões do fim da resposta viraram botões: tocar envia a frase. A pedido da administração, o Als Copilot cria usuário e troca senha, informa a senha provisória, e quem a recebe escolhe outra ao entrar. Antes de mexer na conta de um usuário, ele confere de quem é, a partir do que a pessoa disse na conversa; conversa por canal sem cadastro não altera usuário nem senha. A atualização do sistema pode ser instalada pela conversa, com a confirmação de quem administra. A mesma falha repetida sobre o mesmo assunto deixa de gerar um novo aviso. Atendimento por disponibilidade, ligado pela empresa que quiser: o menu Quem está disponível mostra quem está atendendo, a fila segue a ordem de chegada e o atendimento espera até alguém ser ligado. Quem quiser pode ligar a opção de responder o lead digitando no Als Copilot: a mensagem sai pelo número do agente de atendimento, sem o telefone aparecer para quem atende. Ao conectar uma assinatura de inteligência artificial, a pessoa escolhe a empresa, há uma segunda opção além da principal, e cada assinatura mostra o logo. O Als Copilot pode ser passado para essa segunda assinatura e responder por ela, usando as ferramentas do sistema. A tela de Arquivos aceita qualquer tipo de arquivo, menos programas, inclusive vídeos grandes. O arquivo enviado pelo WhatsApp ou pelo Telegram chega ao agente mesmo quando é grande. O sistema confere o conteúdo de cada arquivo recebido, na tela e nos canais; programas não entram como anexo. A chave de receber os avisos da administração aparece também para Dono/sócio e, desligada, a pessoa deixa de receber esses avisos, inclusive os resumos do dia, da semana e do mês. O aviso de pedido concluído ou descartado vai só para quem pediu. A lista de aplicativos das Conexões deixou de oferecer um aplicativo de inteligência artificial.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-02"
+    "publicada_em": "2026-12-03"
   },
   "anteriores": [
+    {
+      "versao": "2.0.2",
+      "titulo": "O Als Copilot avisa o andamento com mais clareza",
+      "itens": [
+        "Antes da resposta final, o agente avisa que está reunindo o resultado, e a espera não fica em silêncio.",
+        "A tela passa a mostrar o resumo do raciocínio do agente enquanto ele trabalha.",
+        "As pesquisas terminam com prazo, custo e as fontes que divergem, para a decisão ficar mais fácil."
+      ],
+      "novidades": "O Als Copilot avisa o andamento com mais clareza Antes da resposta final, o agente avisa que está reunindo o resultado, e a espera não fica em silêncio. A tela passa a mostrar o resumo do raciocínio do agente enquanto ele trabalha. As pesquisas terminam com prazo, custo e as fontes que divergem, para a decisão ficar mais fácil.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-02"
+    },
     {
       "versao": "2.0.1",
       "titulo": "O Als Copilot resolve mais por conta própria",
