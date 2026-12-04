@@ -1,18 +1,38 @@
 {
   "atual": {
-    "versao": "2.0.4",
-    "titulo": "A resposta de quem atende chega ao cliente no mesmo número em que ele está falando",
+    "versao": "2.0.5",
+    "titulo": "O Als Copilot resolve mais coisas sozinho, e o atendimento fica mais claro",
     "itens": [
-      "A mensagem de quem assume o atendimento, e o aviso de que assumiu, passam a sair no mesmo número de WhatsApp em que o cliente está conversando.",
-      "Com uma pessoa atendendo, o cliente deixa de ver o sinal de digitando.",
-      "O agente de atendimento passa a responder uma vez só quando chega outra mensagem enquanto ele prepara a resposta.",
-      "O Als Copilot passa a abrir, preencher e fotografar sites sozinho."
+      "O Als Copilot manda o link seguro para colar a chave de uma automação, direto a quem pediu, sem a chave passar pela conversa.",
+      "Uma conta conectada que o serviço passa a recusar pode entrar de novo, sem remover, pelo botão Reconectar ou pela conversa.",
+      "O pedido de rotina reconhece as contas conectadas em nome da empresa.",
+      "Em vez de passar tarefa à pessoa, o Als Copilot oferece fazer e manda o link de conexão quando falta uma conta.",
+      "No WhatsApp e no Telegram as sugestões viram opções numeradas, e responder só o número escolhe a opção.",
+      "Na tela de conversa, a lista de próximos passos vira botão.",
+      "Quem responde pelo item pode receber o atendimento primeiro, ligado na tela Passar atendimento.",
+      "A Secretária usa qualquer WhatsApp ligado, comum ou oficial.",
+      "O card do negócio anda quando a pessoa assume ou responde o atendimento.",
+      "A etapa do negócio se troca dentro da própria conversa.",
+      "O recado a quem está com o atendimento deixa de se repetir na tela e no celular."
     ],
-    "novidades": "A resposta de quem atende chega ao cliente no mesmo número em que ele está falando A mensagem de quem assume o atendimento, e o aviso de que assumiu, passam a sair no mesmo número de WhatsApp em que o cliente está conversando. Com uma pessoa atendendo, o cliente deixa de ver o sinal de digitando. O agente de atendimento passa a responder uma vez só quando chega outra mensagem enquanto ele prepara a resposta. O Als Copilot passa a abrir, preencher e fotografar sites sozinho.",
+    "novidades": "O Als Copilot resolve mais coisas sozinho, e o atendimento fica mais claro O Als Copilot manda o link seguro para colar a chave de uma automação, direto a quem pediu, sem a chave passar pela conversa. Uma conta conectada que o serviço passa a recusar pode entrar de novo, sem remover, pelo botão Reconectar ou pela conversa. O pedido de rotina reconhece as contas conectadas em nome da empresa. Em vez de passar tarefa à pessoa, o Als Copilot oferece fazer e manda o link de conexão quando falta uma conta. No WhatsApp e no Telegram as sugestões viram opções numeradas, e responder só o número escolhe a opção. Na tela de conversa, a lista de próximos passos vira botão. Quem responde pelo item pode receber o atendimento primeiro, ligado na tela Passar atendimento. A Secretária usa qualquer WhatsApp ligado, comum ou oficial. O card do negócio anda quando a pessoa assume ou responde o atendimento. A etapa do negócio se troca dentro da própria conversa. O recado a quem está com o atendimento deixa de se repetir na tela e no celular.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-03"
+    "publicada_em": "2026-12-04"
   },
   "anteriores": [
+    {
+      "versao": "2.0.4",
+      "titulo": "A resposta de quem atende chega ao cliente no mesmo número em que ele está falando",
+      "itens": [
+        "A mensagem de quem assume o atendimento, e o aviso de que assumiu, passam a sair no mesmo número de WhatsApp em que o cliente está conversando.",
+        "Com uma pessoa atendendo, o cliente deixa de ver o sinal de digitando.",
+        "O agente de atendimento passa a responder uma vez só quando chega outra mensagem enquanto ele prepara a resposta.",
+        "O Als Copilot passa a abrir, preencher e fotografar sites sozinho."
+      ],
+      "novidades": "A resposta de quem atende chega ao cliente no mesmo número em que ele está falando A mensagem de quem assume o atendimento, e o aviso de que assumiu, passam a sair no mesmo número de WhatsApp em que o cliente está conversando. Com uma pessoa atendendo, o cliente deixa de ver o sinal de digitando. O agente de atendimento passa a responder uma vez só quando chega outra mensagem enquanto ele prepara a resposta. O Als Copilot passa a abrir, preencher e fotografar sites sozinho.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-03"
+    },
     {
       "versao": "2.0.3",
       "titulo": "O Als Copilot resolve mais coisas sozinho, e o atendimento pode ser por disponibilidade",
