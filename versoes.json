@@ -1,16 +1,33 @@
 {
   "atual": {
-    "versao": "2.0.6",
-    "titulo": "O Als Copilot passa a enxergar a conta recém-conectada e o que foi dito em outra conversa",
+    "versao": "2.0.7",
+    "titulo": "Novo lead no funil já começa o atendimento",
     "itens": [
-      "Conta conectada, reconectada ou desligada no meio da conversa passa a valer na mensagem seguinte, sem precisar abrir uma conversa nova.",
-      "Quando você fala de algo que está em outra conversa, o Als Copilot consulta as suas outras conversas e os avisos que você recebeu antes de pedir para repetir. Cada pessoa só alcança o que é dela."
+      "No funil, o botão Novo lead pede só nome, WhatsApp, e-mail e sobre o que o lead veio, e já começa o atendimento: quem vai atender recebe o aviso no WhatsApp.",
+      "No Novo lead, titular e administração escolhem quem vai atender, e o telefone que já está com alguém é avisado em vez de duplicar.",
+      "Com a conversa pelo sistema ligada, quem começa o atendimento para si escreve ao lead direto em Atendimentos.",
+      "As colunas que a empresa criou no funil mudam de lugar pelas setas.",
+      "A atualização ao vivo de uma tela fechada passa a ser encerrada na hora, e o sistema segue sem travar.",
+      "No celular, a tabela da resposta que não cabe vira um bloco por linha, sem rolar de lado.",
+      "O QR pedido na conversa abre no agente pedido, e testar o canal sem dizer o agente continua testando o principal.",
+      "Um agente de atendimento de serviços, montado sob medida, registra o pedido de orçamento e marca e remarca a visita na agenda."
     ],
-    "novidades": "O Als Copilot passa a enxergar a conta recém-conectada e o que foi dito em outra conversa Conta conectada, reconectada ou desligada no meio da conversa passa a valer na mensagem seguinte, sem precisar abrir uma conversa nova. Quando você fala de algo que está em outra conversa, o Als Copilot consulta as suas outras conversas e os avisos que você recebeu antes de pedir para repetir. Cada pessoa só alcança o que é dela.",
+    "novidades": "Novo lead no funil já começa o atendimento No funil, o botão Novo lead pede só nome, WhatsApp, e-mail e sobre o que o lead veio, e já começa o atendimento: quem vai atender recebe o aviso no WhatsApp. No Novo lead, titular e administração escolhem quem vai atender, e o telefone que já está com alguém é avisado em vez de duplicar. Com a conversa pelo sistema ligada, quem começa o atendimento para si escreve ao lead direto em Atendimentos. As colunas que a empresa criou no funil mudam de lugar pelas setas. A atualização ao vivo de uma tela fechada passa a ser encerrada na hora, e o sistema segue sem travar. No celular, a tabela da resposta que não cabe vira um bloco por linha, sem rolar de lado. O QR pedido na conversa abre no agente pedido, e testar o canal sem dizer o agente continua testando o principal. Um agente de atendimento de serviços, montado sob medida, registra o pedido de orçamento e marca e remarca a visita na agenda.",
     "obrigatoria": false,
     "publicada_em": "2026-12-04"
   },
   "anteriores": [
+    {
+      "versao": "2.0.6",
+      "titulo": "O Als Copilot passa a enxergar a conta recém-conectada e o que foi dito em outra conversa",
+      "itens": [
+        "Conta conectada, reconectada ou desligada no meio da conversa passa a valer na mensagem seguinte, sem precisar abrir uma conversa nova.",
+        "Quando você fala de algo que está em outra conversa, o Als Copilot consulta as suas outras conversas e os avisos que você recebeu antes de pedir para repetir. Cada pessoa só alcança o que é dela."
+      ],
+      "novidades": "O Als Copilot passa a enxergar a conta recém-conectada e o que foi dito em outra conversa Conta conectada, reconectada ou desligada no meio da conversa passa a valer na mensagem seguinte, sem precisar abrir uma conversa nova. Quando você fala de algo que está em outra conversa, o Als Copilot consulta as suas outras conversas e os avisos que você recebeu antes de pedir para repetir. Cada pessoa só alcança o que é dela.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-04"
+    },
     {
       "versao": "2.0.5",
       "titulo": "O Als Copilot resolve mais coisas sozinho, e o atendimento fica mais claro",
