@@ -1,16 +1,32 @@
 {
   "atual": {
-    "versao": "2.0.8",
-    "titulo": "Escolher quem recebe a mensagem à administração",
+    "versao": "2.0.9",
+    "titulo": "Mais arquivos de uma vez e avisos com jeito de amigo",
     "itens": [
-      "Na mensagem à administração da empresa pelo Als Copilot, escolhe-se quem recebe, uma pessoa ou várias, com uma chave para cada Dono/sócio.",
-      "A escolha de quem recebe passa a ser feita na escada de notificação e alcança também quem só tem Telegram."
+      "A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez.",
+      "O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando.",
+      "Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação.",
+      "Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados.",
+      "Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta.",
+      "Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta.",
+      "O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata."
     ],
-    "novidades": "Escolher quem recebe a mensagem à administração Na mensagem à administração da empresa pelo Als Copilot, escolhe-se quem recebe, uma pessoa ou várias, com uma chave para cada Dono/sócio. A escolha de quem recebe passa a ser feita na escada de notificação e alcança também quem só tem Telegram.",
+    "novidades": "Mais arquivos de uma vez e avisos com jeito de amigo A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez. O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando. Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação. Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados. Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta. Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta. O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata.",
     "obrigatoria": false,
     "publicada_em": "2026-12-05"
   },
   "anteriores": [
+    {
+      "versao": "2.0.8",
+      "titulo": "Escolher quem recebe a mensagem à administração",
+      "itens": [
+        "Na mensagem à administração da empresa pelo Als Copilot, escolhe-se quem recebe, uma pessoa ou várias, com uma chave para cada Dono/sócio.",
+        "A escolha de quem recebe passa a ser feita na escada de notificação e alcança também quem só tem Telegram."
+      ],
+      "novidades": "Escolher quem recebe a mensagem à administração Na mensagem à administração da empresa pelo Als Copilot, escolhe-se quem recebe, uma pessoa ou várias, com uma chave para cada Dono/sócio. A escolha de quem recebe passa a ser feita na escada de notificação e alcança também quem só tem Telegram.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-05"
+    },
     {
       "versao": "2.0.7",
       "titulo": "Novo lead no funil já começa o atendimento",
