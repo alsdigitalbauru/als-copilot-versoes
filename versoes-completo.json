@@ -1,22 +1,33 @@
 {
   "atual": {
-    "versao": "2.0.7",
-    "titulo": "Novo lead no funil já começa o atendimento",
+    "versao": "2.0.8",
+    "titulo": "Escolher quem recebe a mensagem à administração",
     "itens": [
-      "No funil, o botão Novo lead pede só nome, WhatsApp, e-mail e sobre o que o lead veio, e já começa o atendimento: quem vai atender recebe o aviso no WhatsApp.",
-      "No Novo lead, titular e administração escolhem quem vai atender, e o telefone que já está com alguém é avisado em vez de duplicar.",
-      "Com a conversa pelo sistema ligada, quem começa o atendimento para si escreve ao lead direto em Atendimentos.",
-      "As colunas que a empresa criou no funil mudam de lugar pelas setas.",
-      "A atualização ao vivo de uma tela fechada passa a ser encerrada na hora, e o sistema segue sem travar.",
-      "No celular, a tabela da resposta que não cabe vira um bloco por linha, sem rolar de lado.",
-      "O QR pedido na conversa abre no agente pedido, e testar o canal sem dizer o agente continua testando o principal.",
-      "Um agente de atendimento de serviços, montado sob medida, registra o pedido de orçamento e marca e remarca a visita na agenda."
+      "Na mensagem à administração da empresa pelo Als Copilot, escolhe-se quem recebe, uma pessoa ou várias, com uma chave para cada Dono/sócio.",
+      "A escolha de quem recebe passa a ser feita na escada de notificação e alcança também quem só tem Telegram."
     ],
-    "novidades": "Novo lead no funil já começa o atendimento No funil, o botão Novo lead pede só nome, WhatsApp, e-mail e sobre o que o lead veio, e já começa o atendimento: quem vai atender recebe o aviso no WhatsApp. No Novo lead, titular e administração escolhem quem vai atender, e o telefone que já está com alguém é avisado em vez de duplicar. Com a conversa pelo sistema ligada, quem começa o atendimento para si escreve ao lead direto em Atendimentos. As colunas que a empresa criou no funil mudam de lugar pelas setas. A atualização ao vivo de uma tela fechada passa a ser encerrada na hora, e o sistema segue sem travar. No celular, a tabela da resposta que não cabe vira um bloco por linha, sem rolar de lado. O QR pedido na conversa abre no agente pedido, e testar o canal sem dizer o agente continua testando o principal. Um agente de atendimento de serviços, montado sob medida, registra o pedido de orçamento e marca e remarca a visita na agenda.",
+    "novidades": "Escolher quem recebe a mensagem à administração Na mensagem à administração da empresa pelo Als Copilot, escolhe-se quem recebe, uma pessoa ou várias, com uma chave para cada Dono/sócio. A escolha de quem recebe passa a ser feita na escada de notificação e alcança também quem só tem Telegram.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-04"
+    "publicada_em": "2026-12-05"
   },
   "anteriores": [
+    {
+      "versao": "2.0.7",
+      "titulo": "Novo lead no funil já começa o atendimento",
+      "itens": [
+        "No funil, o botão Novo lead pede só nome, WhatsApp, e-mail e sobre o que o lead veio, e já começa o atendimento: quem vai atender recebe o aviso no WhatsApp.",
+        "No Novo lead, titular e administração escolhem quem vai atender, e o telefone que já está com alguém é avisado em vez de duplicar.",
+        "Com a conversa pelo sistema ligada, quem começa o atendimento para si escreve ao lead direto em Atendimentos.",
+        "As colunas que a empresa criou no funil mudam de lugar pelas setas.",
+        "A atualização ao vivo de uma tela fechada passa a ser encerrada na hora, e o sistema segue sem travar.",
+        "No celular, a tabela da resposta que não cabe vira um bloco por linha, sem rolar de lado.",
+        "O QR pedido na conversa abre no agente pedido, e testar o canal sem dizer o agente continua testando o principal.",
+        "Um agente de atendimento de serviços, montado sob medida, registra o pedido de orçamento e marca e remarca a visita na agenda."
+      ],
+      "novidades": "Novo lead no funil já começa o atendimento No funil, o botão Novo lead pede só nome, WhatsApp, e-mail e sobre o que o lead veio, e já começa o atendimento: quem vai atender recebe o aviso no WhatsApp. No Novo lead, titular e administração escolhem quem vai atender, e o telefone que já está com alguém é avisado em vez de duplicar. Com a conversa pelo sistema ligada, quem começa o atendimento para si escreve ao lead direto em Atendimentos. As colunas que a empresa criou no funil mudam de lugar pelas setas. A atualização ao vivo de uma tela fechada passa a ser encerrada na hora, e o sistema segue sem travar. No celular, a tabela da resposta que não cabe vira um bloco por linha, sem rolar de lado. O QR pedido na conversa abre no agente pedido, e testar o canal sem dizer o agente continua testando o principal. Um agente de atendimento de serviços, montado sob medida, registra o pedido de orçamento e marca e remarca a visita na agenda.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-04"
+    },
     {
       "versao": "2.0.6",
       "titulo": "O Als Copilot passa a enxergar a conta recém-conectada e o que foi dito em outra conversa",
