@@ -1,21 +1,45 @@
 {
   "atual": {
-    "versao": "2.0.9",
-    "titulo": "Mais arquivos de uma vez e avisos com jeito de amigo",
+    "versao": "2.0.10",
+    "titulo": "A vigia do Gmail, os calendários do Google e do iPhone e as contas com dono",
     "itens": [
-      "A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez.",
-      "O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando.",
-      "Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação.",
-      "Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados.",
-      "Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta.",
-      "Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta.",
-      "O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata."
+      "A vigia do Gmail avisa quando chega e-mail que importa: o Als Copilot fala com a pessoa em poucas linhas, diz o que não fez, traz o link e sugere até 3 próximos passos, que só saem depois do \"sim\".",
+      "A vigia do Gmail só gasta o que cabe no orçamento do dia e olha os e-mails incertos em lote, na linha mais barata.",
+      "A pessoa pede pela conversa uma vigia só para um assunto, um remetente ou uma resposta (\"me avisa quando o fulano responder\"): ela avisa, termina sozinha e vale no máximo 30 dias.",
+      "Pela conversa, o Als Copilot responde o e-mail que a vigia mostrou, depois do \"sim\" da pessoa, direto para quem mandou.",
+      "O calendário do Google de cada pessoa se liga à Agenda, com login por botão.",
+      "O calendário do iPhone de cada pessoa se liga à Agenda, com a janela em 3 passos, o guia da senha de app e o logo da Apple.",
+      "O guia da senha de app da Apple também aparece na tela de E-mail.",
+      "O Als Copilot lê e responde um e-mail comum, e o e-mail da empresa se conecta pela tela Conexões.",
+      "O e-mail comum e cada conta conectada passam a ter dono: da pessoa ou da empresa.",
+      "A administração trabalha no nome do titular, com registro do que foi feito.",
+      "O agente de fora pesquisa o catálogo como o atendimento: por palavras, por características e com contagem por categoria, só para administração e titular.",
+      "Porta separada e vazia para o assistente que a pessoa usa por conta própria.",
+      "O TikTok Ads é a única conexão do TikTok; sem conta de anúncios, o assistente pede o número com o passo a passo, sem mandar reconectar.",
+      "A fala da conversa direta não mostra mais nome de skill nem caminho interno.",
+      "Os arquivos enviados dentro da conversa do atendimento passam a ser preparados para consulta, como os das outras portas do armário."
     ],
-    "novidades": "Mais arquivos de uma vez e avisos com jeito de amigo A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez. O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando. Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação. Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados. Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta. Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta. O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata.",
+    "novidades": "A vigia do Gmail, os calendários do Google e do iPhone e as contas com dono A vigia do Gmail avisa quando chega e-mail que importa: o Als Copilot fala com a pessoa em poucas linhas, diz o que não fez, traz o link e sugere até 3 próximos passos, que só saem depois do \"sim\". A vigia do Gmail só gasta o que cabe no orçamento do dia e olha os e-mails incertos em lote, na linha mais barata. A pessoa pede pela conversa uma vigia só para um assunto, um remetente ou uma resposta (\"me avisa quando o fulano responder\"): ela avisa, termina sozinha e vale no máximo 30 dias. Pela conversa, o Als Copilot responde o e-mail que a vigia mostrou, depois do \"sim\" da pessoa, direto para quem mandou. O calendário do Google de cada pessoa se liga à Agenda, com login por botão. O calendário do iPhone de cada pessoa se liga à Agenda, com a janela em 3 passos, o guia da senha de app e o logo da Apple. O guia da senha de app da Apple também aparece na tela de E-mail. O Als Copilot lê e responde um e-mail comum, e o e-mail da empresa se conecta pela tela Conexões. O e-mail comum e cada conta conectada passam a ter dono: da pessoa ou da empresa. A administração trabalha no nome do titular, com registro do que foi feito. O agente de fora pesquisa o catálogo como o atendimento: por palavras, por características e com contagem por categoria, só para administração e titular. Porta separada e vazia para o assistente que a pessoa usa por conta própria. O TikTok Ads é a única conexão do TikTok; sem conta de anúncios, o assistente pede o número com o passo a passo, sem mandar reconectar. A fala da conversa direta não mostra mais nome de skill nem caminho interno. Os arquivos enviados dentro da conversa do atendimento passam a ser preparados para consulta, como os das outras portas do armário.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-05"
+    "publicada_em": "2026-12-07"
   },
   "anteriores": [
+    {
+      "versao": "2.0.9",
+      "titulo": "Mais arquivos de uma vez e avisos com jeito de amigo",
+      "itens": [
+        "A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez.",
+        "O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando.",
+        "Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação.",
+        "Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados.",
+        "Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta.",
+        "Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta.",
+        "O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata."
+      ],
+      "novidades": "Mais arquivos de uma vez e avisos com jeito de amigo A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez. O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando. Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação. Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados. Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta. Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta. O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-05"
+    },
     {
       "versao": "2.0.8",
       "titulo": "Escolher quem recebe a mensagem à administração",
@@ -388,41 +412,6 @@
       "novidades": "O Als Copilot descobre os canais e os concorrentes da empresa, o lembrete se repete e ele sabe com quem está falando O Als Copilot descobre sozinho os canais digitais da empresa lendo os sites dela, acha pelo nome os que o site não mostra e confere de quem é cada um, sem IA. Ele guarda os canais achados, confere o que já está conectado e avisa a pessoa com um link para conectar o que falta; o aviso chega só a quem deve, ignora canal que não pede nada e vai ao titular quando ninguém marcado abre a tela. Ele descobre o nível dos concorrentes da empresa (local, estadual, país ou mundo) pelo que a empresa já mostra, sem IA. Ele acha os maiores concorrentes do foco da empresa pesquisando na internet e conferindo em código o que volta, e guarda os que achou. A pessoa confere a lista de concorrentes numa tela, com Pesquisar mais e foco; a lista vem em ordem alfabética, sem número ao lado do nome, para não parecer ranking de força; quem é marcado como Não é sai da lista e fica numa seção recolhida com o Desfazer. Os seguidores e as publicações dos concorrentes confirmados são conferidos pelo Instagram oficial, e a medição usa o número conferido no lugar do visto, apontando os três mais fortes com a prova, sem IA. Ele estuda o que funciona no mercado da empresa pelo Instagram oficial, sem citar nome de concorrente e sem ranking na tela. O Als Copilot manda na conversa o link das contas De antes que escondem uma conta nova, e a reconexão pelo link termina sozinha. Os canais de cada agente aparecem na própria linha do agente: tarjas com logo e número, botão Canais e uma janela para conectar e aprovar; a tela Canais de Configurações sai. O Als Copilot acha um arquivo da tela Arquivos e pega o link dele, para postar a arte que ele mesmo criou. O Als Copilot passa a ter o serviço de IA só dele, com a assinatura dele, e os apps nativos ficam por assinatura, só para administração e titular. O modelo padrão do Als Copilot vale também na conversa direta, na versão mais nova da linha que a assinatura oferece. Na conversa direta com os apps nativos, as ações de app que pedem aprovação (como desconectar uma conta) agora rodam, em vez de mandar a pessoa às configurações de fora. O lembrete pode se repetir (toda terça, todo dia, todo mês), sem IA, e não para quando o sistema esteve fora. O Als Copilot sabe com quem está falando: ele recebe o nome, o e-mail, o telefone, o papel e as equipes da pessoa logada, se apresenta como Als Copilot, da ALS Digital, e chama a pessoa pelo primeiro nome. A ferramenta de entrega da conversa direta deixa claro que arte e capa nascem do criador de imagens do serviço de IA, nunca de código nem de modelo pronto. Quando o serviço pedido para conectar não existe, o Als Copilot diz o que existe, não manda a pessoa à tela de Conexões e avisa que o Impulsionar do TikTok e o perfil do TikTok não se conectam. A administração volta a ver as conversas de todas as pessoas com o Als Copilot, só para ler e com o nome de quem é, e a janela de conversa direta volta. O menu lateral segue o uso: a Secretária volta à barra, Arquivos sobe, e Resumo, Relatórios, Catálogo e Agendamentos descem juntos. A tela Integrações sai do sistema, o grupo Agentes sobe para antes de Produtividade, e as tabelas antigas das Integrações são apagadas (estavam vazias em todas as instalações). A tela Segurança passa a contar, ao avisar que há segredo guardado, só as conexões. A biblioteca de automações ganha a Importação de catálogo: a pessoa coloca o link de um arquivo de catálogo (XML ou JSON), escolhe o horário e a importação roda sozinha.",
       "obrigatoria": false,
       "publicada_em": "2026-11-24"
-    },
-    {
-      "versao": "1.9.9",
-      "titulo": "O agente conecta a conta pelo link na conversa e o botão Atualizações volta à barra",
-      "itens": [
-        "Ao pedir para conectar um serviço (Gmail, Google Ads, Meta e outros), o agente passa a escolher a ferramenta certa e devolve o link do login na própria conversa, em vez de mandar a pessoa para a aba MCP de um agente.",
-        "O botão Atualizações volta à barra lateral, para quem abre a tela, em vez de ficar escondido dentro de Configurações."
-      ],
-      "novidades": "O agente conecta a conta pelo link na conversa e o botão Atualizações volta à barra Ao pedir para conectar um serviço (Gmail, Google Ads, Meta e outros), o agente passa a escolher a ferramenta certa e devolve o link do login na própria conversa, em vez de mandar a pessoa para a aba MCP de um agente. O botão Atualizações volta à barra lateral, para quem abre a tela, em vez de ficar escondido dentro de Configurações.",
-      "obrigatoria": false,
-      "publicada_em": "2026-11-21"
-    },
-    {
-      "versao": "1.9.8",
-      "titulo": "As conversas antigas do Als Copilot voltam à lista, para ler",
-      "itens": [
-        "As conversas que a pessoa tinha com o Als Copilot antes da troca para a conversa direta voltam à lista de conversas, num grupo \"Conversas de antes\", só para ler; para continuar, a pessoa começa uma conversa nova."
-      ],
-      "novidades": "As conversas antigas do Als Copilot voltam à lista, para ler As conversas que a pessoa tinha com o Als Copilot antes da troca para a conversa direta voltam à lista de conversas, num grupo \"Conversas de antes\", só para ler; para continuar, a pessoa começa uma conversa nova.",
-      "obrigatoria": false,
-      "publicada_em": "2026-11-21"
-    },
-    {
-      "versao": "1.9.7",
-      "titulo": "A conta conectada entra sozinha na lista e o agente manda o link do login na própria conversa",
-      "itens": [
-        "A conta que a pessoa conecta passa a ser gravada na lista de Conexões pelo próprio sistema, assim que o login termina: ela aparece mesmo com o login feito em outro aparelho, com a tela fechada ou por um link recebido na conversa, e o agente passa a enxergá-la.",
-        "Ao pedir para conectar um serviço (e-mail, agenda, anúncios), o agente devolve o link do login na própria conversa, em vez de mandar a pessoa para a tela de Conexões.",
-        "Começar uma conexão não apaga mais o login que outra pessoa está fazendo no mesmo serviço.",
-        "As conversas que a pessoa tem com o Als Copilot pelo WhatsApp e pelo Telegram voltam à lista da conversa, com a marca do canal, para ler.",
-        "A chavinha dos apps da assinatura de IA liga tudo o que ela oferece de uma vez: apps e plugins do catálogo e as skills de fábrica, só na conversa direta com o Als Copilot e desligada de fábrica."
-      ],
-      "novidades": "A conta conectada entra sozinha na lista e o agente manda o link do login na própria conversa A conta que a pessoa conecta passa a ser gravada na lista de Conexões pelo próprio sistema, assim que o login termina: ela aparece mesmo com o login feito em outro aparelho, com a tela fechada ou por um link recebido na conversa, e o agente passa a enxergá-la. Ao pedir para conectar um serviço (e-mail, agenda, anúncios), o agente devolve o link do login na própria conversa, em vez de mandar a pessoa para a tela de Conexões. Começar uma conexão não apaga mais o login que outra pessoa está fazendo no mesmo serviço. As conversas que a pessoa tem com o Als Copilot pelo WhatsApp e pelo Telegram voltam à lista da conversa, com a marca do canal, para ler. A chavinha dos apps da assinatura de IA liga tudo o que ela oferece de uma vez: apps e plugins do catálogo e as skills de fábrica, só na conversa direta com o Als Copilot e desligada de fábrica.",
-      "obrigatoria": false,
-      "publicada_em": "2026-11-21"
     }
   ]
 }

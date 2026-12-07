@@ -1,21 +1,45 @@
 {
   "atual": {
-    "versao": "2.0.9",
-    "titulo": "Mais arquivos de uma vez e avisos com jeito de amigo",
+    "versao": "2.0.10",
+    "titulo": "A vigia do Gmail, os calendários do Google e do iPhone e as contas com dono",
     "itens": [
-      "A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez.",
-      "O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando.",
-      "Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação.",
-      "Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados.",
-      "Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta.",
-      "Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta.",
-      "O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata."
+      "A vigia do Gmail avisa quando chega e-mail que importa: o Als Copilot fala com a pessoa em poucas linhas, diz o que não fez, traz o link e sugere até 3 próximos passos, que só saem depois do \"sim\".",
+      "A vigia do Gmail só gasta o que cabe no orçamento do dia e olha os e-mails incertos em lote, na linha mais barata.",
+      "A pessoa pede pela conversa uma vigia só para um assunto, um remetente ou uma resposta (\"me avisa quando o fulano responder\"): ela avisa, termina sozinha e vale no máximo 30 dias.",
+      "Pela conversa, o Als Copilot responde o e-mail que a vigia mostrou, depois do \"sim\" da pessoa, direto para quem mandou.",
+      "O calendário do Google de cada pessoa se liga à Agenda, com login por botão.",
+      "O calendário do iPhone de cada pessoa se liga à Agenda, com a janela em 3 passos, o guia da senha de app e o logo da Apple.",
+      "O guia da senha de app da Apple também aparece na tela de E-mail.",
+      "O Als Copilot lê e responde um e-mail comum, e o e-mail da empresa se conecta pela tela Conexões.",
+      "O e-mail comum e cada conta conectada passam a ter dono: da pessoa ou da empresa.",
+      "A administração trabalha no nome do titular, com registro do que foi feito.",
+      "O agente de fora pesquisa o catálogo como o atendimento: por palavras, por características e com contagem por categoria, só para administração e titular.",
+      "Porta separada e vazia para o assistente que a pessoa usa por conta própria.",
+      "O TikTok Ads é a única conexão do TikTok; sem conta de anúncios, o assistente pede o número com o passo a passo, sem mandar reconectar.",
+      "A fala da conversa direta não mostra mais nome de skill nem caminho interno.",
+      "Os arquivos enviados dentro da conversa do atendimento passam a ser preparados para consulta, como os das outras portas do armário."
     ],
-    "novidades": "Mais arquivos de uma vez e avisos com jeito de amigo A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez. O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando. Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação. Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados. Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta. Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta. O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata.",
+    "novidades": "A vigia do Gmail, os calendários do Google e do iPhone e as contas com dono A vigia do Gmail avisa quando chega e-mail que importa: o Als Copilot fala com a pessoa em poucas linhas, diz o que não fez, traz o link e sugere até 3 próximos passos, que só saem depois do \"sim\". A vigia do Gmail só gasta o que cabe no orçamento do dia e olha os e-mails incertos em lote, na linha mais barata. A pessoa pede pela conversa uma vigia só para um assunto, um remetente ou uma resposta (\"me avisa quando o fulano responder\"): ela avisa, termina sozinha e vale no máximo 30 dias. Pela conversa, o Als Copilot responde o e-mail que a vigia mostrou, depois do \"sim\" da pessoa, direto para quem mandou. O calendário do Google de cada pessoa se liga à Agenda, com login por botão. O calendário do iPhone de cada pessoa se liga à Agenda, com a janela em 3 passos, o guia da senha de app e o logo da Apple. O guia da senha de app da Apple também aparece na tela de E-mail. O Als Copilot lê e responde um e-mail comum, e o e-mail da empresa se conecta pela tela Conexões. O e-mail comum e cada conta conectada passam a ter dono: da pessoa ou da empresa. A administração trabalha no nome do titular, com registro do que foi feito. O agente de fora pesquisa o catálogo como o atendimento: por palavras, por características e com contagem por categoria, só para administração e titular. Porta separada e vazia para o assistente que a pessoa usa por conta própria. O TikTok Ads é a única conexão do TikTok; sem conta de anúncios, o assistente pede o número com o passo a passo, sem mandar reconectar. A fala da conversa direta não mostra mais nome de skill nem caminho interno. Os arquivos enviados dentro da conversa do atendimento passam a ser preparados para consulta, como os das outras portas do armário.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-05"
+    "publicada_em": "2026-12-07"
   },
   "anteriores": [
+    {
+      "versao": "2.0.9",
+      "titulo": "Mais arquivos de uma vez e avisos com jeito de amigo",
+      "itens": [
+        "A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez.",
+        "O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando.",
+        "Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação.",
+        "Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados.",
+        "Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta.",
+        "Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta.",
+        "O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata."
+      ],
+      "novidades": "Mais arquivos de uma vez e avisos com jeito de amigo A conversa com o Als Copilot passa a aceitar até 50 arquivos por mensagem, enviados em fila, um de cada vez. O teste de canal passa a conferir também o WhatsApp oficial e a dizer o que está faltando. Os avisos que o sistema manda sozinho (atendimento novo, compromisso, lembrete e recados à equipe, entre outros) passam a falar como um amigo, com a mesma informação. Em pedido de vídeo, o Als Copilot não edita por conta própria: indica os serviços de vídeo que podem ser conectados. Conta nova em site de fora é criada pela própria pessoa; o Als Copilot deixa o resto pronto e depois conecta. Em pedido de site ou sistema novo, o Als Copilot passa a perguntar pelo logotipo, pelas fotos e pelos textos, por arquivos ou pasta. O agente pronto passa a saber o que foi enviado em nome dele e responde sabendo do que se trata.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-05"
+    },
     {
       "versao": "2.0.8",
       "titulo": "Escolher quem recebe a mensagem à administração",
