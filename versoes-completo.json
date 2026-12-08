@@ -1,28 +1,53 @@
 {
   "atual": {
-    "versao": "2.1.0",
-    "titulo": "O Resumo abre na hora e a tela Conexões ficou mais fácil",
+    "versao": "2.1.1",
+    "titulo": "Ligar pelo WhatsApp, anúncios que o Als Copilot ajusta e automações de cada pessoa",
     "itens": [
-      "O Resumo abre muito mais rápido e mostra o desenho da tela assim que você clica.",
-      "No celular, o cartão de Lead Frio mostra o texto inteiro, com o botão Devolver logo abaixo.",
-      "A tela Conexões virou uma lista, com os detalhes ao lado e os disponíveis separados por tipo.",
-      "O aviso de e-mail novo vale para qualquer e-mail, liga sozinho para quem já conectou e convida quem ainda não conectou.",
-      "O código do WhatsApp pedido na conversa chega como um link que abre a tela com o código ao vivo.",
-      "O arquivo que o assistente entrega chega no WhatsApp e no Telegram, e a foto chega como foto.",
-      "Quem a origem do lead indicou recebe o atendimento depois que o agente atende.",
-      "Quando o item tem uma pessoa só na equipe, ela vale mais que a indicação da origem do lead.",
-      "Quem vê os leads de todos também pode passar o atendimento para a equipe.",
-      "A resposta de quem atende não se perde mais sem aviso.",
-      "Ao falar com o lead, o motivo aparece certo e o WhatsApp oficial é usado quando a regra permite.",
-      "A instrução dos agentes prontos permanece como foi configurada, mesmo depois de uma conversa.",
-      "Em conversas longas, o assistente considera as mensagens mais novas.",
-      "A ficha do agente informa que ele já passa o atendimento."
+      "Atendimentos e CRM ganham o botão Ligar pelo WhatsApp, com o registro de como foi a ligação.",
+      "A pergunta enviada com foto volta a ser respondida, e o contato que manda foto é lido e passado normalmente.",
+      "Quem já pagou é sempre passado a uma pessoa, nunca ao Lead Frio.",
+      "A busca no histórico acha a ficha do negócio, com quem assumiu e quem trocou o responsável.",
+      "Cada automação passa a ter de quem é: a de uma pessoa avisa, aparece e roda só para ela.",
+      "O pedido de automação de um sócio e o nome da ferramenta dele aparecem só para ele.",
+      "Os avisos enviados pelo Als Copilot podem levar qualquer arquivo, menos programa.",
+      "Ao receber o link e o acesso de um sistema de fora, o Als Copilot responde curto e abre o pedido à ALS sem levar a senha nele.",
+      "Os contatos internos de suporte aparecem em Canais só para o administrador.",
+      "Um assistente de fora conectado passa a usar o CRM e os Atendimentos por inteiro: funil, leads, relatórios de qualquer período, quem atende e conversas.",
+      "Anúncios, onde a conexão está liberada: o Als Copilot pausa, religa e muda a verba na hora.",
+      "Anúncios: dá para definir a verba máxima por dia na tela e acompanhar o que o Als Copilot fez.",
+      "Anúncios: a tela mostra a verba de cada conjunto, fotos nítidas, as Páginas e recolhe os anúncios parados.",
+      "Anúncios: o item volta ao menu, também no celular, com a lista de campanhas ajustada para a tela pequena.",
+      "Anúncios: a renovação da conexão e o pedido para conectar pela conversa foram consertados, e o Als Copilot usa um caminho só.",
+      "O cérebro foi atualizado para a versão mais nova."
     ],
-    "novidades": "O Resumo abre na hora e a tela Conexões ficou mais fácil O Resumo abre muito mais rápido e mostra o desenho da tela assim que você clica. No celular, o cartão de Lead Frio mostra o texto inteiro, com o botão Devolver logo abaixo. A tela Conexões virou uma lista, com os detalhes ao lado e os disponíveis separados por tipo. O aviso de e-mail novo vale para qualquer e-mail, liga sozinho para quem já conectou e convida quem ainda não conectou. O código do WhatsApp pedido na conversa chega como um link que abre a tela com o código ao vivo. O arquivo que o assistente entrega chega no WhatsApp e no Telegram, e a foto chega como foto. Quem a origem do lead indicou recebe o atendimento depois que o agente atende. Quando o item tem uma pessoa só na equipe, ela vale mais que a indicação da origem do lead. Quem vê os leads de todos também pode passar o atendimento para a equipe. A resposta de quem atende não se perde mais sem aviso. Ao falar com o lead, o motivo aparece certo e o WhatsApp oficial é usado quando a regra permite. A instrução dos agentes prontos permanece como foi configurada, mesmo depois de uma conversa. Em conversas longas, o assistente considera as mensagens mais novas. A ficha do agente informa que ele já passa o atendimento.",
+    "novidades": "Ligar pelo WhatsApp, anúncios que o Als Copilot ajusta e automações de cada pessoa Atendimentos e CRM ganham o botão Ligar pelo WhatsApp, com o registro de como foi a ligação. A pergunta enviada com foto volta a ser respondida, e o contato que manda foto é lido e passado normalmente. Quem já pagou é sempre passado a uma pessoa, nunca ao Lead Frio. A busca no histórico acha a ficha do negócio, com quem assumiu e quem trocou o responsável. Cada automação passa a ter de quem é: a de uma pessoa avisa, aparece e roda só para ela. O pedido de automação de um sócio e o nome da ferramenta dele aparecem só para ele. Os avisos enviados pelo Als Copilot podem levar qualquer arquivo, menos programa. Ao receber o link e o acesso de um sistema de fora, o Als Copilot responde curto e abre o pedido à ALS sem levar a senha nele. Os contatos internos de suporte aparecem em Canais só para o administrador. Um assistente de fora conectado passa a usar o CRM e os Atendimentos por inteiro: funil, leads, relatórios de qualquer período, quem atende e conversas. Anúncios, onde a conexão está liberada: o Als Copilot pausa, religa e muda a verba na hora. Anúncios: dá para definir a verba máxima por dia na tela e acompanhar o que o Als Copilot fez. Anúncios: a tela mostra a verba de cada conjunto, fotos nítidas, as Páginas e recolhe os anúncios parados. Anúncios: o item volta ao menu, também no celular, com a lista de campanhas ajustada para a tela pequena. Anúncios: a renovação da conexão e o pedido para conectar pela conversa foram consertados, e o Als Copilot usa um caminho só. O cérebro foi atualizado para a versão mais nova.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-07"
+    "publicada_em": "2026-12-08"
   },
   "anteriores": [
+    {
+      "versao": "2.1.0",
+      "titulo": "O Resumo abre na hora e a tela Conexões ficou mais fácil",
+      "itens": [
+        "O Resumo abre muito mais rápido e mostra o desenho da tela assim que você clica.",
+        "No celular, o cartão de Lead Frio mostra o texto inteiro, com o botão Devolver logo abaixo.",
+        "A tela Conexões virou uma lista, com os detalhes ao lado e os disponíveis separados por tipo.",
+        "O aviso de e-mail novo vale para qualquer e-mail, liga sozinho para quem já conectou e convida quem ainda não conectou.",
+        "O código do WhatsApp pedido na conversa chega como um link que abre a tela com o código ao vivo.",
+        "O arquivo que o assistente entrega chega no WhatsApp e no Telegram, e a foto chega como foto.",
+        "Quem a origem do lead indicou recebe o atendimento depois que o agente atende.",
+        "Quando o item tem uma pessoa só na equipe, ela vale mais que a indicação da origem do lead.",
+        "Quem vê os leads de todos também pode passar o atendimento para a equipe.",
+        "A resposta de quem atende não se perde mais sem aviso.",
+        "Ao falar com o lead, o motivo aparece certo e o WhatsApp oficial é usado quando a regra permite.",
+        "A instrução dos agentes prontos permanece como foi configurada, mesmo depois de uma conversa.",
+        "Em conversas longas, o assistente considera as mensagens mais novas.",
+        "A ficha do agente informa que ele já passa o atendimento."
+      ],
+      "novidades": "O Resumo abre na hora e a tela Conexões ficou mais fácil O Resumo abre muito mais rápido e mostra o desenho da tela assim que você clica. No celular, o cartão de Lead Frio mostra o texto inteiro, com o botão Devolver logo abaixo. A tela Conexões virou uma lista, com os detalhes ao lado e os disponíveis separados por tipo. O aviso de e-mail novo vale para qualquer e-mail, liga sozinho para quem já conectou e convida quem ainda não conectou. O código do WhatsApp pedido na conversa chega como um link que abre a tela com o código ao vivo. O arquivo que o assistente entrega chega no WhatsApp e no Telegram, e a foto chega como foto. Quem a origem do lead indicou recebe o atendimento depois que o agente atende. Quando o item tem uma pessoa só na equipe, ela vale mais que a indicação da origem do lead. Quem vê os leads de todos também pode passar o atendimento para a equipe. A resposta de quem atende não se perde mais sem aviso. Ao falar com o lead, o motivo aparece certo e o WhatsApp oficial é usado quando a regra permite. A instrução dos agentes prontos permanece como foi configurada, mesmo depois de uma conversa. Em conversas longas, o assistente considera as mensagens mais novas. A ficha do agente informa que ele já passa o atendimento.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-07"
+    },
     {
       "versao": "2.0.10",
       "titulo": "A vigia do Gmail, os calendários do Google e do iPhone e as contas com dono",
