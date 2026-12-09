@@ -1,18 +1,36 @@
 {
   "atual": {
-    "versao": "2.1.2",
-    "titulo": "Passar para a equipe e ligar a fila pela conversa",
+    "versao": "2.1.3",
+    "titulo": "Passar o lead ao agente, rodízio mais justo e avisos de lead parado",
     "itens": [
-      "Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura.",
-      "Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira.",
-      "A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia.",
-      "Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe."
+      "O Novo lead e o assistente passam o lead ao agente de atendimento, que escreve a primeira mensagem ao cliente já sabendo o interesse.",
+      "O Novo lead e o assistente mandam o lead pelo rodízio de uma equipe, sem escolher pessoa.",
+      "O rodízio não esquece quem estava fora do ar na hora do sorteio: ao voltar, ele não leva outro lead na frente de quem esperava.",
+      "O aviso de um lead que voltou diz desde quando ele espera, e a administração é avisada quando ninguém assume depois de várias voltas.",
+      "A cobrança do corretor troca \"Devolver ao agente\" por \"Ainda estou atendendo\": o lead fica com o corretor e a Secretária volta a perguntar na data combinada.",
+      "A peça proposta durante um trabalho em lotes chega à pessoa no WhatsApp, em vez de se perder.",
+      "O assistente acha a porta certa dos canais do WhatsApp na busca; a de modelos, só da administração, deixa de aparecer.",
+      "A mensagem à administração e as regras de passar atendimento dizem ao assistente o formato certo.",
+      "A instalação pode entregar os pedidos à ALS por uma fila própria (fica desligada até a ALS pôr a chave)."
     ],
-    "novidades": "Passar para a equipe e ligar a fila pela conversa Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura. Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira. A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia. Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe.",
+    "novidades": "Passar o lead ao agente, rodízio mais justo e avisos de lead parado O Novo lead e o assistente passam o lead ao agente de atendimento, que escreve a primeira mensagem ao cliente já sabendo o interesse. O Novo lead e o assistente mandam o lead pelo rodízio de uma equipe, sem escolher pessoa. O rodízio não esquece quem estava fora do ar na hora do sorteio: ao voltar, ele não leva outro lead na frente de quem esperava. O aviso de um lead que voltou diz desde quando ele espera, e a administração é avisada quando ninguém assume depois de várias voltas. A cobrança do corretor troca \"Devolver ao agente\" por \"Ainda estou atendendo\": o lead fica com o corretor e a Secretária volta a perguntar na data combinada. A peça proposta durante um trabalho em lotes chega à pessoa no WhatsApp, em vez de se perder. O assistente acha a porta certa dos canais do WhatsApp na busca; a de modelos, só da administração, deixa de aparecer. A mensagem à administração e as regras de passar atendimento dizem ao assistente o formato certo. A instalação pode entregar os pedidos à ALS por uma fila própria (fica desligada até a ALS pôr a chave).",
     "obrigatoria": false,
     "publicada_em": "2026-12-09"
   },
   "anteriores": [
+    {
+      "versao": "2.1.2",
+      "titulo": "Passar para a equipe e ligar a fila pela conversa",
+      "itens": [
+        "Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura.",
+        "Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira.",
+        "A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia.",
+        "Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe."
+      ],
+      "novidades": "Passar para a equipe e ligar a fila pela conversa Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura. Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira. A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia. Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-09"
+    },
     {
       "versao": "2.1.1",
       "titulo": "Ligar pelo WhatsApp, anúncios que o Als Copilot ajusta e automações de cada pessoa",
@@ -421,27 +439,6 @@
       "novidades": "O Als Copilot confere o que já está conectado antes de pedir ajuda, e o pedido de site fica mais simples O Als Copilot passa a consultar, num lugar só, o que já está conectado e por onde (contas conectadas, apps da assinatura e conexões do próprio agente) antes de dizer que não consegue ou de encaminhar um pedido à equipe da ALS. O encaminhamento de pedidos à equipe da ALS recusa o que o Als Copilot já consegue fazer com uma conexão ativa na conversa; conta vencida manda entrar de novo pelo link do login. Pedido de site: o Als Copilot anota tudo o que a pessoa disse, sem exigir endereço nem outros campos, e responde que começou o desenvolvimento e avisa quando ficar pronto. Na tela de Conversa, o pedido de site é registrado pela ferramenta própria, e o Als Copilot nunca edita o site pelo painel; o cadastro de imóveis, fotos e condomínios segue pelo painel. A foto que a pessoa manda na tela de Conversa aparece na bolha dela. A mensagem que chega fora da vez do agente (recado à administração, avisos e lembretes) abre uma bolha própria na conversa, em vez de grudar na resposta. O cartão da automação mostra só quando rodou e se deu certo ou falhou; o relatório longo fica nas últimas execuções, dentro de Configurar. O clone de um cliente, usado para testar, troca e-mails e telefones corretamente mesmo quando uma quebra de linha os corta. Arrumação interna do número da Secretária: o nome guardado dele muda e a conexão do WhatsApp segue como está (a pasta da sessão é movida sozinha ao subir). Textos de duas ferramentas do Als Copilot deixam de falar de um ramo só e passam a falar de pessoa da equipe.",
       "obrigatoria": false,
       "publicada_em": "2026-11-25"
-    },
-    {
-      "versao": "1.10.0",
-      "titulo": "Todo aviso à equipe passa por uma porta só, a ALS já vem aprovada nos canais e a cobrança antiga foi limpa",
-      "itens": [
-        "Todo aviso à equipe (cobrança, compromisso, lembrete, resumos, recado do agente, aviso aos administradores) passa pela mesma porta e desce a escada inteira: WhatsApp, Telegram, e-mail e, por último, o sininho.",
-        "O cartão de passagem que não sai pelo WhatsApp do agente chega pelo Telegram do cadastro da pessoa, com o mesmo link.",
-        "O alerta \"a Secretária está sem WhatsApp\" só aparece quando um aviso da cobrança ficou mesmo só no sininho; quem recebe pelo Telegram não dispara mais o alerta.",
-        "A ALS já vem aprovada para falar com o Als Copilot por WhatsApp e Telegram em toda instalação, nova ou existente.",
-        "O pedido de site volta, para criar ou alterar um site: ele vai para a ALS, e o agente diz \"entendi, vou criar a tarefa e aviso aqui\".",
-        "O Als Copilot ajusta os campos e muda o horário de uma automação instalada da ALS na hora, sem pedir à equipe.",
-        "O titular conecta a própria assinatura e usa os apps nativos; Empresa, Equipes, Usuários e Uso voltam à barra lateral.",
-        "No WhatsApp Oficial, a escolha \"Quem pode falar\" aparece já na hora de conectar e também nos sub-agentes.",
-        "A conversa da aba de conexões enxerga as cinco ferramentas de conexão, e o campo da chave passa a abrir.",
-        "O roteador de leads lê o imóvel que o portal manda em lista; antes, todo lead desse tipo caía no Lead Frio.",
-        "O motor de proatividade registra as dores e os pedidos da administração lendo as conversas dos últimos 2 dias, e acha as maiores do ramo fora da região, com a tela \"As maiores do Brasil no seu ramo\".",
-        "Sai do código e do banco o que a cobrança antiga deixou morto: três tabelas e cinco colunas, com o conteúdo guardado em arquivo antes de apagar, sem perder linha."
-      ],
-      "novidades": "Todo aviso à equipe passa por uma porta só, a ALS já vem aprovada nos canais e a cobrança antiga foi limpa Todo aviso à equipe (cobrança, compromisso, lembrete, resumos, recado do agente, aviso aos administradores) passa pela mesma porta e desce a escada inteira: WhatsApp, Telegram, e-mail e, por último, o sininho. O cartão de passagem que não sai pelo WhatsApp do agente chega pelo Telegram do cadastro da pessoa, com o mesmo link. O alerta \"a Secretária está sem WhatsApp\" só aparece quando um aviso da cobrança ficou mesmo só no sininho; quem recebe pelo Telegram não dispara mais o alerta. A ALS já vem aprovada para falar com o Als Copilot por WhatsApp e Telegram em toda instalação, nova ou existente. O pedido de site volta, para criar ou alterar um site: ele vai para a ALS, e o agente diz \"entendi, vou criar a tarefa e aviso aqui\". O Als Copilot ajusta os campos e muda o horário de uma automação instalada da ALS na hora, sem pedir à equipe. O titular conecta a própria assinatura e usa os apps nativos; Empresa, Equipes, Usuários e Uso voltam à barra lateral. No WhatsApp Oficial, a escolha \"Quem pode falar\" aparece já na hora de conectar e também nos sub-agentes. A conversa da aba de conexões enxerga as cinco ferramentas de conexão, e o campo da chave passa a abrir. O roteador de leads lê o imóvel que o portal manda em lista; antes, todo lead desse tipo caía no Lead Frio. O motor de proatividade registra as dores e os pedidos da administração lendo as conversas dos últimos 2 dias, e acha as maiores do ramo fora da região, com a tela \"As maiores do Brasil no seu ramo\". Sai do código e do banco o que a cobrança antiga deixou morto: três tabelas e cinco colunas, com o conteúdo guardado em arquivo antes de apagar, sem perder linha.",
-      "obrigatoria": false,
-      "publicada_em": "2026-11-24"
     }
   ]
 }

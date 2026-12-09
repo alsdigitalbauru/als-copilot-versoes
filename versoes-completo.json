@@ -1,18 +1,36 @@
 {
   "atual": {
-    "versao": "2.1.2",
-    "titulo": "Passar para a equipe e ligar a fila pela conversa",
+    "versao": "2.1.3",
+    "titulo": "Passar o lead ao agente, rodízio mais justo e avisos de lead parado",
     "itens": [
-      "Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura.",
-      "Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira.",
-      "A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia.",
-      "Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe."
+      "O Novo lead e o assistente passam o lead ao agente de atendimento, que escreve a primeira mensagem ao cliente já sabendo o interesse.",
+      "O Novo lead e o assistente mandam o lead pelo rodízio de uma equipe, sem escolher pessoa.",
+      "O rodízio não esquece quem estava fora do ar na hora do sorteio: ao voltar, ele não leva outro lead na frente de quem esperava.",
+      "O aviso de um lead que voltou diz desde quando ele espera, e a administração é avisada quando ninguém assume depois de várias voltas.",
+      "A cobrança do corretor troca \"Devolver ao agente\" por \"Ainda estou atendendo\": o lead fica com o corretor e a Secretária volta a perguntar na data combinada.",
+      "A peça proposta durante um trabalho em lotes chega à pessoa no WhatsApp, em vez de se perder.",
+      "O assistente acha a porta certa dos canais do WhatsApp na busca; a de modelos, só da administração, deixa de aparecer.",
+      "A mensagem à administração e as regras de passar atendimento dizem ao assistente o formato certo.",
+      "A instalação pode entregar os pedidos à ALS por uma fila própria (fica desligada até a ALS pôr a chave)."
     ],
-    "novidades": "Passar para a equipe e ligar a fila pela conversa Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura. Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira. A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia. Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe.",
+    "novidades": "Passar o lead ao agente, rodízio mais justo e avisos de lead parado O Novo lead e o assistente passam o lead ao agente de atendimento, que escreve a primeira mensagem ao cliente já sabendo o interesse. O Novo lead e o assistente mandam o lead pelo rodízio de uma equipe, sem escolher pessoa. O rodízio não esquece quem estava fora do ar na hora do sorteio: ao voltar, ele não leva outro lead na frente de quem esperava. O aviso de um lead que voltou diz desde quando ele espera, e a administração é avisada quando ninguém assume depois de várias voltas. A cobrança do corretor troca \"Devolver ao agente\" por \"Ainda estou atendendo\": o lead fica com o corretor e a Secretária volta a perguntar na data combinada. A peça proposta durante um trabalho em lotes chega à pessoa no WhatsApp, em vez de se perder. O assistente acha a porta certa dos canais do WhatsApp na busca; a de modelos, só da administração, deixa de aparecer. A mensagem à administração e as regras de passar atendimento dizem ao assistente o formato certo. A instalação pode entregar os pedidos à ALS por uma fila própria (fica desligada até a ALS pôr a chave).",
     "obrigatoria": false,
     "publicada_em": "2026-12-09"
   },
   "anteriores": [
+    {
+      "versao": "2.1.2",
+      "titulo": "Passar para a equipe e ligar a fila pela conversa",
+      "itens": [
+        "Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura.",
+        "Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira.",
+        "A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia.",
+        "Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe."
+      ],
+      "novidades": "Passar para a equipe e ligar a fila pela conversa Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura. Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira. A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia. Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-09"
+    },
     {
       "versao": "2.1.1",
       "titulo": "Ligar pelo WhatsApp, anúncios que o Als Copilot ajusta e automações de cada pessoa",
