@@ -1,30 +1,43 @@
 {
   "atual": {
-    "versao": "2.1.1",
-    "titulo": "Ligar pelo WhatsApp, anúncios que o Als Copilot ajusta e automações de cada pessoa",
+    "versao": "2.1.2",
+    "titulo": "Passar para a equipe e ligar a fila pela conversa",
     "itens": [
-      "Atendimentos e CRM ganham o botão Ligar pelo WhatsApp, com o registro de como foi a ligação.",
-      "A pergunta enviada com foto volta a ser respondida, e o contato que manda foto é lido e passado normalmente.",
-      "Quem já pagou é sempre passado a uma pessoa, nunca ao Lead Frio.",
-      "A busca no histórico acha a ficha do negócio, com quem assumiu e quem trocou o responsável.",
-      "Cada automação passa a ter de quem é: a de uma pessoa avisa, aparece e roda só para ela.",
-      "O pedido de automação de um sócio e o nome da ferramenta dele aparecem só para ele.",
-      "Os avisos enviados pelo Als Copilot podem levar qualquer arquivo, menos programa.",
-      "Ao receber o link e o acesso de um sistema de fora, o Als Copilot responde curto e abre o pedido à ALS sem levar a senha nele.",
-      "Os contatos internos de suporte aparecem em Canais só para o administrador.",
-      "Um assistente de fora conectado passa a usar o CRM e os Atendimentos por inteiro: funil, leads, relatórios de qualquer período, quem atende e conversas.",
-      "Anúncios, onde a conexão está liberada: o Als Copilot pausa, religa e muda a verba na hora.",
-      "Anúncios: dá para definir a verba máxima por dia na tela e acompanhar o que o Als Copilot fez.",
-      "Anúncios: a tela mostra a verba de cada conjunto, fotos nítidas, as Páginas e recolhe os anúncios parados.",
-      "Anúncios: o item volta ao menu, também no celular, com a lista de campanhas ajustada para a tela pequena.",
-      "Anúncios: a renovação da conexão e o pedido para conectar pela conversa foram consertados, e o Als Copilot usa um caminho só.",
-      "O cérebro foi atualizado para a versão mais nova."
+      "Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura.",
+      "Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira.",
+      "A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia.",
+      "Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe."
     ],
-    "novidades": "Ligar pelo WhatsApp, anúncios que o Als Copilot ajusta e automações de cada pessoa Atendimentos e CRM ganham o botão Ligar pelo WhatsApp, com o registro de como foi a ligação. A pergunta enviada com foto volta a ser respondida, e o contato que manda foto é lido e passado normalmente. Quem já pagou é sempre passado a uma pessoa, nunca ao Lead Frio. A busca no histórico acha a ficha do negócio, com quem assumiu e quem trocou o responsável. Cada automação passa a ter de quem é: a de uma pessoa avisa, aparece e roda só para ela. O pedido de automação de um sócio e o nome da ferramenta dele aparecem só para ele. Os avisos enviados pelo Als Copilot podem levar qualquer arquivo, menos programa. Ao receber o link e o acesso de um sistema de fora, o Als Copilot responde curto e abre o pedido à ALS sem levar a senha nele. Os contatos internos de suporte aparecem em Canais só para o administrador. Um assistente de fora conectado passa a usar o CRM e os Atendimentos por inteiro: funil, leads, relatórios de qualquer período, quem atende e conversas. Anúncios, onde a conexão está liberada: o Als Copilot pausa, religa e muda a verba na hora. Anúncios: dá para definir a verba máxima por dia na tela e acompanhar o que o Als Copilot fez. Anúncios: a tela mostra a verba de cada conjunto, fotos nítidas, as Páginas e recolhe os anúncios parados. Anúncios: o item volta ao menu, também no celular, com a lista de campanhas ajustada para a tela pequena. Anúncios: a renovação da conexão e o pedido para conectar pela conversa foram consertados, e o Als Copilot usa um caminho só. O cérebro foi atualizado para a versão mais nova.",
+    "novidades": "Passar para a equipe e ligar a fila pela conversa Peça ao Als Copilot para passar um atendimento para os corretores, para o rodízio ou para uma equipe: quem recebe segue as regras da tela Passar atendimento, e fora do horário fica guardado para a abertura. Ligar o atendimento por disponibilidade e colocar as pessoas na fila do dia pela conversa funciona de primeira. A tela Quem está disponível mostra quantos atendimentos cada pessoa recebeu pela fila no dia. Quando falta a medição de anúncio no site, o Als Copilot encaminha como pedido de site, também quando é ele que percebe.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-08"
+    "publicada_em": "2026-12-09"
   },
   "anteriores": [
+    {
+      "versao": "2.1.1",
+      "titulo": "Ligar pelo WhatsApp, anúncios que o Als Copilot ajusta e automações de cada pessoa",
+      "itens": [
+        "Atendimentos e CRM ganham o botão Ligar pelo WhatsApp, com o registro de como foi a ligação.",
+        "A pergunta enviada com foto volta a ser respondida, e o contato que manda foto é lido e passado normalmente.",
+        "Quem já pagou é sempre passado a uma pessoa, nunca ao Lead Frio.",
+        "A busca no histórico acha a ficha do negócio, com quem assumiu e quem trocou o responsável.",
+        "Cada automação passa a ter de quem é: a de uma pessoa avisa, aparece e roda só para ela.",
+        "O pedido de automação de um sócio e o nome da ferramenta dele aparecem só para ele.",
+        "Os avisos enviados pelo Als Copilot podem levar qualquer arquivo, menos programa.",
+        "Ao receber o link e o acesso de um sistema de fora, o Als Copilot responde curto e abre o pedido à ALS sem levar a senha nele.",
+        "Os contatos internos de suporte aparecem em Canais só para o administrador.",
+        "Um assistente de fora conectado passa a usar o CRM e os Atendimentos por inteiro: funil, leads, relatórios de qualquer período, quem atende e conversas.",
+        "Anúncios, onde a conexão está liberada: o Als Copilot pausa, religa e muda a verba na hora.",
+        "Anúncios: dá para definir a verba máxima por dia na tela e acompanhar o que o Als Copilot fez.",
+        "Anúncios: a tela mostra a verba de cada conjunto, fotos nítidas, as Páginas e recolhe os anúncios parados.",
+        "Anúncios: o item volta ao menu, também no celular, com a lista de campanhas ajustada para a tela pequena.",
+        "Anúncios: a renovação da conexão e o pedido para conectar pela conversa foram consertados, e o Als Copilot usa um caminho só.",
+        "O cérebro foi atualizado para a versão mais nova."
+      ],
+      "novidades": "Ligar pelo WhatsApp, anúncios que o Als Copilot ajusta e automações de cada pessoa Atendimentos e CRM ganham o botão Ligar pelo WhatsApp, com o registro de como foi a ligação. A pergunta enviada com foto volta a ser respondida, e o contato que manda foto é lido e passado normalmente. Quem já pagou é sempre passado a uma pessoa, nunca ao Lead Frio. A busca no histórico acha a ficha do negócio, com quem assumiu e quem trocou o responsável. Cada automação passa a ter de quem é: a de uma pessoa avisa, aparece e roda só para ela. O pedido de automação de um sócio e o nome da ferramenta dele aparecem só para ele. Os avisos enviados pelo Als Copilot podem levar qualquer arquivo, menos programa. Ao receber o link e o acesso de um sistema de fora, o Als Copilot responde curto e abre o pedido à ALS sem levar a senha nele. Os contatos internos de suporte aparecem em Canais só para o administrador. Um assistente de fora conectado passa a usar o CRM e os Atendimentos por inteiro: funil, leads, relatórios de qualquer período, quem atende e conversas. Anúncios, onde a conexão está liberada: o Als Copilot pausa, religa e muda a verba na hora. Anúncios: dá para definir a verba máxima por dia na tela e acompanhar o que o Als Copilot fez. Anúncios: a tela mostra a verba de cada conjunto, fotos nítidas, as Páginas e recolhe os anúncios parados. Anúncios: o item volta ao menu, também no celular, com a lista de campanhas ajustada para a tela pequena. Anúncios: a renovação da conexão e o pedido para conectar pela conversa foram consertados, e o Als Copilot usa um caminho só. O cérebro foi atualizado para a versão mais nova.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-08"
+    },
     {
       "versao": "2.1.0",
       "titulo": "O Resumo abre na hora e a tela Conexões ficou mais fácil",
