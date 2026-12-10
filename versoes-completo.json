@@ -1,23 +1,38 @@
 {
   "atual": {
-    "versao": "2.1.3",
-    "titulo": "Passar o lead ao agente, rodízio mais justo e avisos de lead parado",
+    "versao": "2.1.4",
+    "titulo": "O assistente cuida do calendário do iPhone e a equipe pode atender um item pelo código",
     "itens": [
-      "O Novo lead e o assistente passam o lead ao agente de atendimento, que escreve a primeira mensagem ao cliente já sabendo o interesse.",
-      "O Novo lead e o assistente mandam o lead pelo rodízio de uma equipe, sem escolher pessoa.",
-      "O rodízio não esquece quem estava fora do ar na hora do sorteio: ao voltar, ele não leva outro lead na frente de quem esperava.",
-      "O aviso de um lead que voltou diz desde quando ele espera, e a administração é avisada quando ninguém assume depois de várias voltas.",
-      "A cobrança do corretor troca \"Devolver ao agente\" por \"Ainda estou atendendo\": o lead fica com o corretor e a Secretária volta a perguntar na data combinada.",
-      "A peça proposta durante um trabalho em lotes chega à pessoa no WhatsApp, em vez de se perder.",
-      "O assistente acha a porta certa dos canais do WhatsApp na busca; a de modelos, só da administração, deixa de aparecer.",
-      "A mensagem à administração e as regras de passar atendimento dizem ao assistente o formato certo.",
-      "A instalação pode entregar os pedidos à ALS por uma fila própria (fica desligada até a ALS pôr a chave)."
+      "Quem ligou o iPhone pode pedir os compromissos: o assistente pergunta se é o calendário do Als Copilot ou o da Apple e traz o que está lá.",
+      "O assistente marca, muda e apaga compromissos no calendário do iPhone, inclusive os que se repetem (só um dia ou todos).",
+      "O compromisso que a pessoa pede para o assistente marcar passa a aparecer no iPhone dela.",
+      "Em Passar atendimento, uma equipe pode atender itens pelo código.",
+      "Nova opção em Passar atendimento: quem para de responder vai para alguém da equipe, em vez de ir ao Lead Frio. Vem desligada.",
+      "Com uma conta conectada, o assistente passa a saber melhor como usar as ações dela."
     ],
-    "novidades": "Passar o lead ao agente, rodízio mais justo e avisos de lead parado O Novo lead e o assistente passam o lead ao agente de atendimento, que escreve a primeira mensagem ao cliente já sabendo o interesse. O Novo lead e o assistente mandam o lead pelo rodízio de uma equipe, sem escolher pessoa. O rodízio não esquece quem estava fora do ar na hora do sorteio: ao voltar, ele não leva outro lead na frente de quem esperava. O aviso de um lead que voltou diz desde quando ele espera, e a administração é avisada quando ninguém assume depois de várias voltas. A cobrança do corretor troca \"Devolver ao agente\" por \"Ainda estou atendendo\": o lead fica com o corretor e a Secretária volta a perguntar na data combinada. A peça proposta durante um trabalho em lotes chega à pessoa no WhatsApp, em vez de se perder. O assistente acha a porta certa dos canais do WhatsApp na busca; a de modelos, só da administração, deixa de aparecer. A mensagem à administração e as regras de passar atendimento dizem ao assistente o formato certo. A instalação pode entregar os pedidos à ALS por uma fila própria (fica desligada até a ALS pôr a chave).",
+    "novidades": "O assistente cuida do calendário do iPhone e a equipe pode atender um item pelo código Quem ligou o iPhone pode pedir os compromissos: o assistente pergunta se é o calendário do Als Copilot ou o da Apple e traz o que está lá. O assistente marca, muda e apaga compromissos no calendário do iPhone, inclusive os que se repetem (só um dia ou todos). O compromisso que a pessoa pede para o assistente marcar passa a aparecer no iPhone dela. Em Passar atendimento, uma equipe pode atender itens pelo código. Nova opção em Passar atendimento: quem para de responder vai para alguém da equipe, em vez de ir ao Lead Frio. Vem desligada. Com uma conta conectada, o assistente passa a saber melhor como usar as ações dela.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-09"
+    "publicada_em": "2026-12-10"
   },
   "anteriores": [
+    {
+      "versao": "2.1.3",
+      "titulo": "Passar o lead ao agente, rodízio mais justo e avisos de lead parado",
+      "itens": [
+        "O Novo lead e o assistente passam o lead ao agente de atendimento, que escreve a primeira mensagem ao cliente já sabendo o interesse.",
+        "O Novo lead e o assistente mandam o lead pelo rodízio de uma equipe, sem escolher pessoa.",
+        "O rodízio não esquece quem estava fora do ar na hora do sorteio: ao voltar, ele não leva outro lead na frente de quem esperava.",
+        "O aviso de um lead que voltou diz desde quando ele espera, e a administração é avisada quando ninguém assume depois de várias voltas.",
+        "A cobrança do corretor troca \"Devolver ao agente\" por \"Ainda estou atendendo\": o lead fica com o corretor e a Secretária volta a perguntar na data combinada.",
+        "A peça proposta durante um trabalho em lotes chega à pessoa no WhatsApp, em vez de se perder.",
+        "O assistente acha a porta certa dos canais do WhatsApp na busca; a de modelos, só da administração, deixa de aparecer.",
+        "A mensagem à administração e as regras de passar atendimento dizem ao assistente o formato certo.",
+        "A instalação pode entregar os pedidos à ALS por uma fila própria (fica desligada até a ALS pôr a chave)."
+      ],
+      "novidades": "Passar o lead ao agente, rodízio mais justo e avisos de lead parado O Novo lead e o assistente passam o lead ao agente de atendimento, que escreve a primeira mensagem ao cliente já sabendo o interesse. O Novo lead e o assistente mandam o lead pelo rodízio de uma equipe, sem escolher pessoa. O rodízio não esquece quem estava fora do ar na hora do sorteio: ao voltar, ele não leva outro lead na frente de quem esperava. O aviso de um lead que voltou diz desde quando ele espera, e a administração é avisada quando ninguém assume depois de várias voltas. A cobrança do corretor troca \"Devolver ao agente\" por \"Ainda estou atendendo\": o lead fica com o corretor e a Secretária volta a perguntar na data combinada. A peça proposta durante um trabalho em lotes chega à pessoa no WhatsApp, em vez de se perder. O assistente acha a porta certa dos canais do WhatsApp na busca; a de modelos, só da administração, deixa de aparecer. A mensagem à administração e as regras de passar atendimento dizem ao assistente o formato certo. A instalação pode entregar os pedidos à ALS por uma fila própria (fica desligada até a ALS pôr a chave).",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-09"
+    },
     {
       "versao": "2.1.2",
       "titulo": "Passar para a equipe e ligar a fila pela conversa",
