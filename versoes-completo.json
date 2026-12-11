@@ -1,24 +1,44 @@
 {
   "atual": {
-    "versao": "2.1.5",
-    "titulo": "Número do cliente para a equipe, foto no WhatsApp e consertos",
+    "versao": "2.1.6",
+    "titulo": "Créditos da semana, com aviso antes de acabar",
     "itens": [
-      "A empresa pode mostrar o número do cliente à equipe e continuar atendendo pelo Als Copilot.",
-      "As escolhas de como o cliente é atendido agora ficam na tela Passar atendimento.",
-      "Trocar a foto do agente troca também a foto no WhatsApp.",
-      "Nos avisos de e-mail, dá para calar um remetente.",
-      "Usuário novo começa só com CRM, Atendimentos e Agenda, vendo apenas o que é dele.",
-      "Na ligação de voz, o que você fala vale como o que você digita.",
-      "Na ligação de voz, o agente avisa que a conta conectada na hora passa a valer depois de desligar.",
-      "Uma ferramenta ligada no meio da conversa já vale na mensagem seguinte.",
-      "O código de recuperar a senha chega também a quem cadastrou o celular sem o 55.",
-      "No trabalho em lotes, o agente para e espera quando precisa de uma decisão sua."
+      "Uma rodinha mostra quanto dos créditos da semana já foi usado.",
+      "Ao chegar em 80%, chega um aviso com o caminho para pedir mais créditos.",
+      "Quando os créditos acabam, o Als Copilot faz uma pausa até eles renovarem, com o botão Pedir mais créditos à mão.",
+      "A tela de assinaturas mostra só o que é da sua empresa, e a troca da conta principal vale na hora, sem perder a conversa aberta.",
+      "O assistente se apresenta sempre como Als Copilot e encaminha para a ALS Digital as perguntas sobre os créditos dele.",
+      "Os links dentro dos avisos do sistema passam a abrir com um toque.",
+      "O agente criado pela empresa também passa o atendimento para a equipe que cuida do assunto.",
+      "Para trocar a própria senha esquecida basta pedir ao assistente, sem precisar dizer o próprio nome.",
+      "Dois contatos só são reconhecidos como a mesma pessoa quando o DDD do telefone também é o mesmo.",
+      "A aprovação de uma peça passa a ser encontrada pelo código dela.",
+      "Um trabalho em lotes que está esperando resposta não repete a mesma pergunta."
     ],
-    "novidades": "Número do cliente para a equipe, foto no WhatsApp e consertos A empresa pode mostrar o número do cliente à equipe e continuar atendendo pelo Als Copilot. As escolhas de como o cliente é atendido agora ficam na tela Passar atendimento. Trocar a foto do agente troca também a foto no WhatsApp. Nos avisos de e-mail, dá para calar um remetente. Usuário novo começa só com CRM, Atendimentos e Agenda, vendo apenas o que é dele. Na ligação de voz, o que você fala vale como o que você digita. Na ligação de voz, o agente avisa que a conta conectada na hora passa a valer depois de desligar. Uma ferramenta ligada no meio da conversa já vale na mensagem seguinte. O código de recuperar a senha chega também a quem cadastrou o celular sem o 55. No trabalho em lotes, o agente para e espera quando precisa de uma decisão sua.",
+    "novidades": "Créditos da semana, com aviso antes de acabar Uma rodinha mostra quanto dos créditos da semana já foi usado. Ao chegar em 80%, chega um aviso com o caminho para pedir mais créditos. Quando os créditos acabam, o Als Copilot faz uma pausa até eles renovarem, com o botão Pedir mais créditos à mão. A tela de assinaturas mostra só o que é da sua empresa, e a troca da conta principal vale na hora, sem perder a conversa aberta. O assistente se apresenta sempre como Als Copilot e encaminha para a ALS Digital as perguntas sobre os créditos dele. Os links dentro dos avisos do sistema passam a abrir com um toque. O agente criado pela empresa também passa o atendimento para a equipe que cuida do assunto. Para trocar a própria senha esquecida basta pedir ao assistente, sem precisar dizer o próprio nome. Dois contatos só são reconhecidos como a mesma pessoa quando o DDD do telefone também é o mesmo. A aprovação de uma peça passa a ser encontrada pelo código dela. Um trabalho em lotes que está esperando resposta não repete a mesma pergunta.",
     "obrigatoria": false,
     "publicada_em": "2026-12-11"
   },
   "anteriores": [
+    {
+      "versao": "2.1.5",
+      "titulo": "Número do cliente para a equipe, foto no WhatsApp e consertos",
+      "itens": [
+        "A empresa pode mostrar o número do cliente à equipe e continuar atendendo pelo Als Copilot.",
+        "As escolhas de como o cliente é atendido agora ficam na tela Passar atendimento.",
+        "Trocar a foto do agente troca também a foto no WhatsApp.",
+        "Nos avisos de e-mail, dá para calar um remetente.",
+        "Usuário novo começa só com CRM, Atendimentos e Agenda, vendo apenas o que é dele.",
+        "Na ligação de voz, o que você fala vale como o que você digita.",
+        "Na ligação de voz, o agente avisa que a conta conectada na hora passa a valer depois de desligar.",
+        "Uma ferramenta ligada no meio da conversa já vale na mensagem seguinte.",
+        "O código de recuperar a senha chega também a quem cadastrou o celular sem o 55.",
+        "No trabalho em lotes, o agente para e espera quando precisa de uma decisão sua."
+      ],
+      "novidades": "Número do cliente para a equipe, foto no WhatsApp e consertos A empresa pode mostrar o número do cliente à equipe e continuar atendendo pelo Als Copilot. As escolhas de como o cliente é atendido agora ficam na tela Passar atendimento. Trocar a foto do agente troca também a foto no WhatsApp. Nos avisos de e-mail, dá para calar um remetente. Usuário novo começa só com CRM, Atendimentos e Agenda, vendo apenas o que é dele. Na ligação de voz, o que você fala vale como o que você digita. Na ligação de voz, o agente avisa que a conta conectada na hora passa a valer depois de desligar. Uma ferramenta ligada no meio da conversa já vale na mensagem seguinte. O código de recuperar a senha chega também a quem cadastrou o celular sem o 55. No trabalho em lotes, o agente para e espera quando precisa de uma decisão sua.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-11"
+    },
     {
       "versao": "2.1.4",
       "titulo": "O assistente cuida do calendário do iPhone e a equipe pode atender um item pelo código",
