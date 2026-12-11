@@ -1,25 +1,51 @@
 {
   "atual": {
-    "versao": "2.1.6",
-    "titulo": "Créditos da semana, com aviso antes de acabar",
+    "versao": "2.1.7",
+    "titulo": "A cobrança vira uma conversa com a Secretária e o rodízio anda em rodada",
     "itens": [
-      "Uma rodinha mostra quanto dos créditos da semana já foi usado.",
-      "Ao chegar em 80%, chega um aviso com o caminho para pedir mais créditos.",
-      "Quando os créditos acabam, o Als Copilot faz uma pausa até eles renovarem, com o botão Pedir mais créditos à mão.",
-      "A tela de assinaturas mostra só o que é da sua empresa, e a troca da conta principal vale na hora, sem perder a conversa aberta.",
-      "O assistente se apresenta sempre como Als Copilot e encaminha para a ALS Digital as perguntas sobre os créditos dele.",
-      "Os links dentro dos avisos do sistema passam a abrir com um toque.",
-      "O agente criado pela empresa também passa o atendimento para a equipe que cuida do assunto.",
-      "Para trocar a própria senha esquecida basta pedir ao assistente, sem precisar dizer o próprio nome.",
-      "Dois contatos só são reconhecidos como a mesma pessoa quando o DDD do telefone também é o mesmo.",
-      "A aprovação de uma peça passa a ser encontrada pelo código dela.",
-      "Um trabalho em lotes que está esperando resposta não repete a mesma pergunta."
+      "O link do aviso da cobrança abre uma conversa com a Secretária: ela pergunta em botões o que aconteceu com o lead, confirma antes de mudar e o lead só muda de fase no \"Sim\".",
+      "A Secretária lê o que a pessoa escreve ou fala, mostra as fases do funil da empresa nos botões e retoma de onde a pessoa parou da última vez.",
+      "A conversa com a Secretária aparece inteira no histórico do card do CRM, carregando 20 falas por vez, para conversa grande não pesar.",
+      "No chat da cobrança o campo de texto limpa ao enviar e a caixa flutua sobre a conversa, crescendo com o que a pessoa escreve.",
+      "A fila da vez mostra a foto, os leads do dia de cada pessoa e muda de ordem arrastando.",
+      "O rodízio anda em rodada: quem recebe um lead só volta depois que todos receberem.",
+      "A linha da fila da vez fica reta e quem tem zero atendidos aparece em cinza.",
+      "Na tela Passar atendimento, uma chave impede quem atende de escolher o colega que fica com o lead.",
+      "O que depende da pessoa é lembrado até ela decidir, numa mensagem só.",
+      "O recado do cliente parado só se repete depois de 12 horas, também quando o Telegram entrega.",
+      "O aviso à ALS (pedidos, falhas e canal caído) sai só pelo Telegram, e o pedido de cliente não avisa mais ninguém por WhatsApp, e-mail ou sininho.",
+      "O pedido claro de apagar e trocar já vale como o sim, sem perguntar \"tem certeza?\" de novo.",
+      "O trabalho em lotes é feito direto, e o texto só aparece antes quando a pessoa pede.",
+      "Sem uma ação pronta, o Als Copilot chama a API da conta conectada.",
+      "A soma das fatias do uso bate com o gasto da assinatura depois da virada da semana.",
+      "Na ligação por voz, o assistente diz que a imagem e o arquivo já estão na tela.",
+      "A biblioteca ganha o passo a passo para incluir um Reel num conjunto de anúncios, e o agente passa a guardar o que aprendeu."
     ],
-    "novidades": "Créditos da semana, com aviso antes de acabar Uma rodinha mostra quanto dos créditos da semana já foi usado. Ao chegar em 80%, chega um aviso com o caminho para pedir mais créditos. Quando os créditos acabam, o Als Copilot faz uma pausa até eles renovarem, com o botão Pedir mais créditos à mão. A tela de assinaturas mostra só o que é da sua empresa, e a troca da conta principal vale na hora, sem perder a conversa aberta. O assistente se apresenta sempre como Als Copilot e encaminha para a ALS Digital as perguntas sobre os créditos dele. Os links dentro dos avisos do sistema passam a abrir com um toque. O agente criado pela empresa também passa o atendimento para a equipe que cuida do assunto. Para trocar a própria senha esquecida basta pedir ao assistente, sem precisar dizer o próprio nome. Dois contatos só são reconhecidos como a mesma pessoa quando o DDD do telefone também é o mesmo. A aprovação de uma peça passa a ser encontrada pelo código dela. Um trabalho em lotes que está esperando resposta não repete a mesma pergunta.",
+    "novidades": "A cobrança vira uma conversa com a Secretária e o rodízio anda em rodada O link do aviso da cobrança abre uma conversa com a Secretária: ela pergunta em botões o que aconteceu com o lead, confirma antes de mudar e o lead só muda de fase no \"Sim\". A Secretária lê o que a pessoa escreve ou fala, mostra as fases do funil da empresa nos botões e retoma de onde a pessoa parou da última vez. A conversa com a Secretária aparece inteira no histórico do card do CRM, carregando 20 falas por vez, para conversa grande não pesar. No chat da cobrança o campo de texto limpa ao enviar e a caixa flutua sobre a conversa, crescendo com o que a pessoa escreve. A fila da vez mostra a foto, os leads do dia de cada pessoa e muda de ordem arrastando. O rodízio anda em rodada: quem recebe um lead só volta depois que todos receberem. A linha da fila da vez fica reta e quem tem zero atendidos aparece em cinza. Na tela Passar atendimento, uma chave impede quem atende de escolher o colega que fica com o lead. O que depende da pessoa é lembrado até ela decidir, numa mensagem só. O recado do cliente parado só se repete depois de 12 horas, também quando o Telegram entrega. O aviso à ALS (pedidos, falhas e canal caído) sai só pelo Telegram, e o pedido de cliente não avisa mais ninguém por WhatsApp, e-mail ou sininho. O pedido claro de apagar e trocar já vale como o sim, sem perguntar \"tem certeza?\" de novo. O trabalho em lotes é feito direto, e o texto só aparece antes quando a pessoa pede. Sem uma ação pronta, o Als Copilot chama a API da conta conectada. A soma das fatias do uso bate com o gasto da assinatura depois da virada da semana. Na ligação por voz, o assistente diz que a imagem e o arquivo já estão na tela. A biblioteca ganha o passo a passo para incluir um Reel num conjunto de anúncios, e o agente passa a guardar o que aprendeu.",
     "obrigatoria": false,
     "publicada_em": "2026-12-11"
   },
   "anteriores": [
+    {
+      "versao": "2.1.6",
+      "titulo": "Créditos da semana, com aviso antes de acabar",
+      "itens": [
+        "Uma rodinha mostra quanto dos créditos da semana já foi usado.",
+        "Ao chegar em 80%, chega um aviso com o caminho para pedir mais créditos.",
+        "Quando os créditos acabam, o Als Copilot faz uma pausa até eles renovarem, com o botão Pedir mais créditos à mão.",
+        "A tela de assinaturas mostra só o que é da sua empresa, e a troca da conta principal vale na hora, sem perder a conversa aberta.",
+        "O assistente se apresenta sempre como Als Copilot e encaminha para a ALS Digital as perguntas sobre os créditos dele.",
+        "Os links dentro dos avisos do sistema passam a abrir com um toque.",
+        "O agente criado pela empresa também passa o atendimento para a equipe que cuida do assunto.",
+        "Para trocar a própria senha esquecida basta pedir ao assistente, sem precisar dizer o próprio nome.",
+        "Dois contatos só são reconhecidos como a mesma pessoa quando o DDD do telefone também é o mesmo.",
+        "A aprovação de uma peça passa a ser encontrada pelo código dela.",
+        "Um trabalho em lotes que está esperando resposta não repete a mesma pergunta."
+      ],
+      "novidades": "Créditos da semana, com aviso antes de acabar Uma rodinha mostra quanto dos créditos da semana já foi usado. Ao chegar em 80%, chega um aviso com o caminho para pedir mais créditos. Quando os créditos acabam, o Als Copilot faz uma pausa até eles renovarem, com o botão Pedir mais créditos à mão. A tela de assinaturas mostra só o que é da sua empresa, e a troca da conta principal vale na hora, sem perder a conversa aberta. O assistente se apresenta sempre como Als Copilot e encaminha para a ALS Digital as perguntas sobre os créditos dele. Os links dentro dos avisos do sistema passam a abrir com um toque. O agente criado pela empresa também passa o atendimento para a equipe que cuida do assunto. Para trocar a própria senha esquecida basta pedir ao assistente, sem precisar dizer o próprio nome. Dois contatos só são reconhecidos como a mesma pessoa quando o DDD do telefone também é o mesmo. A aprovação de uma peça passa a ser encontrada pelo código dela. Um trabalho em lotes que está esperando resposta não repete a mesma pergunta.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-11"
+    },
     {
       "versao": "2.1.5",
       "titulo": "Número do cliente para a equipe, foto no WhatsApp e consertos",
@@ -433,33 +459,6 @@
       "novidades": "Os avisos à equipe chegam por qualquer WhatsApp conectado, e arquivo e vídeo ficam melhores na conversa Pelo WhatsApp e pelo Telegram, o Als Copilot passa a receber vídeo quando quem fala é a administração ou a equipe; no atendimento ao lead nada muda. O arquivo que chega na conversa aparece como um cartão com ícone, inclusive o aviso de arquivo não recebido. Os recados internos e as marcas entre colchetes deixam de aparecer na conversa, nos títulos, nas prévias, em Atendimentos, no CRM e na cobrança. O recado e os avisos a alguém da equipe tentam qualquer WhatsApp conectado da empresa (menos o oficial) antes de ir para o Telegram, o e-mail e o sininho. A resposta e a falha de uma tarefa agendada e o lembrete de compromisso passam a seguir essa mesma ordem de avisos; para quem tem cadastro, o e-mail do lembrete deixa de ir junto e entra quando o WhatsApp e o Telegram não entregam. Um aviso de entrega mandado pela ALS passa a levar ao Als Copilot o contexto do assunto, para ele responder sobre o aviso sem se perder. Inclui uma atualização do banco. Arrumação interna nas ferramentas de trabalho da ALS, sem mudança no uso do sistema.",
       "obrigatoria": false,
       "publicada_em": "2026-11-26"
-    },
-    {
-      "versao": "1.10.4",
-      "titulo": "Falar com qualquer agente pela tela de conversa, conversa mais rápida e chaves de serviço só pelo campo seguro",
-      "itens": [
-        "A conversa abre só nas últimas 5 mensagens e carrega as antigas ao rolar para cima: numa conversa de 3.000 mensagens, a abertura caiu de 2,2 s para 0,35 s.",
-        "A chave de um serviço conectado só entra pelo campo seguro da tela, nunca pela conversa; no WhatsApp e no Telegram, o sistema manda abrir a tela. Inclui uma atualização do banco.",
-        "A limpeza automática de conversas vazias antigas passa a respeitar a conversa que tem um pedido de chave aberto.",
-        "O lead que volta ou pede outro imóvel passa de novo pela equipe do imóvel, e quem recebe o cartão novo consegue assumir.",
-        "O seletor \"Falar com\" volta à tela de conversa: dá para falar de verdade com qualquer agente, com a conversa salva na lista dele, andamento ao vivo, foto e arquivo.",
-        "Trocar de agente fecha o aviso da chamada de voz que estava aberto, e a voz só começa no Als Copilot."
-      ],
-      "novidades": "Falar com qualquer agente pela tela de conversa, conversa mais rápida e chaves de serviço só pelo campo seguro A conversa abre só nas últimas 5 mensagens e carrega as antigas ao rolar para cima: numa conversa de 3.000 mensagens, a abertura caiu de 2,2 s para 0,35 s. A chave de um serviço conectado só entra pelo campo seguro da tela, nunca pela conversa; no WhatsApp e no Telegram, o sistema manda abrir a tela. Inclui uma atualização do banco. A limpeza automática de conversas vazias antigas passa a respeitar a conversa que tem um pedido de chave aberto. O lead que volta ou pede outro imóvel passa de novo pela equipe do imóvel, e quem recebe o cartão novo consegue assumir. O seletor \"Falar com\" volta à tela de conversa: dá para falar de verdade com qualquer agente, com a conversa salva na lista dele, andamento ao vivo, foto e arquivo. Trocar de agente fecha o aviso da chamada de voz que estava aberto, e a voz só começa no Als Copilot.",
-      "obrigatoria": false,
-      "publicada_em": "2026-11-26"
-    },
-    {
-      "versao": "1.10.3",
-      "titulo": "O Als Copilot usa os apps e as contas conectadas juntos",
-      "itens": [
-        "Com os apps nativos ligados, o Als Copilot passa a usar os apps e as contas conectadas juntos, em vez de trocar um pelo outro.",
-        "A consulta do que está conectado e a conexão de serviços pela conversa seguem essa mesma regra: a conta aparece como conectada em qualquer um dos dois caminhos.",
-        "Uma automação instalada passa a resolver o código de segurança do serviço dentro da conversa, sem pedir a senha de novo."
-      ],
-      "novidades": "O Als Copilot usa os apps e as contas conectadas juntos Com os apps nativos ligados, o Als Copilot passa a usar os apps e as contas conectadas juntos, em vez de trocar um pelo outro. A consulta do que está conectado e a conexão de serviços pela conversa seguem essa mesma regra: a conta aparece como conectada em qualquer um dos dois caminhos. Uma automação instalada passa a resolver o código de segurança do serviço dentro da conversa, sem pedir a senha de novo.",
-      "obrigatoria": false,
-      "publicada_em": "2026-11-25"
     }
   ]
 }
