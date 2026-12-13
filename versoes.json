@@ -1,18 +1,30 @@
 {
   "atual": {
-    "versao": "2.1.8",
-    "titulo": "O atendimento de alto valor vai primeiro à equipe certa",
+    "versao": "2.1.9",
+    "titulo": "O Als Copilot não fica mais calado quando a IA está lotada",
     "itens": [
-      "Quando uma equipe atende a partir de um valor, o atendimento novo sobre um item acima dele vai primeiro para ela, antes das outras regras.",
-      "Para isso basta o item ter sido mostrado na conversa ou estar no cartão do cliente, mesmo sem o código dele.",
-      "Quem já está sendo atendido continua com a mesma pessoa.",
-      "Quem oferece algo à empresa e não se encaixa em outra regra vai na hora à equipe do assunto, sem esperar 20 horas."
+      "Quando o modelo escolhido está lotado, o Als Copilot continua a resposta em outro modelo, em vez de ficar minutos sem responder.",
+      "Antes de cadastrar um contato, o Als Copilot reconhece o número que já está anotado como telefone adicional e diz de quem é.",
+      "O aviso de repasse mantém o horário certo do \"esperando desde\", mesmo depois de muitos repasses."
     ],
-    "novidades": "O atendimento de alto valor vai primeiro à equipe certa Quando uma equipe atende a partir de um valor, o atendimento novo sobre um item acima dele vai primeiro para ela, antes das outras regras. Para isso basta o item ter sido mostrado na conversa ou estar no cartão do cliente, mesmo sem o código dele. Quem já está sendo atendido continua com a mesma pessoa. Quem oferece algo à empresa e não se encaixa em outra regra vai na hora à equipe do assunto, sem esperar 20 horas.",
+    "novidades": "O Als Copilot não fica mais calado quando a IA está lotada Quando o modelo escolhido está lotado, o Als Copilot continua a resposta em outro modelo, em vez de ficar minutos sem responder. Antes de cadastrar um contato, o Als Copilot reconhece o número que já está anotado como telefone adicional e diz de quem é. O aviso de repasse mantém o horário certo do \"esperando desde\", mesmo depois de muitos repasses.",
     "obrigatoria": false,
     "publicada_em": "2026-12-13"
   },
   "anteriores": [
+    {
+      "versao": "2.1.8",
+      "titulo": "O atendimento de alto valor vai primeiro à equipe certa",
+      "itens": [
+        "Quando uma equipe atende a partir de um valor, o atendimento novo sobre um item acima dele vai primeiro para ela, antes das outras regras.",
+        "Para isso basta o item ter sido mostrado na conversa ou estar no cartão do cliente, mesmo sem o código dele.",
+        "Quem já está sendo atendido continua com a mesma pessoa.",
+        "Quem oferece algo à empresa e não se encaixa em outra regra vai na hora à equipe do assunto, sem esperar 20 horas."
+      ],
+      "novidades": "O atendimento de alto valor vai primeiro à equipe certa Quando uma equipe atende a partir de um valor, o atendimento novo sobre um item acima dele vai primeiro para ela, antes das outras regras. Para isso basta o item ter sido mostrado na conversa ou estar no cartão do cliente, mesmo sem o código dele. Quem já está sendo atendido continua com a mesma pessoa. Quem oferece algo à empresa e não se encaixa em outra regra vai na hora à equipe do assunto, sem esperar 20 horas.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-13"
+    },
     {
       "versao": "2.1.7",
       "titulo": "A cobrança vira uma conversa com a Secretária e o rodízio anda em rodada",
