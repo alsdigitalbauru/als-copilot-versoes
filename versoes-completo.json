@@ -1,31 +1,44 @@
 {
   "atual": {
-    "versao": "2.1.7",
-    "titulo": "A cobrança vira uma conversa com a Secretária e o rodízio anda em rodada",
+    "versao": "2.1.8",
+    "titulo": "O atendimento de alto valor vai primeiro à equipe certa",
     "itens": [
-      "O link do aviso da cobrança abre uma conversa com a Secretária: ela pergunta em botões o que aconteceu com o lead, confirma antes de mudar e o lead só muda de fase no \"Sim\".",
-      "A Secretária lê o que a pessoa escreve ou fala, mostra as fases do funil da empresa nos botões e retoma de onde a pessoa parou da última vez.",
-      "A conversa com a Secretária aparece inteira no histórico do card do CRM, carregando 20 falas por vez, para conversa grande não pesar.",
-      "No chat da cobrança o campo de texto limpa ao enviar e a caixa flutua sobre a conversa, crescendo com o que a pessoa escreve.",
-      "A fila da vez mostra a foto, os leads do dia de cada pessoa e muda de ordem arrastando.",
-      "O rodízio anda em rodada: quem recebe um lead só volta depois que todos receberem.",
-      "A linha da fila da vez fica reta e quem tem zero atendidos aparece em cinza.",
-      "Na tela Passar atendimento, uma chave impede quem atende de escolher o colega que fica com o lead.",
-      "O que depende da pessoa é lembrado até ela decidir, numa mensagem só.",
-      "O recado do cliente parado só se repete depois de 12 horas, também quando o Telegram entrega.",
-      "O aviso à ALS (pedidos, falhas e canal caído) sai só pelo Telegram, e o pedido de cliente não avisa mais ninguém por WhatsApp, e-mail ou sininho.",
-      "O pedido claro de apagar e trocar já vale como o sim, sem perguntar \"tem certeza?\" de novo.",
-      "O trabalho em lotes é feito direto, e o texto só aparece antes quando a pessoa pede.",
-      "Sem uma ação pronta, o Als Copilot chama a API da conta conectada.",
-      "A soma das fatias do uso bate com o gasto da assinatura depois da virada da semana.",
-      "Na ligação por voz, o assistente diz que a imagem e o arquivo já estão na tela.",
-      "A biblioteca ganha o passo a passo para incluir um Reel num conjunto de anúncios, e o agente passa a guardar o que aprendeu."
+      "Quando uma equipe atende a partir de um valor, o atendimento novo sobre um item acima dele vai primeiro para ela, antes das outras regras.",
+      "Para isso basta o item ter sido mostrado na conversa ou estar no cartão do cliente, mesmo sem o código dele.",
+      "Quem já está sendo atendido continua com a mesma pessoa.",
+      "Quem oferece algo à empresa e não se encaixa em outra regra vai na hora à equipe do assunto, sem esperar 20 horas."
     ],
-    "novidades": "A cobrança vira uma conversa com a Secretária e o rodízio anda em rodada O link do aviso da cobrança abre uma conversa com a Secretária: ela pergunta em botões o que aconteceu com o lead, confirma antes de mudar e o lead só muda de fase no \"Sim\". A Secretária lê o que a pessoa escreve ou fala, mostra as fases do funil da empresa nos botões e retoma de onde a pessoa parou da última vez. A conversa com a Secretária aparece inteira no histórico do card do CRM, carregando 20 falas por vez, para conversa grande não pesar. No chat da cobrança o campo de texto limpa ao enviar e a caixa flutua sobre a conversa, crescendo com o que a pessoa escreve. A fila da vez mostra a foto, os leads do dia de cada pessoa e muda de ordem arrastando. O rodízio anda em rodada: quem recebe um lead só volta depois que todos receberem. A linha da fila da vez fica reta e quem tem zero atendidos aparece em cinza. Na tela Passar atendimento, uma chave impede quem atende de escolher o colega que fica com o lead. O que depende da pessoa é lembrado até ela decidir, numa mensagem só. O recado do cliente parado só se repete depois de 12 horas, também quando o Telegram entrega. O aviso à ALS (pedidos, falhas e canal caído) sai só pelo Telegram, e o pedido de cliente não avisa mais ninguém por WhatsApp, e-mail ou sininho. O pedido claro de apagar e trocar já vale como o sim, sem perguntar \"tem certeza?\" de novo. O trabalho em lotes é feito direto, e o texto só aparece antes quando a pessoa pede. Sem uma ação pronta, o Als Copilot chama a API da conta conectada. A soma das fatias do uso bate com o gasto da assinatura depois da virada da semana. Na ligação por voz, o assistente diz que a imagem e o arquivo já estão na tela. A biblioteca ganha o passo a passo para incluir um Reel num conjunto de anúncios, e o agente passa a guardar o que aprendeu.",
+    "novidades": "O atendimento de alto valor vai primeiro à equipe certa Quando uma equipe atende a partir de um valor, o atendimento novo sobre um item acima dele vai primeiro para ela, antes das outras regras. Para isso basta o item ter sido mostrado na conversa ou estar no cartão do cliente, mesmo sem o código dele. Quem já está sendo atendido continua com a mesma pessoa. Quem oferece algo à empresa e não se encaixa em outra regra vai na hora à equipe do assunto, sem esperar 20 horas.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-11"
+    "publicada_em": "2026-12-13"
   },
   "anteriores": [
+    {
+      "versao": "2.1.7",
+      "titulo": "A cobrança vira uma conversa com a Secretária e o rodízio anda em rodada",
+      "itens": [
+        "O link do aviso da cobrança abre uma conversa com a Secretária: ela pergunta em botões o que aconteceu com o lead, confirma antes de mudar e o lead só muda de fase no \"Sim\".",
+        "A Secretária lê o que a pessoa escreve ou fala, mostra as fases do funil da empresa nos botões e retoma de onde a pessoa parou da última vez.",
+        "A conversa com a Secretária aparece inteira no histórico do card do CRM, carregando 20 falas por vez, para conversa grande não pesar.",
+        "No chat da cobrança o campo de texto limpa ao enviar e a caixa flutua sobre a conversa, crescendo com o que a pessoa escreve.",
+        "A fila da vez mostra a foto, os leads do dia de cada pessoa e muda de ordem arrastando.",
+        "O rodízio anda em rodada: quem recebe um lead só volta depois que todos receberem.",
+        "A linha da fila da vez fica reta e quem tem zero atendidos aparece em cinza.",
+        "Na tela Passar atendimento, uma chave impede quem atende de escolher o colega que fica com o lead.",
+        "O que depende da pessoa é lembrado até ela decidir, numa mensagem só.",
+        "O recado do cliente parado só se repete depois de 12 horas, também quando o Telegram entrega.",
+        "O aviso à ALS (pedidos, falhas e canal caído) sai só pelo Telegram, e o pedido de cliente não avisa mais ninguém por WhatsApp, e-mail ou sininho.",
+        "O pedido claro de apagar e trocar já vale como o sim, sem perguntar \"tem certeza?\" de novo.",
+        "O trabalho em lotes é feito direto, e o texto só aparece antes quando a pessoa pede.",
+        "Sem uma ação pronta, o Als Copilot chama a API da conta conectada.",
+        "A soma das fatias do uso bate com o gasto da assinatura depois da virada da semana.",
+        "Na ligação por voz, o assistente diz que a imagem e o arquivo já estão na tela.",
+        "A biblioteca ganha o passo a passo para incluir um Reel num conjunto de anúncios, e o agente passa a guardar o que aprendeu."
+      ],
+      "novidades": "A cobrança vira uma conversa com a Secretária e o rodízio anda em rodada O link do aviso da cobrança abre uma conversa com a Secretária: ela pergunta em botões o que aconteceu com o lead, confirma antes de mudar e o lead só muda de fase no \"Sim\". A Secretária lê o que a pessoa escreve ou fala, mostra as fases do funil da empresa nos botões e retoma de onde a pessoa parou da última vez. A conversa com a Secretária aparece inteira no histórico do card do CRM, carregando 20 falas por vez, para conversa grande não pesar. No chat da cobrança o campo de texto limpa ao enviar e a caixa flutua sobre a conversa, crescendo com o que a pessoa escreve. A fila da vez mostra a foto, os leads do dia de cada pessoa e muda de ordem arrastando. O rodízio anda em rodada: quem recebe um lead só volta depois que todos receberem. A linha da fila da vez fica reta e quem tem zero atendidos aparece em cinza. Na tela Passar atendimento, uma chave impede quem atende de escolher o colega que fica com o lead. O que depende da pessoa é lembrado até ela decidir, numa mensagem só. O recado do cliente parado só se repete depois de 12 horas, também quando o Telegram entrega. O aviso à ALS (pedidos, falhas e canal caído) sai só pelo Telegram, e o pedido de cliente não avisa mais ninguém por WhatsApp, e-mail ou sininho. O pedido claro de apagar e trocar já vale como o sim, sem perguntar \"tem certeza?\" de novo. O trabalho em lotes é feito direto, e o texto só aparece antes quando a pessoa pede. Sem uma ação pronta, o Als Copilot chama a API da conta conectada. A soma das fatias do uso bate com o gasto da assinatura depois da virada da semana. Na ligação por voz, o assistente diz que a imagem e o arquivo já estão na tela. A biblioteca ganha o passo a passo para incluir um Reel num conjunto de anúncios, e o agente passa a guardar o que aprendeu.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-11"
+    },
     {
       "versao": "2.1.6",
       "titulo": "Créditos da semana, com aviso antes de acabar",
