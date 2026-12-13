@@ -1,17 +1,31 @@
 {
   "atual": {
-    "versao": "2.1.9",
-    "titulo": "O Als Copilot não fica mais calado quando a IA está lotada",
+    "versao": "2.1.10",
+    "titulo": "A ligação de voz desliga sozinha no silêncio, e o repasse sem resposta para de insistir",
     "itens": [
-      "Quando o modelo escolhido está lotado, o Als Copilot continua a resposta em outro modelo, em vez de ficar minutos sem responder.",
-      "Antes de cadastrar um contato, o Als Copilot reconhece o número que já está anotado como telefone adicional e diz de quem é.",
-      "O aviso de repasse mantém o horário certo do \"esperando desde\", mesmo depois de muitos repasses."
+      "A ligação de voz desliga sozinha depois de 5 minutos sem ninguém falar, e a tela diz o motivo. Enquanto um pedido está sendo feito, ela espera.",
+      "O tempo de ligação de voz passa a contar nos créditos da semana, e quem ficar sem créditos tem a ligação encerrada.",
+      "A conta dos créditos da semana passa a descontar o que a ALS usa fora das instalações.",
+      "Quem conecta a própria conta de IA não tem o gasto contado nos créditos da semana nem é pausado por eles.",
+      "O repasse de um atendimento que ninguém assume para na terceira volta: a administração recebe um único aviso e decide com quem fica."
     ],
-    "novidades": "O Als Copilot não fica mais calado quando a IA está lotada Quando o modelo escolhido está lotado, o Als Copilot continua a resposta em outro modelo, em vez de ficar minutos sem responder. Antes de cadastrar um contato, o Als Copilot reconhece o número que já está anotado como telefone adicional e diz de quem é. O aviso de repasse mantém o horário certo do \"esperando desde\", mesmo depois de muitos repasses.",
+    "novidades": "A ligação de voz desliga sozinha no silêncio, e o repasse sem resposta para de insistir A ligação de voz desliga sozinha depois de 5 minutos sem ninguém falar, e a tela diz o motivo. Enquanto um pedido está sendo feito, ela espera. O tempo de ligação de voz passa a contar nos créditos da semana, e quem ficar sem créditos tem a ligação encerrada. A conta dos créditos da semana passa a descontar o que a ALS usa fora das instalações. Quem conecta a própria conta de IA não tem o gasto contado nos créditos da semana nem é pausado por eles. O repasse de um atendimento que ninguém assume para na terceira volta: a administração recebe um único aviso e decide com quem fica.",
     "obrigatoria": false,
     "publicada_em": "2026-12-13"
   },
   "anteriores": [
+    {
+      "versao": "2.1.9",
+      "titulo": "O Als Copilot não fica mais calado quando a IA está lotada",
+      "itens": [
+        "Quando o modelo escolhido está lotado, o Als Copilot continua a resposta em outro modelo, em vez de ficar minutos sem responder.",
+        "Antes de cadastrar um contato, o Als Copilot reconhece o número que já está anotado como telefone adicional e diz de quem é.",
+        "O aviso de repasse mantém o horário certo do \"esperando desde\", mesmo depois de muitos repasses."
+      ],
+      "novidades": "O Als Copilot não fica mais calado quando a IA está lotada Quando o modelo escolhido está lotado, o Als Copilot continua a resposta em outro modelo, em vez de ficar minutos sem responder. Antes de cadastrar um contato, o Als Copilot reconhece o número que já está anotado como telefone adicional e diz de quem é. O aviso de repasse mantém o horário certo do \"esperando desde\", mesmo depois de muitos repasses.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-13"
+    },
     {
       "versao": "2.1.8",
       "titulo": "O atendimento de alto valor vai primeiro à equipe certa",
