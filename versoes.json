@@ -1,19 +1,48 @@
 {
   "atual": {
-    "versao": "2.1.10",
-    "titulo": "A ligação de voz desliga sozinha no silêncio, e o repasse sem resposta para de insistir",
+    "versao": "2.2.0",
+    "titulo": "Mensagens prontas no atendimento, recado de novidades e mais firmeza no dia a dia",
     "itens": [
-      "A ligação de voz desliga sozinha depois de 5 minutos sem ninguém falar, e a tela diz o motivo. Enquanto um pedido está sendo feito, ela espera.",
-      "O tempo de ligação de voz passa a contar nos créditos da semana, e quem ficar sem créditos tem a ligação encerrada.",
-      "A conta dos créditos da semana passa a descontar o que a ALS usa fora das instalações.",
-      "Quem conecta a própria conta de IA não tem o gasto contado nos créditos da semana nem é pausado por eles.",
-      "O repasse de um atendimento que ninguém assume para na terceira volta: a administração recebe um único aviso e decide com quem fica."
+      "Mensagens prontas: cada pessoa deixa o texto que o WhatsApp abre sozinho ao assumir e ao retomar um atendimento, com o nome do cliente, o seu nome e o item.",
+      "Novidades: um recado simpático, com imagem, aparece uma vez para cada pessoa ao abrir o sistema, e a tela Novidades guarda a lista do que chegou.",
+      "O aplicativo do dono passa a funcionar como um segundo computador do assistente, por um retransmissor do motor (desligado de fábrica).",
+      "O aviso de lead novo leva ao assistente, em nota interna, quem é o lead e qual é o item; a cópia da Secretária ao Als Copilot passa a levar a nota.",
+      "O motor espera até 10 minutos pela transcrição do áudio: áudios de pouco mais de 1 minuto deixam de se perder.",
+      "Na cobrança, escolher o dia já salva, e o nome com tratamento vai inteiro.",
+      "O link de um arquivo copiado errado pelo assistente volta a abrir.",
+      "A consulta de contatos diz quantos existem e anda de página em página, e a busca acha também o telefone anotado no contato.",
+      "O titular exclui automação e cancela o próprio pedido, e o botão de excluir aparece em vermelho.",
+      "No WhatsApp e no Telegram, o andamento de um trabalho grande sai no começo e depois no máximo a cada 30 minutos.",
+      "O trabalho que continua sozinho roda na própria conversa da pessoa.",
+      "O envio por aviso espera o WhatsApp voltar, só a porta de avisos espera e o relógio segue pelo caminho dele, e o assistente para de sugerir quando a pessoa pede.",
+      "A prévia de uma automação exclusiva pode ser pedida de novo.",
+      "O trabalho em lotes espera quando um serviço de fora limita, em vez de dar os itens como não feitos.",
+      "Devolver o atendimento ao agente vale para o repasse e a cobrança da equipe.",
+      "O Als Copilot ganha uma máquina Linux só dele, e a conversa dos donos a usa, seguindo sem ela se estiver fora do ar.",
+      "O Als Copilot ajusta na hora o texto que é campo de uma automação, em vez de abrir um pedido.",
+      "A lista de ferramentas vai uma vez para a conversa, no contexto da aplicação, e não em toda mensagem.",
+      "O serviço de IA do sistema passa à versão 0.177.4.",
+      "O aviso de e-mail sabe a data de hoje ao propor prazo e lembrete."
     ],
-    "novidades": "A ligação de voz desliga sozinha no silêncio, e o repasse sem resposta para de insistir A ligação de voz desliga sozinha depois de 5 minutos sem ninguém falar, e a tela diz o motivo. Enquanto um pedido está sendo feito, ela espera. O tempo de ligação de voz passa a contar nos créditos da semana, e quem ficar sem créditos tem a ligação encerrada. A conta dos créditos da semana passa a descontar o que a ALS usa fora das instalações. Quem conecta a própria conta de IA não tem o gasto contado nos créditos da semana nem é pausado por eles. O repasse de um atendimento que ninguém assume para na terceira volta: a administração recebe um único aviso e decide com quem fica.",
+    "novidades": "Mensagens prontas no atendimento, recado de novidades e mais firmeza no dia a dia Mensagens prontas: cada pessoa deixa o texto que o WhatsApp abre sozinho ao assumir e ao retomar um atendimento, com o nome do cliente, o seu nome e o item. Novidades: um recado simpático, com imagem, aparece uma vez para cada pessoa ao abrir o sistema, e a tela Novidades guarda a lista do que chegou. O aplicativo do dono passa a funcionar como um segundo computador do assistente, por um retransmissor do motor (desligado de fábrica). O aviso de lead novo leva ao assistente, em nota interna, quem é o lead e qual é o item; a cópia da Secretária ao Als Copilot passa a levar a nota. O motor espera até 10 minutos pela transcrição do áudio: áudios de pouco mais de 1 minuto deixam de se perder. Na cobrança, escolher o dia já salva, e o nome com tratamento vai inteiro. O link de um arquivo copiado errado pelo assistente volta a abrir. A consulta de contatos diz quantos existem e anda de página em página, e a busca acha também o telefone anotado no contato. O titular exclui automação e cancela o próprio pedido, e o botão de excluir aparece em vermelho. No WhatsApp e no Telegram, o andamento de um trabalho grande sai no começo e depois no máximo a cada 30 minutos. O trabalho que continua sozinho roda na própria conversa da pessoa. O envio por aviso espera o WhatsApp voltar, só a porta de avisos espera e o relógio segue pelo caminho dele, e o assistente para de sugerir quando a pessoa pede. A prévia de uma automação exclusiva pode ser pedida de novo. O trabalho em lotes espera quando um serviço de fora limita, em vez de dar os itens como não feitos. Devolver o atendimento ao agente vale para o repasse e a cobrança da equipe. O Als Copilot ganha uma máquina Linux só dele, e a conversa dos donos a usa, seguindo sem ela se estiver fora do ar. O Als Copilot ajusta na hora o texto que é campo de uma automação, em vez de abrir um pedido. A lista de ferramentas vai uma vez para a conversa, no contexto da aplicação, e não em toda mensagem. O serviço de IA do sistema passa à versão 0.177.4. O aviso de e-mail sabe a data de hoje ao propor prazo e lembrete.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-13"
+    "publicada_em": "2026-12-15"
   },
   "anteriores": [
+    {
+      "versao": "2.1.10",
+      "titulo": "A ligação de voz desliga sozinha no silêncio, e o repasse sem resposta para de insistir",
+      "itens": [
+        "A ligação de voz desliga sozinha depois de 5 minutos sem ninguém falar, e a tela diz o motivo. Enquanto um pedido está sendo feito, ela espera.",
+        "O tempo de ligação de voz passa a contar nos créditos da semana, e quem ficar sem créditos tem a ligação encerrada.",
+        "A conta dos créditos da semana passa a descontar o que a ALS usa fora das instalações.",
+        "Quem conecta a própria conta de IA não tem o gasto contado nos créditos da semana nem é pausado por eles.",
+        "O repasse de um atendimento que ninguém assume para na terceira volta: a administração recebe um único aviso e decide com quem fica."
+      ],
+      "novidades": "A ligação de voz desliga sozinha no silêncio, e o repasse sem resposta para de insistir A ligação de voz desliga sozinha depois de 5 minutos sem ninguém falar, e a tela diz o motivo. Enquanto um pedido está sendo feito, ela espera. O tempo de ligação de voz passa a contar nos créditos da semana, e quem ficar sem créditos tem a ligação encerrada. A conta dos créditos da semana passa a descontar o que a ALS usa fora das instalações. Quem conecta a própria conta de IA não tem o gasto contado nos créditos da semana nem é pausado por eles. O repasse de um atendimento que ninguém assume para na terceira volta: a administração recebe um único aviso e decide com quem fica.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-13"
+    },
     {
       "versao": "2.1.9",
       "titulo": "O Als Copilot não fica mais calado quando a IA está lotada",
@@ -439,25 +468,6 @@
       "novidades": "O Als Copilot não perde o que você manda, entende melhor o catálogo e publica a arte que criou A busca do catálogo feita pelo agente passa a entender palavra por palavra: alugar, aluguel e locação valem o mesmo. A imagem que o Als Copilot cria na conversa pode ser publicada ou enviada em seguida, sem anexar de novo. O que chega pelo WhatsApp ou pelo Telegram enquanto o Als Copilot está pensando é atendido logo depois, sem se perder. A ação marcada leva o texto inteiro, com os parágrafos. Texto grande demais é recusado com aviso, em vez de sair cortado. O Als Copilot cadastra e atualiza itens do catálogo já com as fotos enviadas por link. Arquivos de até 30 MB recebidos pelo WhatsApp ou pelo Telegram chegam ao Als Copilot para leitura. A prévia de um modelo de arte usa um item do mesmo tipo que o modelo anuncia. Ao cadastrar um item, o Als Copilot orienta que quem atende se define na tela Passar atendimento. Ao mandar o link para conectar uma conta, o Als Copilot avisa que cada link conecta uma conta só. O aviso de automação que continua em conversa chega primeiro pelo Telegram do próprio agente, e a resposta fica no mesmo lugar. Uma automação pode avisar uma pessoa só da administração, quando o assunto é dela. A tela Usuários mostra só as pessoas da empresa, sem o filtro de papel e sem o nível de acesso. O Als Copilot enxerga todos os usuários, com ou sem equipe, e altera o cadastro deles quando pedido. A conversa mostra um alerta quando as ferramentas do sistema não ligam.",
       "obrigatoria": false,
       "publicada_em": "2026-11-30"
-    },
-    {
-      "versao": "1.10.7",
-      "titulo": "Contas conectadas da empresa, lead sem código atendido e filtro do catálogo nas automações",
-      "itens": [
-        "As contas conectadas passam a ser da empresa: a administração vê e configura todas, e a única escolha em cada conta é quais agentes a usam. A opção «Só eu» saiu, e a conta nova nasce liberada ao Als Copilot.",
-        "A conta que está sem acesso aparece na tela Conexões, e o Als Copilot consulta na conversa o que está conectado.",
-        "O lead que chega sem código é chamado pelo agente de atendimento, que lê a publicação de onde ele veio, e só depois é passado.",
-        "Quando o Als Copilot recomeça uma conversa longa, leva só as últimas 30 mensagens, e não a conversa inteira.",
-        "O modelo de arte pode ser renomeado pela tela, com lápis e lixeira no cartão.",
-        "O aviso antes de remover um modelo de arte passa a contar as automações que o usam junto com outros modelos.",
-        "O cartão de configuração das automações permite marcar várias opções, como os dias da semana.",
-        "O cartão de configuração das automações ganha o filtro do catálogo, o mesmo da tela Passar atendimento: campo, comparação e valor, com sugestões do próprio catálogo.",
-        "As automações de postagem podem sortear entre vários modelos de arte, usando só os que servem para o item.",
-        "As marcas do WhatsApp e do Telegram aparecem sempre coloridas, conectado ou não."
-      ],
-      "novidades": "Contas conectadas da empresa, lead sem código atendido e filtro do catálogo nas automações As contas conectadas passam a ser da empresa: a administração vê e configura todas, e a única escolha em cada conta é quais agentes a usam. A opção «Só eu» saiu, e a conta nova nasce liberada ao Als Copilot. A conta que está sem acesso aparece na tela Conexões, e o Als Copilot consulta na conversa o que está conectado. O lead que chega sem código é chamado pelo agente de atendimento, que lê a publicação de onde ele veio, e só depois é passado. Quando o Als Copilot recomeça uma conversa longa, leva só as últimas 30 mensagens, e não a conversa inteira. O modelo de arte pode ser renomeado pela tela, com lápis e lixeira no cartão. O aviso antes de remover um modelo de arte passa a contar as automações que o usam junto com outros modelos. O cartão de configuração das automações permite marcar várias opções, como os dias da semana. O cartão de configuração das automações ganha o filtro do catálogo, o mesmo da tela Passar atendimento: campo, comparação e valor, com sugestões do próprio catálogo. As automações de postagem podem sortear entre vários modelos de arte, usando só os que servem para o item. As marcas do WhatsApp e do Telegram aparecem sempre coloridas, conectado ou não.",
-      "obrigatoria": false,
-      "publicada_em": "2026-11-27"
     }
   ]
 }
