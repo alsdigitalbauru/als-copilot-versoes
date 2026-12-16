@@ -1,12 +1,11 @@
 {
   "atual": {
     "versao": "2.2.1",
-    "titulo": "Toda assinatura conectada funciona igual, e o consumo da conta rateada fica certo",
+    "titulo": "Toda assinatura conectada funciona igual, e o consumo fica certo",
     "itens": [
       "Toda assinatura conectada tem a mesma tela: chavinha de apps nativos e rodinha de consumo próprias.",
-      "A administração ganha duas caixinhas em qualquer assinatura: «Conta ALS rateada» e «Conta principal».",
       "Usar uma assinatura como principal troca as duas de lugar; a que estava ativa continua conectada na lista.",
-      "Na conta rateada, a tela Uso mostra só a parte da instalação, nunca o consumo da conta inteira.",
+      "A tela Uso mostra sempre o consumo certo da assinatura em uso.",
       "Cadastrar item do catálogo só conversando, por texto, áudio e fotos, conforme o perfil de cada pessoa.",
       "A aba Skills abre para a administração e a chavinha dos apps nativos aparece em toda conta conectada.",
       "A captação (quem oferece imóvel para vender ou alugar) vai sempre à equipe Captação, nas instalações que a têm.",
@@ -14,7 +13,7 @@
       "A atualização volta a subir sem travar na migração do banco.",
       "Saem do pacote três serviços vazios que sobraram, deixando a atualização mais leve."
     ],
-    "novidades": "Toda assinatura conectada funciona igual, e o consumo da conta rateada fica certo Toda assinatura conectada tem a mesma tela: chavinha de apps nativos e rodinha de consumo próprias. A administração ganha duas caixinhas em qualquer assinatura: «Conta ALS rateada» e «Conta principal». Usar uma assinatura como principal troca as duas de lugar; a que estava ativa continua conectada na lista. Na conta rateada, a tela Uso mostra só a parte da instalação, nunca o consumo da conta inteira. Cadastrar item do catálogo só conversando, por texto, áudio e fotos, conforme o perfil de cada pessoa. A aba Skills abre para a administração e a chavinha dos apps nativos aparece em toda conta conectada. A captação (quem oferece imóvel para vender ou alugar) vai sempre à equipe Captação, nas instalações que a têm. O usuário cadastrado na instalação aceita a senha padrão e troca a senha no primeiro acesso. A atualização volta a subir sem travar na migração do banco. Saem do pacote três serviços vazios que sobraram, deixando a atualização mais leve.",
+    "novidades": "Toda assinatura conectada funciona igual, e o consumo fica certo Toda assinatura conectada tem a mesma tela: chavinha de apps nativos e rodinha de consumo próprias. Usar uma assinatura como principal troca as duas de lugar; a que estava ativa continua conectada na lista. A tela Uso mostra sempre o consumo certo da assinatura em uso. Cadastrar item do catálogo só conversando, por texto, áudio e fotos, conforme o perfil de cada pessoa. A aba Skills abre para a administração e a chavinha dos apps nativos aparece em toda conta conectada. A captação (quem oferece imóvel para vender ou alugar) vai sempre à equipe Captação, nas instalações que a têm. O usuário cadastrado na instalação aceita a senha padrão e troca a senha no primeiro acesso. A atualização volta a subir sem travar na migração do banco. Saem do pacote três serviços vazios que sobraram, deixando a atualização mais leve.",
     "obrigatoria": false,
     "publicada_em": "2026-12-16"
   },
