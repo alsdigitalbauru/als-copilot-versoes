@@ -1,23 +1,35 @@
 {
   "atual": {
-    "versao": "2.2.1",
-    "titulo": "Toda assinatura conectada funciona igual, e o consumo fica certo",
+    "versao": "2.2.2",
+    "titulo": "Excluir assinatura sem conexão e caderno inteiro na conversa",
     "itens": [
-      "Toda assinatura conectada tem a mesma tela: chavinha de apps nativos e rodinha de consumo próprias.",
-      "Usar uma assinatura como principal troca as duas de lugar; a que estava ativa continua conectada na lista.",
-      "A tela Uso mostra sempre o consumo certo da assinatura em uso.",
-      "Cadastrar item do catálogo só conversando, por texto, áudio e fotos, conforme o perfil de cada pessoa.",
-      "A aba Skills abre para a administração e a chavinha dos apps nativos aparece em toda conta conectada.",
-      "A captação (quem oferece imóvel para vender ou alugar) vai sempre à equipe Captação, nas instalações que a têm.",
-      "O usuário cadastrado na instalação aceita a senha padrão e troca a senha no primeiro acesso.",
-      "A atualização volta a subir sem travar na migração do banco.",
-      "Saem do pacote três serviços vazios que sobraram, deixando a atualização mais leve."
+      "A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida.",
+      "O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio.",
+      "A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno."
     ],
-    "novidades": "Toda assinatura conectada funciona igual, e o consumo fica certo Toda assinatura conectada tem a mesma tela: chavinha de apps nativos e rodinha de consumo próprias. Usar uma assinatura como principal troca as duas de lugar; a que estava ativa continua conectada na lista. A tela Uso mostra sempre o consumo certo da assinatura em uso. Cadastrar item do catálogo só conversando, por texto, áudio e fotos, conforme o perfil de cada pessoa. A aba Skills abre para a administração e a chavinha dos apps nativos aparece em toda conta conectada. A captação (quem oferece imóvel para vender ou alugar) vai sempre à equipe Captação, nas instalações que a têm. O usuário cadastrado na instalação aceita a senha padrão e troca a senha no primeiro acesso. A atualização volta a subir sem travar na migração do banco. Saem do pacote três serviços vazios que sobraram, deixando a atualização mais leve.",
+    "novidades": "Excluir assinatura sem conexão e caderno inteiro na conversa A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida. O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio. A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno.",
     "obrigatoria": false,
     "publicada_em": "2026-12-16"
   },
   "anteriores": [
+    {
+      "versao": "2.2.1",
+      "titulo": "Toda assinatura conectada funciona igual, e o consumo fica certo",
+      "itens": [
+        "Toda assinatura conectada tem a mesma tela: chavinha de apps nativos e rodinha de consumo próprias.",
+        "Usar uma assinatura como principal troca as duas de lugar; a que estava ativa continua conectada na lista.",
+        "A tela Uso mostra sempre o consumo certo da assinatura em uso.",
+        "Cadastrar item do catálogo só conversando, por texto, áudio e fotos, conforme o perfil de cada pessoa.",
+        "A aba Skills abre para a administração e a chavinha dos apps nativos aparece em toda conta conectada.",
+        "A captação (quem oferece imóvel para vender ou alugar) vai sempre à equipe Captação, nas instalações que a têm.",
+        "O usuário cadastrado na instalação aceita a senha padrão e troca a senha no primeiro acesso.",
+        "A atualização volta a subir sem travar na migração do banco.",
+        "Saem do pacote três serviços vazios que sobraram, deixando a atualização mais leve."
+      ],
+      "novidades": "Toda assinatura conectada funciona igual, e o consumo fica certo Toda assinatura conectada tem a mesma tela: chavinha de apps nativos e rodinha de consumo próprias. Usar uma assinatura como principal troca as duas de lugar; a que estava ativa continua conectada na lista. A tela Uso mostra sempre o consumo certo da assinatura em uso. Cadastrar item do catálogo só conversando, por texto, áudio e fotos, conforme o perfil de cada pessoa. A aba Skills abre para a administração e a chavinha dos apps nativos aparece em toda conta conectada. A captação (quem oferece imóvel para vender ou alugar) vai sempre à equipe Captação, nas instalações que a têm. O usuário cadastrado na instalação aceita a senha padrão e troca a senha no primeiro acesso. A atualização volta a subir sem travar na migração do banco. Saem do pacote três serviços vazios que sobraram, deixando a atualização mais leve.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-16"
+    },
     {
       "versao": "2.2.0",
       "titulo": "Mensagens prontas no atendimento, recado de novidades e mais firmeza no dia a dia",
