@@ -1,17 +1,36 @@
 {
   "atual": {
-    "versao": "2.2.2",
-    "titulo": "Excluir assinatura sem conexão e caderno inteiro na conversa",
+    "versao": "2.2.3",
+    "titulo": "O áudio e a foto do cliente aparecem na conversa, e o CRM mostra primeiro quem é o lead",
     "itens": [
-      "A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida.",
-      "O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio.",
-      "A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno."
+      "Na conversa do atendimento, você toca o áudio que o cliente mandou pelo WhatsApp, com o que ele disse escrito logo acima.",
+      "A foto que o cliente manda fica na conversa do atendimento e não some mais depois de um dia.",
+      "Áudios e fotos do cliente ficam guardados no armazenamento da própria instalação, e a conversa guarda só o link.",
+      "No CRM, o cartão do funil e a lista mostram primeiro o nome da pessoa, e o que ela procura aparece menor, embaixo.",
+      "No CRM, ao clicar num dos números do topo, a tela rola direto até o funil e destaca a coluna daquele número.",
+      "O agente ganha a ferramenta de chamar de volta, com jeito de amigo, quem foi ao Lead Frio.",
+      "A lista de quem pode ser chamado de volta a partir do Lead Frio é montada só para leitura, sem enviar nada a ninguém.",
+      "Enviar pelo WhatsApp uma foto guardada na pasta de arquivos não falha mais quando a conexão do banco vem reaproveitada.",
+      "O agente que trabalha no navegador explica a espera quando a pessoa assume o controle, e usa o navegador da própria pessoa quando ela pede.",
+      "O aviso de novidades da tela passa a anunciar só o que é realmente novo."
     ],
-    "novidades": "Excluir assinatura sem conexão e caderno inteiro na conversa A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida. O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio. A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno.",
+    "novidades": "O áudio e a foto do cliente aparecem na conversa, e o CRM mostra primeiro quem é o lead Na conversa do atendimento, você toca o áudio que o cliente mandou pelo WhatsApp, com o que ele disse escrito logo acima. A foto que o cliente manda fica na conversa do atendimento e não some mais depois de um dia. Áudios e fotos do cliente ficam guardados no armazenamento da própria instalação, e a conversa guarda só o link. No CRM, o cartão do funil e a lista mostram primeiro o nome da pessoa, e o que ela procura aparece menor, embaixo. No CRM, ao clicar num dos números do topo, a tela rola direto até o funil e destaca a coluna daquele número. O agente ganha a ferramenta de chamar de volta, com jeito de amigo, quem foi ao Lead Frio. A lista de quem pode ser chamado de volta a partir do Lead Frio é montada só para leitura, sem enviar nada a ninguém. Enviar pelo WhatsApp uma foto guardada na pasta de arquivos não falha mais quando a conexão do banco vem reaproveitada. O agente que trabalha no navegador explica a espera quando a pessoa assume o controle, e usa o navegador da própria pessoa quando ela pede. O aviso de novidades da tela passa a anunciar só o que é realmente novo.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-16"
+    "publicada_em": "2026-12-18"
   },
   "anteriores": [
+    {
+      "versao": "2.2.2",
+      "titulo": "Excluir assinatura sem conexão e caderno inteiro na conversa",
+      "itens": [
+        "A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida.",
+        "O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio.",
+        "A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno."
+      ],
+      "novidades": "Excluir assinatura sem conexão e caderno inteiro na conversa A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida. O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio. A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-16"
+    },
     {
       "versao": "2.2.1",
       "titulo": "Toda assinatura conectada funciona igual, e o consumo fica certo",
@@ -453,28 +472,6 @@
       "novidades": "Todo pedido fica guardado no sistema, a voz ao vivo fica mais limpa e o aviso à equipe tem mais um caminho Todo pedido feito ao Als Copilot (automação, site, sistema ou o que ele ainda não faz) fica guardado e aparece em Pedidos, na tela Automações, com a marca Site ou Outro. A ligação por voz cumprimenta pelo nome, mostra o tempo da chamada e escreve na tela só o que for pedido. A administração e o titular passam a trocar o e-mail e as telas de cada usuário, pela tela de Usuários ou pedindo ao Als Copilot. Sem nenhum WhatsApp comum conectado, o aviso à equipe passa a sair pelo WhatsApp oficial, e a tela da Secretária mostra o que falta para ele enviar. O WhatsApp passa a conectar com a versão atual informada por ele, e volta quando a anterior deixa de ser aceita. O WhatsApp oficial que não está entregando as mensagens aparece na tela, com o que fazer. O agente pronto passa a ver a foto que o cliente manda, e dá para escrever como ele se apresenta.",
       "obrigatoria": false,
       "publicada_em": "2026-12-01"
-    },
-    {
-      "versao": "1.10.9",
-      "titulo": "Criar agente com IA entrega um agente completo, e o Als Copilot da conversa volta a saber como trabalhar na casa",
-      "itens": [
-        "Em Agentes, o Criar agente com IA faz perguntas, pesquisa e entrega o agente completo, com personalidade, skills e ferramentas. O cadastro em branco saiu.",
-        "Pedindo um agente na conversa, o Als Copilot pergunta o que falta e cria o agente completo, com skills.",
-        "Uma skill nova com o mesmo nome de outra é guardada separada, com o nome do agente, sem trocar a antiga.",
-        "Na tela de conversa, o Als Copilot sabe a empresa em que trabalha, o papel de quem fala e guarda um caderno de cada pessoa.",
-        "O catálogo é cadastrado e atualizado na hora, e a resposta mostra o que foi gravado e o que era antes.",
-        "Novo agente pronto de atendimento comercial, que vende o catálogo da empresa.",
-        "A tela Empresa ganhou o horário de funcionamento.",
-        "A conexão do WhatsApp saiu da tela de Conexões.",
-        "Pela tela de conversa, o agente de atendimento passa o atendimento de verdade, com um cliente de teste em cada conversa.",
-        "A mensagem direta à administração leva do que se trata, quem pediu e quando, e tenta primeiro os canais da pessoa.",
-        "Um assistente de fora se conecta pelo login da própria pessoa, e a tela Agentes de fora mostra quem está conectado.",
-        "Ao conectar uma assinatura, a janela é avisada assim que o login termina.",
-        "O motor de inteligência artificial foi atualizado."
-      ],
-      "novidades": "Criar agente com IA entrega um agente completo, e o Als Copilot da conversa volta a saber como trabalhar na casa Em Agentes, o Criar agente com IA faz perguntas, pesquisa e entrega o agente completo, com personalidade, skills e ferramentas. O cadastro em branco saiu. Pedindo um agente na conversa, o Als Copilot pergunta o que falta e cria o agente completo, com skills. Uma skill nova com o mesmo nome de outra é guardada separada, com o nome do agente, sem trocar a antiga. Na tela de conversa, o Als Copilot sabe a empresa em que trabalha, o papel de quem fala e guarda um caderno de cada pessoa. O catálogo é cadastrado e atualizado na hora, e a resposta mostra o que foi gravado e o que era antes. Novo agente pronto de atendimento comercial, que vende o catálogo da empresa. A tela Empresa ganhou o horário de funcionamento. A conexão do WhatsApp saiu da tela de Conexões. Pela tela de conversa, o agente de atendimento passa o atendimento de verdade, com um cliente de teste em cada conversa. A mensagem direta à administração leva do que se trata, quem pediu e quando, e tenta primeiro os canais da pessoa. Um assistente de fora se conecta pelo login da própria pessoa, e a tela Agentes de fora mostra quem está conectado. Ao conectar uma assinatura, a janela é avisada assim que o login termina. O motor de inteligência artificial foi atualizado.",
-      "obrigatoria": false,
-      "publicada_em": "2026-11-30"
     }
   ]
 }

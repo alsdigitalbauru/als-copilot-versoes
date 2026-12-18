@@ -1,17 +1,36 @@
 {
   "atual": {
-    "versao": "2.2.2",
-    "titulo": "Excluir assinatura sem conexão e caderno inteiro na conversa",
+    "versao": "2.2.3",
+    "titulo": "O áudio e a foto do cliente aparecem na conversa, e o CRM mostra primeiro quem é o lead",
     "itens": [
-      "A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida.",
-      "O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio.",
-      "A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno."
+      "Na conversa do atendimento, você toca o áudio que o cliente mandou pelo WhatsApp, com o que ele disse escrito logo acima.",
+      "A foto que o cliente manda fica na conversa do atendimento e não some mais depois de um dia.",
+      "Áudios e fotos do cliente ficam guardados no armazenamento da própria instalação, e a conversa guarda só o link.",
+      "No CRM, o cartão do funil e a lista mostram primeiro o nome da pessoa, e o que ela procura aparece menor, embaixo.",
+      "No CRM, ao clicar num dos números do topo, a tela rola direto até o funil e destaca a coluna daquele número.",
+      "O agente ganha a ferramenta de chamar de volta, com jeito de amigo, quem foi ao Lead Frio.",
+      "A lista de quem pode ser chamado de volta a partir do Lead Frio é montada só para leitura, sem enviar nada a ninguém.",
+      "Enviar pelo WhatsApp uma foto guardada na pasta de arquivos não falha mais quando a conexão do banco vem reaproveitada.",
+      "O agente que trabalha no navegador explica a espera quando a pessoa assume o controle, e usa o navegador da própria pessoa quando ela pede.",
+      "O aviso de novidades da tela passa a anunciar só o que é realmente novo."
     ],
-    "novidades": "Excluir assinatura sem conexão e caderno inteiro na conversa A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida. O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio. A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno.",
+    "novidades": "O áudio e a foto do cliente aparecem na conversa, e o CRM mostra primeiro quem é o lead Na conversa do atendimento, você toca o áudio que o cliente mandou pelo WhatsApp, com o que ele disse escrito logo acima. A foto que o cliente manda fica na conversa do atendimento e não some mais depois de um dia. Áudios e fotos do cliente ficam guardados no armazenamento da própria instalação, e a conversa guarda só o link. No CRM, o cartão do funil e a lista mostram primeiro o nome da pessoa, e o que ela procura aparece menor, embaixo. No CRM, ao clicar num dos números do topo, a tela rola direto até o funil e destaca a coluna daquele número. O agente ganha a ferramenta de chamar de volta, com jeito de amigo, quem foi ao Lead Frio. A lista de quem pode ser chamado de volta a partir do Lead Frio é montada só para leitura, sem enviar nada a ninguém. Enviar pelo WhatsApp uma foto guardada na pasta de arquivos não falha mais quando a conexão do banco vem reaproveitada. O agente que trabalha no navegador explica a espera quando a pessoa assume o controle, e usa o navegador da própria pessoa quando ela pede. O aviso de novidades da tela passa a anunciar só o que é realmente novo.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-16"
+    "publicada_em": "2026-12-18"
   },
   "anteriores": [
+    {
+      "versao": "2.2.2",
+      "titulo": "Excluir assinatura sem conexão e caderno inteiro na conversa",
+      "itens": [
+        "A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida.",
+        "O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio.",
+        "A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno."
+      ],
+      "novidades": "Excluir assinatura sem conexão e caderno inteiro na conversa A assinatura que ficou sem conexão ganha o botão Excluir; a principal sem conexão continua protegida. O caderno de cada pessoa entra na conversa até 64 KB, sem ser cortado em silêncio. A personalidade do Als Copilot passa a explicar que o jeito de trabalhar vale no caderno.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-16"
+    },
     {
       "versao": "2.2.1",
       "titulo": "Toda assinatura conectada funciona igual, e o consumo fica certo",
