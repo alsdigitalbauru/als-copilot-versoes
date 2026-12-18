@@ -1,24 +1,41 @@
 {
   "atual": {
-    "versao": "2.2.3",
-    "titulo": "O áudio e a foto do cliente aparecem na conversa, e o CRM mostra primeiro quem é o lead",
+    "versao": "2.2.4",
+    "titulo": "Baixe o app do computador pelo próprio Als Copilot",
     "itens": [
-      "Na conversa do atendimento, você toca o áudio que o cliente mandou pelo WhatsApp, com o que ele disse escrito logo acima.",
-      "A foto que o cliente manda fica na conversa do atendimento e não some mais depois de um dia.",
-      "Áudios e fotos do cliente ficam guardados no armazenamento da própria instalação, e a conversa guarda só o link.",
-      "No CRM, o cartão do funil e a lista mostram primeiro o nome da pessoa, e o que ela procura aparece menor, embaixo.",
-      "No CRM, ao clicar num dos números do topo, a tela rola direto até o funil e destaca a coluna daquele número.",
-      "O agente ganha a ferramenta de chamar de volta, com jeito de amigo, quem foi ao Lead Frio.",
-      "A lista de quem pode ser chamado de volta a partir do Lead Frio é montada só para leitura, sem enviar nada a ninguém.",
-      "Enviar pelo WhatsApp uma foto guardada na pasta de arquivos não falha mais quando a conexão do banco vem reaproveitada.",
-      "O agente que trabalha no navegador explica a espera quando a pessoa assume o controle, e usa o navegador da própria pessoa quando ela pede.",
-      "O aviso de novidades da tela passa a anunciar só o que é realmente novo."
+      "A página do aplicativo ganha botões para baixar o app do computador, para Mac com chip Apple e para Windows; o item Instalar o app do menu leva a ela no computador.",
+      "Com o app no computador, o assistente usa o navegador e lê as pastas daquele computador, sempre com o login da própria pessoa.",
+      "O assistente baixa arquivos de uma página pelo navegador do computador e avisa quando ele não tem como baixar.",
+      "O navegador aberto pelo assistente no computador fecha sozinho depois de 3 minutos sem ninguém mexer, para não gastar à toa.",
+      "A retomada dos leads frios ganha a chave, o relógio, o envio e a pausa automática, desligada de fábrica; no modo Só escrever as mensagens ficam guardadas sem enviar.",
+      "A chave da retomada dos leads frios só aceita pedidos feitos pela própria tela do Als Copilot.",
+      "O corretor abre a conversa do lead que o assistente passou a ele antes de assumir, e a tela não fica mais em branco.",
+      "Entram também rascunhos das próximas frentes de trabalho (assinatura e criação de agente sob pedido)."
     ],
-    "novidades": "O áudio e a foto do cliente aparecem na conversa, e o CRM mostra primeiro quem é o lead Na conversa do atendimento, você toca o áudio que o cliente mandou pelo WhatsApp, com o que ele disse escrito logo acima. A foto que o cliente manda fica na conversa do atendimento e não some mais depois de um dia. Áudios e fotos do cliente ficam guardados no armazenamento da própria instalação, e a conversa guarda só o link. No CRM, o cartão do funil e a lista mostram primeiro o nome da pessoa, e o que ela procura aparece menor, embaixo. No CRM, ao clicar num dos números do topo, a tela rola direto até o funil e destaca a coluna daquele número. O agente ganha a ferramenta de chamar de volta, com jeito de amigo, quem foi ao Lead Frio. A lista de quem pode ser chamado de volta a partir do Lead Frio é montada só para leitura, sem enviar nada a ninguém. Enviar pelo WhatsApp uma foto guardada na pasta de arquivos não falha mais quando a conexão do banco vem reaproveitada. O agente que trabalha no navegador explica a espera quando a pessoa assume o controle, e usa o navegador da própria pessoa quando ela pede. O aviso de novidades da tela passa a anunciar só o que é realmente novo.",
+    "novidades": "Baixe o app do computador pelo próprio Als Copilot A página do aplicativo ganha botões para baixar o app do computador, para Mac com chip Apple e para Windows; o item Instalar o app do menu leva a ela no computador. Com o app no computador, o assistente usa o navegador e lê as pastas daquele computador, sempre com o login da própria pessoa. O assistente baixa arquivos de uma página pelo navegador do computador e avisa quando ele não tem como baixar. O navegador aberto pelo assistente no computador fecha sozinho depois de 3 minutos sem ninguém mexer, para não gastar à toa. A retomada dos leads frios ganha a chave, o relógio, o envio e a pausa automática, desligada de fábrica; no modo Só escrever as mensagens ficam guardadas sem enviar. A chave da retomada dos leads frios só aceita pedidos feitos pela própria tela do Als Copilot. O corretor abre a conversa do lead que o assistente passou a ele antes de assumir, e a tela não fica mais em branco. Entram também rascunhos das próximas frentes de trabalho (assinatura e criação de agente sob pedido).",
     "obrigatoria": false,
     "publicada_em": "2026-12-18"
   },
   "anteriores": [
+    {
+      "versao": "2.2.3",
+      "titulo": "O áudio e a foto do cliente aparecem na conversa, e o CRM mostra primeiro quem é o lead",
+      "itens": [
+        "Na conversa do atendimento, você toca o áudio que o cliente mandou pelo WhatsApp, com o que ele disse escrito logo acima.",
+        "A foto que o cliente manda fica na conversa do atendimento e não some mais depois de um dia.",
+        "Áudios e fotos do cliente ficam guardados no armazenamento da própria instalação, e a conversa guarda só o link.",
+        "No CRM, o cartão do funil e a lista mostram primeiro o nome da pessoa, e o que ela procura aparece menor, embaixo.",
+        "No CRM, ao clicar num dos números do topo, a tela rola direto até o funil e destaca a coluna daquele número.",
+        "O agente ganha a ferramenta de chamar de volta, com jeito de amigo, quem foi ao Lead Frio.",
+        "A lista de quem pode ser chamado de volta a partir do Lead Frio é montada só para leitura, sem enviar nada a ninguém.",
+        "Enviar pelo WhatsApp uma foto guardada na pasta de arquivos não falha mais quando a conexão do banco vem reaproveitada.",
+        "O agente que trabalha no navegador explica a espera quando a pessoa assume o controle, e usa o navegador da própria pessoa quando ela pede.",
+        "O aviso de novidades da tela passa a anunciar só o que é realmente novo."
+      ],
+      "novidades": "O áudio e a foto do cliente aparecem na conversa, e o CRM mostra primeiro quem é o lead Na conversa do atendimento, você toca o áudio que o cliente mandou pelo WhatsApp, com o que ele disse escrito logo acima. A foto que o cliente manda fica na conversa do atendimento e não some mais depois de um dia. Áudios e fotos do cliente ficam guardados no armazenamento da própria instalação, e a conversa guarda só o link. No CRM, o cartão do funil e a lista mostram primeiro o nome da pessoa, e o que ela procura aparece menor, embaixo. No CRM, ao clicar num dos números do topo, a tela rola direto até o funil e destaca a coluna daquele número. O agente ganha a ferramenta de chamar de volta, com jeito de amigo, quem foi ao Lead Frio. A lista de quem pode ser chamado de volta a partir do Lead Frio é montada só para leitura, sem enviar nada a ninguém. Enviar pelo WhatsApp uma foto guardada na pasta de arquivos não falha mais quando a conexão do banco vem reaproveitada. O agente que trabalha no navegador explica a espera quando a pessoa assume o controle, e usa o navegador da própria pessoa quando ela pede. O aviso de novidades da tela passa a anunciar só o que é realmente novo.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-18"
+    },
     {
       "versao": "2.2.2",
       "titulo": "Excluir assinatura sem conexão e caderno inteiro na conversa",
@@ -454,22 +471,6 @@
         "O Als Copilot não conversa com o lead: quem está com ele é avisado e quem envia a mensagem é o agente de atendimento."
       ],
       "novidades": "O Als Copilot é a mesma conversa em todo canal, e o cliente conversa pelo link O Telegram e o WhatsApp do Als Copilot passam a ser a mesma conversa da tela: o que se fala em um aparece nos outros. O cliente e quem atende conversam dentro do Als Copilot, por um link que a empresa manda. Depois do link enviado, o WhatsApp do cliente só recebe o link e os avisos, e o agente fica calado ali. Quem entra pelo link pessoal não é mais parado pela troca de senha. O app instalado a partir do link entra igual ao navegador. O dono cola a chave de uma automação por um link seguro, direto do celular. O Als Copilot não conversa com o lead: quem está com ele é avisado e quem envia a mensagem é o agente de atendimento.",
-      "obrigatoria": false,
-      "publicada_em": "2026-12-01"
-    },
-    {
-      "versao": "1.10.10",
-      "titulo": "Todo pedido fica guardado no sistema, a voz ao vivo fica mais limpa e o aviso à equipe tem mais um caminho",
-      "itens": [
-        "Todo pedido feito ao Als Copilot (automação, site, sistema ou o que ele ainda não faz) fica guardado e aparece em Pedidos, na tela Automações, com a marca Site ou Outro.",
-        "A ligação por voz cumprimenta pelo nome, mostra o tempo da chamada e escreve na tela só o que for pedido.",
-        "A administração e o titular passam a trocar o e-mail e as telas de cada usuário, pela tela de Usuários ou pedindo ao Als Copilot.",
-        "Sem nenhum WhatsApp comum conectado, o aviso à equipe passa a sair pelo WhatsApp oficial, e a tela da Secretária mostra o que falta para ele enviar.",
-        "O WhatsApp passa a conectar com a versão atual informada por ele, e volta quando a anterior deixa de ser aceita.",
-        "O WhatsApp oficial que não está entregando as mensagens aparece na tela, com o que fazer.",
-        "O agente pronto passa a ver a foto que o cliente manda, e dá para escrever como ele se apresenta."
-      ],
-      "novidades": "Todo pedido fica guardado no sistema, a voz ao vivo fica mais limpa e o aviso à equipe tem mais um caminho Todo pedido feito ao Als Copilot (automação, site, sistema ou o que ele ainda não faz) fica guardado e aparece em Pedidos, na tela Automações, com a marca Site ou Outro. A ligação por voz cumprimenta pelo nome, mostra o tempo da chamada e escreve na tela só o que for pedido. A administração e o titular passam a trocar o e-mail e as telas de cada usuário, pela tela de Usuários ou pedindo ao Als Copilot. Sem nenhum WhatsApp comum conectado, o aviso à equipe passa a sair pelo WhatsApp oficial, e a tela da Secretária mostra o que falta para ele enviar. O WhatsApp passa a conectar com a versão atual informada por ele, e volta quando a anterior deixa de ser aceita. O WhatsApp oficial que não está entregando as mensagens aparece na tela, com o que fazer. O agente pronto passa a ver a foto que o cliente manda, e dá para escrever como ele se apresenta.",
       "obrigatoria": false,
       "publicada_em": "2026-12-01"
     }
