@@ -1,22 +1,36 @@
 {
   "atual": {
-    "versao": "2.2.4",
-    "titulo": "Baixe o app do computador pelo próprio Als Copilot",
+    "versao": "2.2.5",
+    "titulo": "Veja qual conta está conectada e escolha quanto esperar quem para de responder",
     "itens": [
-      "A página do aplicativo ganha botões para baixar o app do computador, para Mac com chip Apple e para Windows; o item Instalar o app do menu leva a ela no computador.",
-      "Com o app no computador, o assistente usa o navegador e lê as pastas daquele computador, sempre com o login da própria pessoa.",
-      "O assistente baixa arquivos de uma página pelo navegador do computador e avisa quando ele não tem como baixar.",
-      "O navegador aberto pelo assistente no computador fecha sozinho depois de 3 minutos sem ninguém mexer, para não gastar à toa.",
-      "A retomada dos leads frios ganha a chave, o relógio, o envio e a pausa automática, desligada de fábrica; no modo Só escrever as mensagens ficam guardadas sem enviar.",
-      "A chave da retomada dos leads frios só aceita pedidos feitos pela própria tela do Als Copilot.",
-      "O corretor abre a conversa do lead que o assistente passou a ele antes de assumir, e a tela não fica mais em branco.",
-      "Entram também rascunhos das próximas frentes de trabalho (assinatura e criação de agente sob pedido)."
+      "Em Conexões, cada conta mostra o e-mail ou o perfil que entrou, quando o serviço informa.",
+      "Trazer as contas de antes fica registrado no histórico da pessoa a quem a conta pertence, e uma conta removida não volta para a lista.",
+      "Na tela Passar atendimento, a empresa escolhe quanto tempo esperar quem para de responder, com um prazo próprio para contato novo que já tem item identificado.",
+      "Quando a equipe conversa pelo número do atendimento, a mensagem do cliente enviada logo depois da resposta vira aviso se ficar sem retorno por 10 minutos, mesmo após um reinício.",
+      "Se o serviço de IA encerrar o acesso antes da hora, o sistema renova sozinho e continua respondendo."
     ],
-    "novidades": "Baixe o app do computador pelo próprio Als Copilot A página do aplicativo ganha botões para baixar o app do computador, para Mac com chip Apple e para Windows; o item Instalar o app do menu leva a ela no computador. Com o app no computador, o assistente usa o navegador e lê as pastas daquele computador, sempre com o login da própria pessoa. O assistente baixa arquivos de uma página pelo navegador do computador e avisa quando ele não tem como baixar. O navegador aberto pelo assistente no computador fecha sozinho depois de 3 minutos sem ninguém mexer, para não gastar à toa. A retomada dos leads frios ganha a chave, o relógio, o envio e a pausa automática, desligada de fábrica; no modo Só escrever as mensagens ficam guardadas sem enviar. A chave da retomada dos leads frios só aceita pedidos feitos pela própria tela do Als Copilot. O corretor abre a conversa do lead que o assistente passou a ele antes de assumir, e a tela não fica mais em branco. Entram também rascunhos das próximas frentes de trabalho (assinatura e criação de agente sob pedido).",
+    "novidades": "Veja qual conta está conectada e escolha quanto esperar quem para de responder Em Conexões, cada conta mostra o e-mail ou o perfil que entrou, quando o serviço informa. Trazer as contas de antes fica registrado no histórico da pessoa a quem a conta pertence, e uma conta removida não volta para a lista. Na tela Passar atendimento, a empresa escolhe quanto tempo esperar quem para de responder, com um prazo próprio para contato novo que já tem item identificado. Quando a equipe conversa pelo número do atendimento, a mensagem do cliente enviada logo depois da resposta vira aviso se ficar sem retorno por 10 minutos, mesmo após um reinício. Se o serviço de IA encerrar o acesso antes da hora, o sistema renova sozinho e continua respondendo.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-18"
+    "publicada_em": "2026-12-21"
   },
   "anteriores": [
+    {
+      "versao": "2.2.4",
+      "titulo": "Baixe o app do computador pelo próprio Als Copilot",
+      "itens": [
+        "A página do aplicativo ganha botões para baixar o app do computador, para Mac com chip Apple e para Windows; o item Instalar o app do menu leva a ela no computador.",
+        "Com o app no computador, o assistente usa o navegador e lê as pastas daquele computador, sempre com o login da própria pessoa.",
+        "O assistente baixa arquivos de uma página pelo navegador do computador e avisa quando ele não tem como baixar.",
+        "O navegador aberto pelo assistente no computador fecha sozinho depois de 3 minutos sem ninguém mexer, para não gastar à toa.",
+        "A retomada dos leads frios ganha a chave, o relógio, o envio e a pausa automática, desligada de fábrica; no modo Só escrever as mensagens ficam guardadas sem enviar.",
+        "A chave da retomada dos leads frios só aceita pedidos feitos pela própria tela do Als Copilot.",
+        "O corretor abre a conversa do lead que o assistente passou a ele antes de assumir, e a tela não fica mais em branco.",
+        "Entram também rascunhos das próximas frentes de trabalho (assinatura e criação de agente sob pedido)."
+      ],
+      "novidades": "Baixe o app do computador pelo próprio Als Copilot A página do aplicativo ganha botões para baixar o app do computador, para Mac com chip Apple e para Windows; o item Instalar o app do menu leva a ela no computador. Com o app no computador, o assistente usa o navegador e lê as pastas daquele computador, sempre com o login da própria pessoa. O assistente baixa arquivos de uma página pelo navegador do computador e avisa quando ele não tem como baixar. O navegador aberto pelo assistente no computador fecha sozinho depois de 3 minutos sem ninguém mexer, para não gastar à toa. A retomada dos leads frios ganha a chave, o relógio, o envio e a pausa automática, desligada de fábrica; no modo Só escrever as mensagens ficam guardadas sem enviar. A chave da retomada dos leads frios só aceita pedidos feitos pela própria tela do Als Copilot. O corretor abre a conversa do lead que o assistente passou a ele antes de assumir, e a tela não fica mais em branco. Entram também rascunhos das próximas frentes de trabalho (assinatura e criação de agente sob pedido).",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-18"
+    },
     {
       "versao": "2.2.3",
       "titulo": "O áudio e a foto do cliente aparecem na conversa, e o CRM mostra primeiro quem é o lead",
@@ -457,22 +471,6 @@
       "novidades": "O Als Copilot resolve mais por conta própria O Als Copilot deixou de mandar para a equipe da ALS o que ele mesmo pode resolver: ele conecta o serviço, usa as ferramentas e responde. Só uma falha do próprio sistema chega à ALS, além dos pedidos de automação e de site. Em toda mensagem, o Als Copilot passa a conhecer a lista das ferramentas do sistema, em vez de depender de procurá-las. As respostas do Als Copilot terminam com sugestões do que fazer a seguir, e ele avisa o que está fazendo enquanto trabalha. Vídeos agora podem ser enviados pela tela de conversa, e o tamanho máximo de um arquivo subiu de 8 para 20 MB. Pergunta de viabilidade, consultoria e opinião é respondida na hora, sem virar pedido para a ALS.",
       "obrigatoria": false,
       "publicada_em": "2026-12-02"
-    },
-    {
-      "versao": "2.0.0",
-      "titulo": "O Als Copilot é a mesma conversa em todo canal, e o cliente conversa pelo link",
-      "itens": [
-        "O Telegram e o WhatsApp do Als Copilot passam a ser a mesma conversa da tela: o que se fala em um aparece nos outros.",
-        "O cliente e quem atende conversam dentro do Als Copilot, por um link que a empresa manda.",
-        "Depois do link enviado, o WhatsApp do cliente só recebe o link e os avisos, e o agente fica calado ali.",
-        "Quem entra pelo link pessoal não é mais parado pela troca de senha.",
-        "O app instalado a partir do link entra igual ao navegador.",
-        "O dono cola a chave de uma automação por um link seguro, direto do celular.",
-        "O Als Copilot não conversa com o lead: quem está com ele é avisado e quem envia a mensagem é o agente de atendimento."
-      ],
-      "novidades": "O Als Copilot é a mesma conversa em todo canal, e o cliente conversa pelo link O Telegram e o WhatsApp do Als Copilot passam a ser a mesma conversa da tela: o que se fala em um aparece nos outros. O cliente e quem atende conversam dentro do Als Copilot, por um link que a empresa manda. Depois do link enviado, o WhatsApp do cliente só recebe o link e os avisos, e o agente fica calado ali. Quem entra pelo link pessoal não é mais parado pela troca de senha. O app instalado a partir do link entra igual ao navegador. O dono cola a chave de uma automação por um link seguro, direto do celular. O Als Copilot não conversa com o lead: quem está com ele é avisado e quem envia a mensagem é o agente de atendimento.",
-      "obrigatoria": false,
-      "publicada_em": "2026-12-01"
     }
   ]
 }
