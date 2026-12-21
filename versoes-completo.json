@@ -1,19 +1,32 @@
 {
   "atual": {
-    "versao": "2.2.5",
-    "titulo": "Veja qual conta está conectada e escolha quanto esperar quem para de responder",
+    "versao": "2.2.6",
+    "titulo": "Os dois limites da assinatura na tela e o agente no seu computador",
     "itens": [
-      "Em Conexões, cada conta mostra o e-mail ou o perfil que entrou, quando o serviço informa.",
-      "Trazer as contas de antes fica registrado no histórico da pessoa a quem a conta pertence, e uma conta removida não volta para a lista.",
-      "Na tela Passar atendimento, a empresa escolhe quanto tempo esperar quem para de responder, com um prazo próprio para contato novo que já tem item identificado.",
-      "Quando a equipe conversa pelo número do atendimento, a mensagem do cliente enviada logo depois da resposta vira aviso se ficar sem retorno por 10 minutos, mesmo após um reinício.",
-      "Se o serviço de IA encerrar o acesso antes da hora, o sistema renova sozinho e continua respondendo."
+      "Quem tem uma assinatura com dois limites, o de 5 horas e o da semana, passa a ver os dois em Assinatura e modelos e na tela Uso, cada um com a hora em que renova.",
+      "O aviso de limite atingido passa a dizer qual dos dois acabou.",
+      "O Als Copilot passa a ter um computador próprio, onde roda comandos e trabalha com arquivos grandes.",
+      "Com o aplicativo aberto no computador, o agente passa a ler os arquivos dele quando a pessoa pede e, no Mac, a abrir páginas no navegador."
     ],
-    "novidades": "Veja qual conta está conectada e escolha quanto esperar quem para de responder Em Conexões, cada conta mostra o e-mail ou o perfil que entrou, quando o serviço informa. Trazer as contas de antes fica registrado no histórico da pessoa a quem a conta pertence, e uma conta removida não volta para a lista. Na tela Passar atendimento, a empresa escolhe quanto tempo esperar quem para de responder, com um prazo próprio para contato novo que já tem item identificado. Quando a equipe conversa pelo número do atendimento, a mensagem do cliente enviada logo depois da resposta vira aviso se ficar sem retorno por 10 minutos, mesmo após um reinício. Se o serviço de IA encerrar o acesso antes da hora, o sistema renova sozinho e continua respondendo.",
+    "novidades": "Os dois limites da assinatura na tela e o agente no seu computador Quem tem uma assinatura com dois limites, o de 5 horas e o da semana, passa a ver os dois em Assinatura e modelos e na tela Uso, cada um com a hora em que renova. O aviso de limite atingido passa a dizer qual dos dois acabou. O Als Copilot passa a ter um computador próprio, onde roda comandos e trabalha com arquivos grandes. Com o aplicativo aberto no computador, o agente passa a ler os arquivos dele quando a pessoa pede e, no Mac, a abrir páginas no navegador.",
     "obrigatoria": false,
     "publicada_em": "2026-12-21"
   },
   "anteriores": [
+    {
+      "versao": "2.2.5",
+      "titulo": "Veja qual conta está conectada e escolha quanto esperar quem para de responder",
+      "itens": [
+        "Em Conexões, cada conta mostra o e-mail ou o perfil que entrou, quando o serviço informa.",
+        "Trazer as contas de antes fica registrado no histórico da pessoa a quem a conta pertence, e uma conta removida não volta para a lista.",
+        "Na tela Passar atendimento, a empresa escolhe quanto tempo esperar quem para de responder, com um prazo próprio para contato novo que já tem item identificado.",
+        "Quando a equipe conversa pelo número do atendimento, a mensagem do cliente enviada logo depois da resposta vira aviso se ficar sem retorno por 10 minutos, mesmo após um reinício.",
+        "Se o serviço de IA encerrar o acesso antes da hora, o sistema renova sozinho e continua respondendo."
+      ],
+      "novidades": "Veja qual conta está conectada e escolha quanto esperar quem para de responder Em Conexões, cada conta mostra o e-mail ou o perfil que entrou, quando o serviço informa. Trazer as contas de antes fica registrado no histórico da pessoa a quem a conta pertence, e uma conta removida não volta para a lista. Na tela Passar atendimento, a empresa escolhe quanto tempo esperar quem para de responder, com um prazo próprio para contato novo que já tem item identificado. Quando a equipe conversa pelo número do atendimento, a mensagem do cliente enviada logo depois da resposta vira aviso se ficar sem retorno por 10 minutos, mesmo após um reinício. Se o serviço de IA encerrar o acesso antes da hora, o sistema renova sozinho e continua respondendo.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-21"
+    },
     {
       "versao": "2.2.4",
       "titulo": "Baixe o app do computador pelo próprio Als Copilot",
