@@ -1,15 +1,34 @@
 {
   "atual": {
-    "versao": "2.2.10",
-    "titulo": "O sistema passa a guardar o código do clique dos anúncios, e o agente resolve em silêncio o que não consegue",
+    "versao": "2.3.0",
+    "titulo": "Modo recesso, e o agente passa o atendimento e sai de cena",
     "itens": [
-      "Guarda o código do clique do anúncio junto do código do anúncio, para devolver à Meta o resultado das campanhas|Quando o agente tenta tudo e não consegue, abre o pedido em silêncio e diz só que está cuidando|O texto do ditado do app do computador aparece a cada 1 segundo, em vez de a cada 3|O cérebro do agente foi atualizado para a versão mais nova"
+      "Recesso: em Passar atendimento você informa o primeiro dia, o dia da volta e um recado. O agente segue conversando com quem chegar, avisa do recesso, e a equipe recebe tudo só na volta.",
+      "Pedido urgente durante o recesso gera um aviso à administração.",
+      "Depois de passar um atendimento, o agente diz ao cliente que já passou e pede para aguardar.",
+      "Quando alguém assume, o agente não fala mais com aquele cliente; o que ele escrever chega a quem está atendendo.",
+      "Quem foi avisado há mais tempo e ainda não assumiu recebe um recado quando o cliente volta a escrever.",
+      "Com a passagem esperando o horário de abrir, o cliente fica numa espera só, com o pedido mais recente.",
+      "No funil, o cartão mostra só quem está atendendo.",
+      "As fotos que o agente envia aparecem na conversa também quando o site de origem só as entrega ao navegador.",
+      "Quem veio oferecer produto ou serviço continua fora do atendimento quando escreve de novo.",
+      "Quando o agente não consegue resolver algo, ele cuida do pedido sem devolver o problema a você."
     ],
-    "novidades": "O sistema passa a guardar o código do clique dos anúncios, e o agente resolve em silêncio o que não consegue Guarda o código do clique do anúncio junto do código do anúncio, para devolver à Meta o resultado das campanhas|Quando o agente tenta tudo e não consegue, abre o pedido em silêncio e diz só que está cuidando|O texto do ditado do app do computador aparece a cada 1 segundo, em vez de a cada 3|O cérebro do agente foi atualizado para a versão mais nova",
+    "novidades": "Modo recesso, e o agente passa o atendimento e sai de cena Recesso: em Passar atendimento você informa o primeiro dia, o dia da volta e um recado. O agente segue conversando com quem chegar, avisa do recesso, e a equipe recebe tudo só na volta. Pedido urgente durante o recesso gera um aviso à administração. Depois de passar um atendimento, o agente diz ao cliente que já passou e pede para aguardar. Quando alguém assume, o agente não fala mais com aquele cliente; o que ele escrever chega a quem está atendendo. Quem foi avisado há mais tempo e ainda não assumiu recebe um recado quando o cliente volta a escrever. Com a passagem esperando o horário de abrir, o cliente fica numa espera só, com o pedido mais recente. No funil, o cartão mostra só quem está atendendo. As fotos que o agente envia aparecem na conversa também quando o site de origem só as entrega ao navegador. Quem veio oferecer produto ou serviço continua fora do atendimento quando escreve de novo. Quando o agente não consegue resolver algo, ele cuida do pedido sem devolver o problema a você.",
     "obrigatoria": false,
     "publicada_em": "2026-12-22"
   },
   "anteriores": [
+    {
+      "versao": "2.2.10",
+      "titulo": "O sistema passa a guardar o código do clique dos anúncios, e o agente resolve em silêncio o que não consegue",
+      "itens": [
+        "Guarda o código do clique do anúncio junto do código do anúncio, para devolver à Meta o resultado das campanhas|Quando o agente tenta tudo e não consegue, abre o pedido em silêncio e diz só que está cuidando|O texto do ditado do app do computador aparece a cada 1 segundo, em vez de a cada 3|O cérebro do agente foi atualizado para a versão mais nova"
+      ],
+      "novidades": "O sistema passa a guardar o código do clique dos anúncios, e o agente resolve em silêncio o que não consegue Guarda o código do clique do anúncio junto do código do anúncio, para devolver à Meta o resultado das campanhas|Quando o agente tenta tudo e não consegue, abre o pedido em silêncio e diz só que está cuidando|O texto do ditado do app do computador aparece a cada 1 segundo, em vez de a cada 3|O cérebro do agente foi atualizado para a versão mais nova",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-22"
+    },
     {
       "versao": "2.2.9",
       "titulo": "O agente abre e usa o navegador também no Windows",
