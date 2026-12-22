@@ -1,18 +1,34 @@
 {
   "atual": {
-    "versao": "2.2.6",
-    "titulo": "Os dois limites da assinatura na tela e o agente no seu computador",
+    "versao": "2.2.7",
+    "titulo": "A empresa escolhe quanto o agente espera antes de responder, e Atendimentos mostra quantas conversas cada corretor tem",
     "itens": [
-      "Quem tem uma assinatura com dois limites, o de 5 horas e o da semana, passa a ver os dois em Assinatura e modelos e na tela Uso, cada um com a hora em que renova.",
-      "O aviso de limite atingido passa a dizer qual dos dois acabou.",
-      "O Als Copilot passa a ter um computador próprio, onde roda comandos e trabalha com arquivos grandes.",
-      "Com o aplicativo aberto no computador, o agente passa a ler os arquivos dele quando a pessoa pede e, no Mac, a abrir páginas no navegador."
+      "A empresa escolhe, nas regras do agente, quantos segundos ele espera antes de responder, para juntar as mensagens que o cliente manda em sequência.",
+      "A empresa escolhe o texto que sai quando o cliente pede o WhatsApp pessoal do corretor, nas conversas que o corretor já assumiu.",
+      "A lista de Atendimentos ganha o seletor de corretor (todos, sem corretor ou cada pessoa) e, no fim, o resumo de quantas conversas cada um tem.",
+      "A ponte do WhatsApp pede ao aplicativo as mensagens guardadas acima de 100 e registra o atraso de cada mensagem entregue depois.",
+      "O microfone do aplicativo do computador grava, para sozinho quando a pessoa se cala e mostra o texto aos poucos.",
+      "O agente passa a abrir sites sempre pelo navegador dele.",
+      "O acompanhamento das campanhas diz quando o Google libera a campanha e ela não aparece, e lê estado, pagamento e limite da conta."
     ],
-    "novidades": "Os dois limites da assinatura na tela e o agente no seu computador Quem tem uma assinatura com dois limites, o de 5 horas e o da semana, passa a ver os dois em Assinatura e modelos e na tela Uso, cada um com a hora em que renova. O aviso de limite atingido passa a dizer qual dos dois acabou. O Als Copilot passa a ter um computador próprio, onde roda comandos e trabalha com arquivos grandes. Com o aplicativo aberto no computador, o agente passa a ler os arquivos dele quando a pessoa pede e, no Mac, a abrir páginas no navegador.",
+    "novidades": "A empresa escolhe quanto o agente espera antes de responder, e Atendimentos mostra quantas conversas cada corretor tem A empresa escolhe, nas regras do agente, quantos segundos ele espera antes de responder, para juntar as mensagens que o cliente manda em sequência. A empresa escolhe o texto que sai quando o cliente pede o WhatsApp pessoal do corretor, nas conversas que o corretor já assumiu. A lista de Atendimentos ganha o seletor de corretor (todos, sem corretor ou cada pessoa) e, no fim, o resumo de quantas conversas cada um tem. A ponte do WhatsApp pede ao aplicativo as mensagens guardadas acima de 100 e registra o atraso de cada mensagem entregue depois. O microfone do aplicativo do computador grava, para sozinho quando a pessoa se cala e mostra o texto aos poucos. O agente passa a abrir sites sempre pelo navegador dele. O acompanhamento das campanhas diz quando o Google libera a campanha e ela não aparece, e lê estado, pagamento e limite da conta.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-21"
+    "publicada_em": "2026-12-22"
   },
   "anteriores": [
+    {
+      "versao": "2.2.6",
+      "titulo": "Os dois limites da assinatura na tela e o agente no seu computador",
+      "itens": [
+        "Quem tem uma assinatura com dois limites, o de 5 horas e o da semana, passa a ver os dois em Assinatura e modelos e na tela Uso, cada um com a hora em que renova.",
+        "O aviso de limite atingido passa a dizer qual dos dois acabou.",
+        "O Als Copilot passa a ter um computador próprio, onde roda comandos e trabalha com arquivos grandes.",
+        "Com o aplicativo aberto no computador, o agente passa a ler os arquivos dele quando a pessoa pede e, no Mac, a abrir páginas no navegador."
+      ],
+      "novidades": "Os dois limites da assinatura na tela e o agente no seu computador Quem tem uma assinatura com dois limites, o de 5 horas e o da semana, passa a ver os dois em Assinatura e modelos e na tela Uso, cada um com a hora em que renova. O aviso de limite atingido passa a dizer qual dos dois acabou. O Als Copilot passa a ter um computador próprio, onde roda comandos e trabalha com arquivos grandes. Com o aplicativo aberto no computador, o agente passa a ler os arquivos dele quando a pessoa pede e, no Mac, a abrir páginas no navegador.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-21"
+    },
     {
       "versao": "2.2.5",
       "titulo": "Veja qual conta está conectada e escolha quanto esperar quem para de responder",
