@@ -1,21 +1,31 @@
 {
   "atual": {
-    "versao": "2.2.7",
-    "titulo": "A empresa escolhe quanto o agente espera antes de responder, e Atendimentos mostra quantas conversas cada corretor tem",
+    "versao": "2.2.8",
+    "titulo": "O agente fala claro quando o navegador ainda não existe no Windows",
     "itens": [
-      "A empresa escolhe, nas regras do agente, quantos segundos ele espera antes de responder, para juntar as mensagens que o cliente manda em sequência.",
-      "A empresa escolhe o texto que sai quando o cliente pede o WhatsApp pessoal do corretor, nas conversas que o corretor já assumiu.",
-      "A lista de Atendimentos ganha o seletor de corretor (todos, sem corretor ou cada pessoa) e, no fim, o resumo de quantas conversas cada um tem.",
-      "A ponte do WhatsApp pede ao aplicativo as mensagens guardadas acima de 100 e registra o atraso de cada mensagem entregue depois.",
-      "O microfone do aplicativo do computador grava, para sozinho quando a pessoa se cala e mostra o texto aos poucos.",
-      "O agente passa a abrir sites sempre pelo navegador dele.",
-      "O acompanhamento das campanhas diz quando o Google libera a campanha e ela não aparece, e lê estado, pagamento e limite da conta."
+      "Quando o computador da pessoa é um Windows, o agente avisa uma única vez que ainda não consegue abrir o navegador ali e segue pelo que dá, sem repetir testes e sem sugerir que a instalação está errada."
     ],
-    "novidades": "A empresa escolhe quanto o agente espera antes de responder, e Atendimentos mostra quantas conversas cada corretor tem A empresa escolhe, nas regras do agente, quantos segundos ele espera antes de responder, para juntar as mensagens que o cliente manda em sequência. A empresa escolhe o texto que sai quando o cliente pede o WhatsApp pessoal do corretor, nas conversas que o corretor já assumiu. A lista de Atendimentos ganha o seletor de corretor (todos, sem corretor ou cada pessoa) e, no fim, o resumo de quantas conversas cada um tem. A ponte do WhatsApp pede ao aplicativo as mensagens guardadas acima de 100 e registra o atraso de cada mensagem entregue depois. O microfone do aplicativo do computador grava, para sozinho quando a pessoa se cala e mostra o texto aos poucos. O agente passa a abrir sites sempre pelo navegador dele. O acompanhamento das campanhas diz quando o Google libera a campanha e ela não aparece, e lê estado, pagamento e limite da conta.",
+    "novidades": "O agente fala claro quando o navegador ainda não existe no Windows Quando o computador da pessoa é um Windows, o agente avisa uma única vez que ainda não consegue abrir o navegador ali e segue pelo que dá, sem repetir testes e sem sugerir que a instalação está errada.",
     "obrigatoria": false,
     "publicada_em": "2026-12-22"
   },
   "anteriores": [
+    {
+      "versao": "2.2.7",
+      "titulo": "A empresa escolhe quanto o agente espera antes de responder, e Atendimentos mostra quantas conversas cada corretor tem",
+      "itens": [
+        "A empresa escolhe, nas regras do agente, quantos segundos ele espera antes de responder, para juntar as mensagens que o cliente manda em sequência.",
+        "A empresa escolhe o texto que sai quando o cliente pede o WhatsApp pessoal do corretor, nas conversas que o corretor já assumiu.",
+        "A lista de Atendimentos ganha o seletor de corretor (todos, sem corretor ou cada pessoa) e, no fim, o resumo de quantas conversas cada um tem.",
+        "A ponte do WhatsApp pede ao aplicativo as mensagens guardadas acima de 100 e registra o atraso de cada mensagem entregue depois.",
+        "O microfone do aplicativo do computador grava, para sozinho quando a pessoa se cala e mostra o texto aos poucos.",
+        "O agente passa a abrir sites sempre pelo navegador dele.",
+        "O acompanhamento das campanhas diz quando o Google libera a campanha e ela não aparece, e lê estado, pagamento e limite da conta."
+      ],
+      "novidades": "A empresa escolhe quanto o agente espera antes de responder, e Atendimentos mostra quantas conversas cada corretor tem A empresa escolhe, nas regras do agente, quantos segundos ele espera antes de responder, para juntar as mensagens que o cliente manda em sequência. A empresa escolhe o texto que sai quando o cliente pede o WhatsApp pessoal do corretor, nas conversas que o corretor já assumiu. A lista de Atendimentos ganha o seletor de corretor (todos, sem corretor ou cada pessoa) e, no fim, o resumo de quantas conversas cada um tem. A ponte do WhatsApp pede ao aplicativo as mensagens guardadas acima de 100 e registra o atraso de cada mensagem entregue depois. O microfone do aplicativo do computador grava, para sozinho quando a pessoa se cala e mostra o texto aos poucos. O agente passa a abrir sites sempre pelo navegador dele. O acompanhamento das campanhas diz quando o Google libera a campanha e ela não aparece, e lê estado, pagamento e limite da conta.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-22"
+    },
     {
       "versao": "2.2.6",
       "titulo": "Os dois limites da assinatura na tela e o agente no seu computador",
