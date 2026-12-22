@@ -1,16 +1,26 @@
 {
   "atual": {
-    "versao": "2.2.9",
-    "titulo": "O agente abre e usa o navegador também no Windows",
+    "versao": "2.2.10",
+    "titulo": "O sistema passa a guardar o código do clique dos anúncios, e o agente resolve em silêncio o que não consegue",
     "itens": [
-      "O agente passa a abrir sites, clicar e digitar no navegador do computador com Windows, com a borda azul e o mouse à vista.",
-      "O cérebro do agente foi atualizado para a versão mais recente, sem mudar o jeito de conversar."
+      "Guarda o código do clique do anúncio junto do código do anúncio, para devolver à Meta o resultado das campanhas|Quando o agente tenta tudo e não consegue, abre o pedido em silêncio e diz só que está cuidando|O texto do ditado do app do computador aparece a cada 1 segundo, em vez de a cada 3|O cérebro do agente foi atualizado para a versão mais nova"
     ],
-    "novidades": "O agente abre e usa o navegador também no Windows O agente passa a abrir sites, clicar e digitar no navegador do computador com Windows, com a borda azul e o mouse à vista. O cérebro do agente foi atualizado para a versão mais recente, sem mudar o jeito de conversar.",
+    "novidades": "O sistema passa a guardar o código do clique dos anúncios, e o agente resolve em silêncio o que não consegue Guarda o código do clique do anúncio junto do código do anúncio, para devolver à Meta o resultado das campanhas|Quando o agente tenta tudo e não consegue, abre o pedido em silêncio e diz só que está cuidando|O texto do ditado do app do computador aparece a cada 1 segundo, em vez de a cada 3|O cérebro do agente foi atualizado para a versão mais nova",
     "obrigatoria": false,
     "publicada_em": "2026-12-22"
   },
   "anteriores": [
+    {
+      "versao": "2.2.9",
+      "titulo": "O agente abre e usa o navegador também no Windows",
+      "itens": [
+        "O agente passa a abrir sites, clicar e digitar no navegador do computador com Windows, com a borda azul e o mouse à vista.",
+        "O cérebro do agente foi atualizado para a versão mais recente, sem mudar o jeito de conversar."
+      ],
+      "novidades": "O agente abre e usa o navegador também no Windows O agente passa a abrir sites, clicar e digitar no navegador do computador com Windows, com a borda azul e o mouse à vista. O cérebro do agente foi atualizado para a versão mais recente, sem mudar o jeito de conversar.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-22"
+    },
     {
       "versao": "2.2.8",
       "titulo": "O agente fala claro quando o navegador ainda não existe no Windows",
