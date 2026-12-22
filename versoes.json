@@ -1,15 +1,26 @@
 {
   "atual": {
-    "versao": "2.2.8",
-    "titulo": "O agente fala claro quando o navegador ainda não existe no Windows",
+    "versao": "2.2.9",
+    "titulo": "O agente abre e usa o navegador também no Windows",
     "itens": [
-      "Quando o computador da pessoa é um Windows, o agente avisa uma única vez que ainda não consegue abrir o navegador ali e segue pelo que dá, sem repetir testes e sem sugerir que a instalação está errada."
+      "O agente passa a abrir sites, clicar e digitar no navegador do computador com Windows, com a borda azul e o mouse à vista.",
+      "O cérebro do agente foi atualizado para a versão mais recente, sem mudar o jeito de conversar."
     ],
-    "novidades": "O agente fala claro quando o navegador ainda não existe no Windows Quando o computador da pessoa é um Windows, o agente avisa uma única vez que ainda não consegue abrir o navegador ali e segue pelo que dá, sem repetir testes e sem sugerir que a instalação está errada.",
+    "novidades": "O agente abre e usa o navegador também no Windows O agente passa a abrir sites, clicar e digitar no navegador do computador com Windows, com a borda azul e o mouse à vista. O cérebro do agente foi atualizado para a versão mais recente, sem mudar o jeito de conversar.",
     "obrigatoria": false,
     "publicada_em": "2026-12-22"
   },
   "anteriores": [
+    {
+      "versao": "2.2.8",
+      "titulo": "O agente fala claro quando o navegador ainda não existe no Windows",
+      "itens": [
+        "Quando o computador da pessoa é um Windows, o agente avisa uma única vez que ainda não consegue abrir o navegador ali e segue pelo que dá, sem repetir testes e sem sugerir que a instalação está errada."
+      ],
+      "novidades": "O agente fala claro quando o navegador ainda não existe no Windows Quando o computador da pessoa é um Windows, o agente avisa uma única vez que ainda não consegue abrir o navegador ali e segue pelo que dá, sem repetir testes e sem sugerir que a instalação está errada.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-22"
+    },
     {
       "versao": "2.2.7",
       "titulo": "A empresa escolhe quanto o agente espera antes de responder, e Atendimentos mostra quantas conversas cada corretor tem",
