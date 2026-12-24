@@ -1,24 +1,46 @@
 {
   "atual": {
-    "versao": "2.3.0",
-    "titulo": "Modo recesso, e o agente passa o atendimento e sai de cena",
+    "versao": "2.3.1",
+    "titulo": "Central de anúncios, agora com o Google Ads",
     "itens": [
-      "Recesso: em Passar atendimento você informa o primeiro dia, o dia da volta e um recado. O agente segue conversando com quem chegar, avisa do recesso, e a equipe recebe tudo só na volta.",
-      "Pedido urgente durante o recesso gera um aviso à administração.",
-      "Depois de passar um atendimento, o agente diz ao cliente que já passou e pede para aguardar.",
-      "Quando alguém assume, o agente não fala mais com aquele cliente; o que ele escrever chega a quem está atendendo.",
-      "Quem foi avisado há mais tempo e ainda não assumiu recebe um recado quando o cliente volta a escrever.",
-      "Com a passagem esperando o horário de abrir, o cliente fica numa espera só, com o pedido mais recente.",
-      "No funil, o cartão mostra só quem está atendendo.",
-      "As fotos que o agente envia aparecem na conversa também quando o site de origem só as entrega ao navegador.",
-      "Quem veio oferecer produto ou serviço continua fora do atendimento quando escreve de novo.",
-      "Quando o agente não consegue resolver algo, ele cuida do pedido sem devolver o problema a você."
+      "A tela Anúncios passa a se chamar Central de anúncios e mostra as campanhas do Google Ads.",
+      "Pela conversa você pausa, religa e muda a verba por dia das campanhas e anúncios do Google Ads, dentro do limite que você definir. Para começar, conecte a conta em Conexões, no Google Ads.",
+      "Na primeira conversa, quem administra é convidado a ligar o Gmail, a Agenda e o Drive.",
+      "Pedido de envio aos seus próprios leads, em seu nome, o assistente manda, no ritmo por dia.",
+      "A pergunta sem resposta é lembrada três vezes por dia: às 9h, 13h e 17h.",
+      "O aviso que o assistente manda fica na sua conversa, e ele entende a resposta.",
+      "Quem passa um atendimento para si mesmo não recebe aviso.",
+      "Só quem veio vender fica em silêncio; engano ou outro assunto volta a ser atendido.",
+      "A conversa com o assistente continua a mesma quando é reaberta.",
+      "O que o assistente confere em silêncio não aparece na sua conversa.",
+      "O assistente informa o número de protocolo do pedido quando você pede.",
+      "No seu computador, o assistente trabalha na janela certa e ensina onde ela está.",
+      "Ao criar um usuário, o assistente explica que o e-mail é obrigatório, mas não precisa existir."
     ],
-    "novidades": "Modo recesso, e o agente passa o atendimento e sai de cena Recesso: em Passar atendimento você informa o primeiro dia, o dia da volta e um recado. O agente segue conversando com quem chegar, avisa do recesso, e a equipe recebe tudo só na volta. Pedido urgente durante o recesso gera um aviso à administração. Depois de passar um atendimento, o agente diz ao cliente que já passou e pede para aguardar. Quando alguém assume, o agente não fala mais com aquele cliente; o que ele escrever chega a quem está atendendo. Quem foi avisado há mais tempo e ainda não assumiu recebe um recado quando o cliente volta a escrever. Com a passagem esperando o horário de abrir, o cliente fica numa espera só, com o pedido mais recente. No funil, o cartão mostra só quem está atendendo. As fotos que o agente envia aparecem na conversa também quando o site de origem só as entrega ao navegador. Quem veio oferecer produto ou serviço continua fora do atendimento quando escreve de novo. Quando o agente não consegue resolver algo, ele cuida do pedido sem devolver o problema a você.",
+    "novidades": "Central de anúncios, agora com o Google Ads A tela Anúncios passa a se chamar Central de anúncios e mostra as campanhas do Google Ads. Pela conversa você pausa, religa e muda a verba por dia das campanhas e anúncios do Google Ads, dentro do limite que você definir. Para começar, conecte a conta em Conexões, no Google Ads. Na primeira conversa, quem administra é convidado a ligar o Gmail, a Agenda e o Drive. Pedido de envio aos seus próprios leads, em seu nome, o assistente manda, no ritmo por dia. A pergunta sem resposta é lembrada três vezes por dia: às 9h, 13h e 17h. O aviso que o assistente manda fica na sua conversa, e ele entende a resposta. Quem passa um atendimento para si mesmo não recebe aviso. Só quem veio vender fica em silêncio; engano ou outro assunto volta a ser atendido. A conversa com o assistente continua a mesma quando é reaberta. O que o assistente confere em silêncio não aparece na sua conversa. O assistente informa o número de protocolo do pedido quando você pede. No seu computador, o assistente trabalha na janela certa e ensina onde ela está. Ao criar um usuário, o assistente explica que o e-mail é obrigatório, mas não precisa existir.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-22"
+    "publicada_em": "2026-12-24"
   },
   "anteriores": [
+    {
+      "versao": "2.3.0",
+      "titulo": "Modo recesso, e o agente passa o atendimento e sai de cena",
+      "itens": [
+        "Recesso: em Passar atendimento você informa o primeiro dia, o dia da volta e um recado. O agente segue conversando com quem chegar, avisa do recesso, e a equipe recebe tudo só na volta.",
+        "Pedido urgente durante o recesso gera um aviso à administração.",
+        "Depois de passar um atendimento, o agente diz ao cliente que já passou e pede para aguardar.",
+        "Quando alguém assume, o agente não fala mais com aquele cliente; o que ele escrever chega a quem está atendendo.",
+        "Quem foi avisado há mais tempo e ainda não assumiu recebe um recado quando o cliente volta a escrever.",
+        "Com a passagem esperando o horário de abrir, o cliente fica numa espera só, com o pedido mais recente.",
+        "No funil, o cartão mostra só quem está atendendo.",
+        "As fotos que o agente envia aparecem na conversa também quando o site de origem só as entrega ao navegador.",
+        "Quem veio oferecer produto ou serviço continua fora do atendimento quando escreve de novo.",
+        "Quando o agente não consegue resolver algo, ele cuida do pedido sem devolver o problema a você."
+      ],
+      "novidades": "Modo recesso, e o agente passa o atendimento e sai de cena Recesso: em Passar atendimento você informa o primeiro dia, o dia da volta e um recado. O agente segue conversando com quem chegar, avisa do recesso, e a equipe recebe tudo só na volta. Pedido urgente durante o recesso gera um aviso à administração. Depois de passar um atendimento, o agente diz ao cliente que já passou e pede para aguardar. Quando alguém assume, o agente não fala mais com aquele cliente; o que ele escrever chega a quem está atendendo. Quem foi avisado há mais tempo e ainda não assumiu recebe um recado quando o cliente volta a escrever. Com a passagem esperando o horário de abrir, o cliente fica numa espera só, com o pedido mais recente. No funil, o cartão mostra só quem está atendendo. As fotos que o agente envia aparecem na conversa também quando o site de origem só as entrega ao navegador. Quem veio oferecer produto ou serviço continua fora do atendimento quando escreve de novo. Quando o agente não consegue resolver algo, ele cuida do pedido sem devolver o problema a você.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-22"
+    },
     {
       "versao": "2.2.10",
       "titulo": "O sistema passa a guardar o código do clique dos anúncios, e o agente resolve em silêncio o que não consegue",
