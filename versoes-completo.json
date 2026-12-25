@@ -1,27 +1,49 @@
 {
   "atual": {
-    "versao": "2.3.1",
-    "titulo": "Central de anúncios, agora com o Google Ads",
+    "versao": "2.3.2",
+    "titulo": "O Als Copilot respeita a sua hora",
     "itens": [
-      "A tela Anúncios passa a se chamar Central de anúncios e mostra as campanhas do Google Ads.",
-      "Pela conversa você pausa, religa e muda a verba por dia das campanhas e anúncios do Google Ads, dentro do limite que você definir. Para começar, conecte a conta em Conexões, no Google Ads.",
-      "Na primeira conversa, quem administra é convidado a ligar o Gmail, a Agenda e o Drive.",
-      "Pedido de envio aos seus próprios leads, em seu nome, o assistente manda, no ritmo por dia.",
-      "A pergunta sem resposta é lembrada três vezes por dia: às 9h, 13h e 17h.",
-      "O aviso que o assistente manda fica na sua conversa, e ele entende a resposta.",
-      "Quem passa um atendimento para si mesmo não recebe aviso.",
-      "Só quem veio vender fica em silêncio; engano ou outro assunto volta a ser atendido.",
-      "A conversa com o assistente continua a mesma quando é reaberta.",
-      "O que o assistente confere em silêncio não aparece na sua conversa.",
-      "O assistente informa o número de protocolo do pedido quando você pede.",
-      "No seu computador, o assistente trabalha na janela certa e ensina onde ela está.",
-      "Ao criar um usuário, o assistente explica que o e-mail é obrigatório, mas não precisa existir."
+      "Diga na conversa “não me chame depois das 18h” ou “hoje não” e o Als Copilot guarda e respeita.",
+      "Os lembretes de decisão e os resumos que ele manda por conta própria saem entre 7h30 e 21h.",
+      "Em domingo e feriado ele cumprimenta e pergunta se pode trabalhar antes de falar de pendências.",
+      "Na cobrança de resposta, quem já respondeu continua com o lead, e um “já atendi” encerra a pergunta.",
+      "A busca de Atendimentos acha o telefone escrito de qualquer jeito.",
+      "Em Atendimentos, o filtro por pessoa passa a se chamar Responsável.",
+      "O link de uma conversa de atendimento abre direto nela, inclusive depois de entrar no sistema.",
+      "No celular, o telefone e quem atende aparecem inteiros no alto da conversa.",
+      "O e-mail que vem só em formato de página chega com o texto, para ler e no aviso de e-mail novo.",
+      "Com os apps da assinatura de IA ligados, o que já tem app usa o app, e a tela Conexões não oferece o mesmo serviço de novo (o e-mail continua, por causa dos avisos).",
+      "O assistente indica apps que funcionam dentro da conversa e encontra o serviço de áudio também por quem procura som ou trilha.",
+      "Ao ditar, o texto vai aparecendo enquanto a tela está à vista.",
+      "O recado de repasse parado diz com clareza quantas vezes avisou e quem são as pessoas."
     ],
-    "novidades": "Central de anúncios, agora com o Google Ads A tela Anúncios passa a se chamar Central de anúncios e mostra as campanhas do Google Ads. Pela conversa você pausa, religa e muda a verba por dia das campanhas e anúncios do Google Ads, dentro do limite que você definir. Para começar, conecte a conta em Conexões, no Google Ads. Na primeira conversa, quem administra é convidado a ligar o Gmail, a Agenda e o Drive. Pedido de envio aos seus próprios leads, em seu nome, o assistente manda, no ritmo por dia. A pergunta sem resposta é lembrada três vezes por dia: às 9h, 13h e 17h. O aviso que o assistente manda fica na sua conversa, e ele entende a resposta. Quem passa um atendimento para si mesmo não recebe aviso. Só quem veio vender fica em silêncio; engano ou outro assunto volta a ser atendido. A conversa com o assistente continua a mesma quando é reaberta. O que o assistente confere em silêncio não aparece na sua conversa. O assistente informa o número de protocolo do pedido quando você pede. No seu computador, o assistente trabalha na janela certa e ensina onde ela está. Ao criar um usuário, o assistente explica que o e-mail é obrigatório, mas não precisa existir.",
+    "novidades": "O Als Copilot respeita a sua hora Diga na conversa “não me chame depois das 18h” ou “hoje não” e o Als Copilot guarda e respeita. Os lembretes de decisão e os resumos que ele manda por conta própria saem entre 7h30 e 21h. Em domingo e feriado ele cumprimenta e pergunta se pode trabalhar antes de falar de pendências. Na cobrança de resposta, quem já respondeu continua com o lead, e um “já atendi” encerra a pergunta. A busca de Atendimentos acha o telefone escrito de qualquer jeito. Em Atendimentos, o filtro por pessoa passa a se chamar Responsável. O link de uma conversa de atendimento abre direto nela, inclusive depois de entrar no sistema. No celular, o telefone e quem atende aparecem inteiros no alto da conversa. O e-mail que vem só em formato de página chega com o texto, para ler e no aviso de e-mail novo. Com os apps da assinatura de IA ligados, o que já tem app usa o app, e a tela Conexões não oferece o mesmo serviço de novo (o e-mail continua, por causa dos avisos). O assistente indica apps que funcionam dentro da conversa e encontra o serviço de áudio também por quem procura som ou trilha. Ao ditar, o texto vai aparecendo enquanto a tela está à vista. O recado de repasse parado diz com clareza quantas vezes avisou e quem são as pessoas.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-24"
+    "publicada_em": "2026-12-25"
   },
   "anteriores": [
+    {
+      "versao": "2.3.1",
+      "titulo": "Central de anúncios, agora com o Google Ads",
+      "itens": [
+        "A tela Anúncios passa a se chamar Central de anúncios e mostra as campanhas do Google Ads.",
+        "Pela conversa você pausa, religa e muda a verba por dia das campanhas e anúncios do Google Ads, dentro do limite que você definir. Para começar, conecte a conta em Conexões, no Google Ads.",
+        "Na primeira conversa, quem administra é convidado a ligar o Gmail, a Agenda e o Drive.",
+        "Pedido de envio aos seus próprios leads, em seu nome, o assistente manda, no ritmo por dia.",
+        "A pergunta sem resposta é lembrada três vezes por dia: às 9h, 13h e 17h.",
+        "O aviso que o assistente manda fica na sua conversa, e ele entende a resposta.",
+        "Quem passa um atendimento para si mesmo não recebe aviso.",
+        "Só quem veio vender fica em silêncio; engano ou outro assunto volta a ser atendido.",
+        "A conversa com o assistente continua a mesma quando é reaberta.",
+        "O que o assistente confere em silêncio não aparece na sua conversa.",
+        "O assistente informa o número de protocolo do pedido quando você pede.",
+        "No seu computador, o assistente trabalha na janela certa e ensina onde ela está.",
+        "Ao criar um usuário, o assistente explica que o e-mail é obrigatório, mas não precisa existir."
+      ],
+      "novidades": "Central de anúncios, agora com o Google Ads A tela Anúncios passa a se chamar Central de anúncios e mostra as campanhas do Google Ads. Pela conversa você pausa, religa e muda a verba por dia das campanhas e anúncios do Google Ads, dentro do limite que você definir. Para começar, conecte a conta em Conexões, no Google Ads. Na primeira conversa, quem administra é convidado a ligar o Gmail, a Agenda e o Drive. Pedido de envio aos seus próprios leads, em seu nome, o assistente manda, no ritmo por dia. A pergunta sem resposta é lembrada três vezes por dia: às 9h, 13h e 17h. O aviso que o assistente manda fica na sua conversa, e ele entende a resposta. Quem passa um atendimento para si mesmo não recebe aviso. Só quem veio vender fica em silêncio; engano ou outro assunto volta a ser atendido. A conversa com o assistente continua a mesma quando é reaberta. O que o assistente confere em silêncio não aparece na sua conversa. O assistente informa o número de protocolo do pedido quando você pede. No seu computador, o assistente trabalha na janela certa e ensina onde ela está. Ao criar um usuário, o assistente explica que o e-mail é obrigatório, mas não precisa existir.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-24"
+    },
     {
       "versao": "2.3.0",
       "titulo": "Modo recesso, e o agente passa o atendimento e sai de cena",
