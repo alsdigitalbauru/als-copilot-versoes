@@ -1,27 +1,50 @@
 {
   "atual": {
-    "versao": "2.3.2",
-    "titulo": "O Als Copilot respeita a sua hora",
+    "versao": "2.3.3",
+    "titulo": "Status do WhatsApp, modelos aprovados e conversas paradas há mais de 24 horas",
     "itens": [
-      "Diga na conversa “não me chame depois das 18h” ou “hoje não” e o Als Copilot guarda e respeita.",
-      "Os lembretes de decisão e os resumos que ele manda por conta própria saem entre 7h30 e 21h.",
-      "Em domingo e feriado ele cumprimenta e pergunta se pode trabalhar antes de falar de pendências.",
-      "Na cobrança de resposta, quem já respondeu continua com o lead, e um “já atendi” encerra a pergunta.",
-      "A busca de Atendimentos acha o telefone escrito de qualquer jeito.",
-      "Em Atendimentos, o filtro por pessoa passa a se chamar Responsável.",
-      "O link de uma conversa de atendimento abre direto nela, inclusive depois de entrar no sistema.",
-      "No celular, o telefone e quem atende aparecem inteiros no alto da conversa.",
-      "O e-mail que vem só em formato de página chega com o texto, para ler e no aviso de e-mail novo.",
-      "Com os apps da assinatura de IA ligados, o que já tem app usa o app, e a tela Conexões não oferece o mesmo serviço de novo (o e-mail continua, por causa dos avisos).",
-      "O assistente indica apps que funcionam dentro da conversa e encontra o serviço de áudio também por quem procura som ou trilha.",
-      "Ao ditar, o texto vai aparecendo enquanto a tela está à vista.",
-      "O recado de repasse parado diz com clareza quantas vezes avisou e quem são as pessoas."
+      "Publique um texto, uma foto ou um vídeo no Status do WhatsApp comum, só pedindo na conversa.",
+      "Pergunte quais modelos aprovados existem no WhatsApp oficial e peça para enviar um deles a um cliente.",
+      "O Als Copilot chama pelo WhatsApp oficial quem já escreveu e está há mais de 24 horas sem conversar.",
+      "O cliente já respondido sai da lista de quem falta atualizar.",
+      "Ao perguntar quem ficou sem atendimento no resumo, a resposta traz os nomes.",
+      "Ao perguntar o que está parado, a resposta traz os casos com e sem responsável.",
+      "A cobrança de atendimento em domingo e feriado pergunta antes e respeita o horário de cada pessoa.",
+      "Uma conexão ainda não liberada vira um pedido de liberação feito sozinho, sem passar configuração para você.",
+      "No WhatsApp oficial, o sinal de lida e de digitando aparece só nas conversas que o agente vai atender.",
+      "Quem vê apenas o que é seu trabalha só com os próprios contatos.",
+      "O link enviado nos avisos vale por 24 horas; depois disso, abre para quem já entrou no sistema.",
+      "Na conversa pelo aplicativo entra qualquer arquivo, menos programas.",
+      "A leitura de documentos, planilhas e arquivos compactados ficou mais firme.",
+      "Quem escreve de fora a um agente da empresa é atendido somente sobre o próprio cadastro."
     ],
-    "novidades": "O Als Copilot respeita a sua hora Diga na conversa “não me chame depois das 18h” ou “hoje não” e o Als Copilot guarda e respeita. Os lembretes de decisão e os resumos que ele manda por conta própria saem entre 7h30 e 21h. Em domingo e feriado ele cumprimenta e pergunta se pode trabalhar antes de falar de pendências. Na cobrança de resposta, quem já respondeu continua com o lead, e um “já atendi” encerra a pergunta. A busca de Atendimentos acha o telefone escrito de qualquer jeito. Em Atendimentos, o filtro por pessoa passa a se chamar Responsável. O link de uma conversa de atendimento abre direto nela, inclusive depois de entrar no sistema. No celular, o telefone e quem atende aparecem inteiros no alto da conversa. O e-mail que vem só em formato de página chega com o texto, para ler e no aviso de e-mail novo. Com os apps da assinatura de IA ligados, o que já tem app usa o app, e a tela Conexões não oferece o mesmo serviço de novo (o e-mail continua, por causa dos avisos). O assistente indica apps que funcionam dentro da conversa e encontra o serviço de áudio também por quem procura som ou trilha. Ao ditar, o texto vai aparecendo enquanto a tela está à vista. O recado de repasse parado diz com clareza quantas vezes avisou e quem são as pessoas.",
+    "novidades": "Status do WhatsApp, modelos aprovados e conversas paradas há mais de 24 horas Publique um texto, uma foto ou um vídeo no Status do WhatsApp comum, só pedindo na conversa. Pergunte quais modelos aprovados existem no WhatsApp oficial e peça para enviar um deles a um cliente. O Als Copilot chama pelo WhatsApp oficial quem já escreveu e está há mais de 24 horas sem conversar. O cliente já respondido sai da lista de quem falta atualizar. Ao perguntar quem ficou sem atendimento no resumo, a resposta traz os nomes. Ao perguntar o que está parado, a resposta traz os casos com e sem responsável. A cobrança de atendimento em domingo e feriado pergunta antes e respeita o horário de cada pessoa. Uma conexão ainda não liberada vira um pedido de liberação feito sozinho, sem passar configuração para você. No WhatsApp oficial, o sinal de lida e de digitando aparece só nas conversas que o agente vai atender. Quem vê apenas o que é seu trabalha só com os próprios contatos. O link enviado nos avisos vale por 24 horas; depois disso, abre para quem já entrou no sistema. Na conversa pelo aplicativo entra qualquer arquivo, menos programas. A leitura de documentos, planilhas e arquivos compactados ficou mais firme. Quem escreve de fora a um agente da empresa é atendido somente sobre o próprio cadastro.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-25"
+    "publicada_em": "2026-12-28"
   },
   "anteriores": [
+    {
+      "versao": "2.3.2",
+      "titulo": "O Als Copilot respeita a sua hora",
+      "itens": [
+        "Diga na conversa “não me chame depois das 18h” ou “hoje não” e o Als Copilot guarda e respeita.",
+        "Os lembretes de decisão e os resumos que ele manda por conta própria saem entre 7h30 e 21h.",
+        "Em domingo e feriado ele cumprimenta e pergunta se pode trabalhar antes de falar de pendências.",
+        "Na cobrança de resposta, quem já respondeu continua com o lead, e um “já atendi” encerra a pergunta.",
+        "A busca de Atendimentos acha o telefone escrito de qualquer jeito.",
+        "Em Atendimentos, o filtro por pessoa passa a se chamar Responsável.",
+        "O link de uma conversa de atendimento abre direto nela, inclusive depois de entrar no sistema.",
+        "No celular, o telefone e quem atende aparecem inteiros no alto da conversa.",
+        "O e-mail que vem só em formato de página chega com o texto, para ler e no aviso de e-mail novo.",
+        "Com os apps da assinatura de IA ligados, o que já tem app usa o app, e a tela Conexões não oferece o mesmo serviço de novo (o e-mail continua, por causa dos avisos).",
+        "O assistente indica apps que funcionam dentro da conversa e encontra o serviço de áudio também por quem procura som ou trilha.",
+        "Ao ditar, o texto vai aparecendo enquanto a tela está à vista.",
+        "O recado de repasse parado diz com clareza quantas vezes avisou e quem são as pessoas."
+      ],
+      "novidades": "O Als Copilot respeita a sua hora Diga na conversa “não me chame depois das 18h” ou “hoje não” e o Als Copilot guarda e respeita. Os lembretes de decisão e os resumos que ele manda por conta própria saem entre 7h30 e 21h. Em domingo e feriado ele cumprimenta e pergunta se pode trabalhar antes de falar de pendências. Na cobrança de resposta, quem já respondeu continua com o lead, e um “já atendi” encerra a pergunta. A busca de Atendimentos acha o telefone escrito de qualquer jeito. Em Atendimentos, o filtro por pessoa passa a se chamar Responsável. O link de uma conversa de atendimento abre direto nela, inclusive depois de entrar no sistema. No celular, o telefone e quem atende aparecem inteiros no alto da conversa. O e-mail que vem só em formato de página chega com o texto, para ler e no aviso de e-mail novo. Com os apps da assinatura de IA ligados, o que já tem app usa o app, e a tela Conexões não oferece o mesmo serviço de novo (o e-mail continua, por causa dos avisos). O assistente indica apps que funcionam dentro da conversa e encontra o serviço de áudio também por quem procura som ou trilha. Ao ditar, o texto vai aparecendo enquanto a tela está à vista. O recado de repasse parado diz com clareza quantas vezes avisou e quem são as pessoas.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-25"
+    },
     {
       "versao": "2.3.1",
       "titulo": "Central de anúncios, agora com o Google Ads",
