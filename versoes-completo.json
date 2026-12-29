@@ -1,28 +1,49 @@
 {
   "atual": {
-    "versao": "2.3.3",
-    "titulo": "Status do WhatsApp, modelos aprovados e conversas paradas há mais de 24 horas",
+    "versao": "2.3.4",
+    "titulo": "Avisos juntos, recesso mais claro e respostas melhores",
     "itens": [
-      "Publique um texto, uma foto ou um vídeo no Status do WhatsApp comum, só pedindo na conversa.",
-      "Pergunte quais modelos aprovados existem no WhatsApp oficial e peça para enviar um deles a um cliente.",
-      "O Als Copilot chama pelo WhatsApp oficial quem já escreveu e está há mais de 24 horas sem conversar.",
-      "O cliente já respondido sai da lista de quem falta atualizar.",
-      "Ao perguntar quem ficou sem atendimento no resumo, a resposta traz os nomes.",
-      "Ao perguntar o que está parado, a resposta traz os casos com e sem responsável.",
-      "A cobrança de atendimento em domingo e feriado pergunta antes e respeita o horário de cada pessoa.",
-      "Uma conexão ainda não liberada vira um pedido de liberação feito sozinho, sem passar configuração para você.",
-      "No WhatsApp oficial, o sinal de lida e de digitando aparece só nas conversas que o agente vai atender.",
-      "Quem vê apenas o que é seu trabalha só com os próprios contatos.",
-      "O link enviado nos avisos vale por 24 horas; depois disso, abre para quem já entrou no sistema.",
-      "Na conversa pelo aplicativo entra qualquer arquivo, menos programas.",
-      "A leitura de documentos, planilhas e arquivos compactados ficou mais firme.",
-      "Quem escreve de fora a um agente da empresa é atendido somente sobre o próprio cadastro."
+      "Avisos repetidos pelo mesmo motivo agora chegam juntos, numa mensagem só.",
+      "No recesso, o aviso urgente diz quem é o cliente e leva à conversa dele.",
+      "No recesso, a cobrança de resposta pendente fica em silêncio.",
+      "No recesso, o cumprimento fala em recesso, não em feriado.",
+      "A pergunta sobre o que espera a sua decisão chega no máximo uma vez por dia, separada do que você repassa.",
+      "Recado para um número de fora da equipe vira um link pronto para você enviar.",
+      "Quando um recado falha, o aviso vem em palavras simples.",
+      "Quem pede para ligar um aplicativo que ainda não conecta recebe outras saídas.",
+      "Já dá para ligar o Google Formulários.",
+      "Quando algo não pode ser feito na hora, quem pediu não fica com uma pendência explicada pela metade.",
+      "O agente de atendimento passa a usar só o que é do atendimento.",
+      "Equipe nova já nasce em rodízio: um por vez, a cada 30 minutos."
     ],
-    "novidades": "Status do WhatsApp, modelos aprovados e conversas paradas há mais de 24 horas Publique um texto, uma foto ou um vídeo no Status do WhatsApp comum, só pedindo na conversa. Pergunte quais modelos aprovados existem no WhatsApp oficial e peça para enviar um deles a um cliente. O Als Copilot chama pelo WhatsApp oficial quem já escreveu e está há mais de 24 horas sem conversar. O cliente já respondido sai da lista de quem falta atualizar. Ao perguntar quem ficou sem atendimento no resumo, a resposta traz os nomes. Ao perguntar o que está parado, a resposta traz os casos com e sem responsável. A cobrança de atendimento em domingo e feriado pergunta antes e respeita o horário de cada pessoa. Uma conexão ainda não liberada vira um pedido de liberação feito sozinho, sem passar configuração para você. No WhatsApp oficial, o sinal de lida e de digitando aparece só nas conversas que o agente vai atender. Quem vê apenas o que é seu trabalha só com os próprios contatos. O link enviado nos avisos vale por 24 horas; depois disso, abre para quem já entrou no sistema. Na conversa pelo aplicativo entra qualquer arquivo, menos programas. A leitura de documentos, planilhas e arquivos compactados ficou mais firme. Quem escreve de fora a um agente da empresa é atendido somente sobre o próprio cadastro.",
+    "novidades": "Avisos juntos, recesso mais claro e respostas melhores Avisos repetidos pelo mesmo motivo agora chegam juntos, numa mensagem só. No recesso, o aviso urgente diz quem é o cliente e leva à conversa dele. No recesso, a cobrança de resposta pendente fica em silêncio. No recesso, o cumprimento fala em recesso, não em feriado. A pergunta sobre o que espera a sua decisão chega no máximo uma vez por dia, separada do que você repassa. Recado para um número de fora da equipe vira um link pronto para você enviar. Quando um recado falha, o aviso vem em palavras simples. Quem pede para ligar um aplicativo que ainda não conecta recebe outras saídas. Já dá para ligar o Google Formulários. Quando algo não pode ser feito na hora, quem pediu não fica com uma pendência explicada pela metade. O agente de atendimento passa a usar só o que é do atendimento. Equipe nova já nasce em rodízio: um por vez, a cada 30 minutos.",
     "obrigatoria": false,
-    "publicada_em": "2026-12-28"
+    "publicada_em": "2026-12-29"
   },
   "anteriores": [
+    {
+      "versao": "2.3.3",
+      "titulo": "Status do WhatsApp, modelos aprovados e conversas paradas há mais de 24 horas",
+      "itens": [
+        "Publique um texto, uma foto ou um vídeo no Status do WhatsApp comum, só pedindo na conversa.",
+        "Pergunte quais modelos aprovados existem no WhatsApp oficial e peça para enviar um deles a um cliente.",
+        "O Als Copilot chama pelo WhatsApp oficial quem já escreveu e está há mais de 24 horas sem conversar.",
+        "O cliente já respondido sai da lista de quem falta atualizar.",
+        "Ao perguntar quem ficou sem atendimento no resumo, a resposta traz os nomes.",
+        "Ao perguntar o que está parado, a resposta traz os casos com e sem responsável.",
+        "A cobrança de atendimento em domingo e feriado pergunta antes e respeita o horário de cada pessoa.",
+        "Uma conexão ainda não liberada vira um pedido de liberação feito sozinho, sem passar configuração para você.",
+        "No WhatsApp oficial, o sinal de lida e de digitando aparece só nas conversas que o agente vai atender.",
+        "Quem vê apenas o que é seu trabalha só com os próprios contatos.",
+        "O link enviado nos avisos vale por 24 horas; depois disso, abre para quem já entrou no sistema.",
+        "Na conversa pelo aplicativo entra qualquer arquivo, menos programas.",
+        "A leitura de documentos, planilhas e arquivos compactados ficou mais firme.",
+        "Quem escreve de fora a um agente da empresa é atendido somente sobre o próprio cadastro."
+      ],
+      "novidades": "Status do WhatsApp, modelos aprovados e conversas paradas há mais de 24 horas Publique um texto, uma foto ou um vídeo no Status do WhatsApp comum, só pedindo na conversa. Pergunte quais modelos aprovados existem no WhatsApp oficial e peça para enviar um deles a um cliente. O Als Copilot chama pelo WhatsApp oficial quem já escreveu e está há mais de 24 horas sem conversar. O cliente já respondido sai da lista de quem falta atualizar. Ao perguntar quem ficou sem atendimento no resumo, a resposta traz os nomes. Ao perguntar o que está parado, a resposta traz os casos com e sem responsável. A cobrança de atendimento em domingo e feriado pergunta antes e respeita o horário de cada pessoa. Uma conexão ainda não liberada vira um pedido de liberação feito sozinho, sem passar configuração para você. No WhatsApp oficial, o sinal de lida e de digitando aparece só nas conversas que o agente vai atender. Quem vê apenas o que é seu trabalha só com os próprios contatos. O link enviado nos avisos vale por 24 horas; depois disso, abre para quem já entrou no sistema. Na conversa pelo aplicativo entra qualquer arquivo, menos programas. A leitura de documentos, planilhas e arquivos compactados ficou mais firme. Quem escreve de fora a um agente da empresa é atendido somente sobre o próprio cadastro.",
+      "obrigatoria": false,
+      "publicada_em": "2026-12-28"
+    },
     {
       "versao": "2.3.2",
       "titulo": "O Als Copilot respeita a sua hora",
